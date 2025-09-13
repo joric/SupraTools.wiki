@@ -22,7 +22,7 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport player to mouse target.
 * <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit file to change thing).
 * <kbd>RMB</kbd> - Remote Control (unlocks closed doors, opens boxes, etc.).
-* <kbd>R</kbd> - Suit Refill (requires first fill, remembers the last liquid).
+* <kbd>R</kbd> - Suit Refill (first fill must be manual, remembers the last fill).
 
 The scripts actually work with other Supra games, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under".
 
