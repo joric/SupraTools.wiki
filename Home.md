@@ -22,7 +22,7 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport.
 * <kbd>F</kbd> - Fast Travel
-* <kbd>G</kbd> - Spawn Things
+* <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things
 * <kbd>R</kbd> - Suit Refill
 
 The scripts actually work with other Supra games, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under".
