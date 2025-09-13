@@ -20,7 +20,7 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 
 * <kbd>F</kbd> - Fast Travel (teleport to mouse location, you must have opened map in the game inventory).
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport player to mouse target.
-* <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit file to change thing).
+* <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit script file to change thing).
 * <kbd>RMB</kbd> - Remote Control (unlocks closed doors, opens boxes, etc.).
 * <kbd>R</kbd> - Suit Refill (first fill must be manual, remembers the last fill).
 
