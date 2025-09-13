@@ -55,7 +55,7 @@ It also has to be guarded with timeout and run in a game thread.
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
-I will probably add UI to spawn things from the list. You can also spawn items using `summon` console command.
+I will probably add UI later. You can also spawn items using `summon` console command, e.g. `summon Bush_C`.
 
 ### Suit Refill
 
