@@ -87,7 +87,7 @@ Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much more convenien
 
 ### Unblock EA
 
-Unblocks Early Access walls (sets collision to false) on client restart.
+Unblocks Early Access walls (sets collision to false) automatically on load.
 
 ## Notes
 
