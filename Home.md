@@ -16,7 +16,7 @@ MinorVersion = 6
 
 UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts).
 
-Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, current hotkeys are:
+Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, the most used current hotkeys are:
 
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport.
 * <kbd>F</kbd> - Fast Travel
