@@ -1,6 +1,6 @@
-Welcome to the SupraTools wiki!
+Welcome to the SupraTools wiki! Also see [[Supraworld](https://github.com/joric/supraworld/wiki/)] wiki.
 
-* Also see https://github.com/joric/supraworld/wiki/Modding
+* Source code: https://github.com/joric/SupraTools/
 
 ## UE4SS
 
