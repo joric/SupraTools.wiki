@@ -89,6 +89,10 @@ Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much more convenien
 
 Unblocks Early Access walls (sets collision to false) automatically on load.
 
+### Remote Control
+
+Opens doors, flips switches, presses buttons remotely on right mouse click.
+
 ## Notes
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
