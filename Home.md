@@ -18,11 +18,11 @@ UE4SS enables console, but standard cheats don't work and `toggledebugcamera` do
 
 Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, the most used current hotkeys are:
 
-* <kbd>F</kbd> - Fast Travel (teleport to mouse location, you must have opened map in the game inventory)
-* <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport.
-* <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit file to change thing)
-* <kbd>RMB</kbd> - Remote Control (unlocks closed doors, opens boxes, etc.)
-* <kbd>R</kbd> - Suit Refill (last used liquid)
+* <kbd>F</kbd> - Fast Travel (teleport to mouse location, you must have opened map in the game inventory).
+* <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport player to mouse target.
+* <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit file to change thing).
+* <kbd>RMB</kbd> - Remote Control (unlocks closed doors, opens boxes, etc.).
+* <kbd>R</kbd> - Suit Refill (requires first fill, remembers the last liquid).
 
 The scripts actually work with other Supra games, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under".
 
