@@ -1,5 +1,7 @@
 Welcome to the SupraTools wiki!
 
+* Also see https://github.com/joric/supraworld/wiki/Modding
+
 ## UE4SS
 
 Download UE4SS experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here (I use zDEV version): https://github.com/UE4SS-RE/RE-UE4SS/releases/
