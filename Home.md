@@ -91,7 +91,7 @@ Unblocks Early Access walls (sets collision to false) automatically on load.
 
 ### Remote Control
 
-Opens doors, flips switches, presses buttons remotely on right mouse click.
+Opens closed doors, flips switches, presses buttons remotely on right mouse click.
 
 ## Notes
 
