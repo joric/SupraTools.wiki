@@ -16,7 +16,7 @@ MinorVersion = 6
 
 UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
-Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, the most used current hotkeys are:
+Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, the current hotkeys are:
 
 * <kbd>F</kbd> - Fast Travel (teleport to mouse location, you must have the game map opened in the game inventory).
 * <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport player to mouse target.
