@@ -1,4 +1,4 @@
-Welcome to the SupraTools wiki! Also see [[Supraworld](https://github.com/joric/supraworld/wiki/)] wiki.
+Welcome to the SupraTools wiki! Also see [Supraworld](https://github.com/joric/supraworld/wiki/) map wiki.
 
 * Source code: https://github.com/joric/SupraTools/
 
