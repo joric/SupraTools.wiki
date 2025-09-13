@@ -4,7 +4,7 @@ Welcome to the SupraTools wiki! Also see [Supraworld](https://github.com/joric/s
 
 Download UE4SS experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here (I use zDEV version): https://github.com/UE4SS-RE/RE-UE4SS/releases/
 
-Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the entire [Supraworld](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/) directory to `ue4ss/Mods` (the main script should be `ue4ss/Mods/Supraworld/main.lua`). UE 5.6+ needs editing `UE4SS-settings.ini`:
+Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the entire Supraworld directory to `ue4ss/Mods` (the main script should be `ue4ss/Mods/Supraworld/main.lua`). UE 5.6+ needs editing `UE4SS-settings.ini`:
 
 ```ini
 [EngineVersionOverride]
@@ -14,7 +14,7 @@ MinorVersion = 6
 
 ## Scripts
 
-UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [scripts](https://github.com/joric/supraworld/blob/main/scripts/ue4ss/Mods/Supraworld/Scripts).
+UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
 Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, the most used current hotkeys are:
 
