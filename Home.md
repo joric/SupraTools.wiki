@@ -96,7 +96,7 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 ### Autocollect
 
-Picks up all coins and tries to collects all secrets on the map automatically on Ctrl+P.
+Picks up all coins and tries to collects all secrets on the map automatically (currently on <kbd>Ctrl</kbd>+<kbd>P</kbd>).
 
 ## Notes
 
