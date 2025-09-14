@@ -2,15 +2,22 @@ Welcome to the SupraTools wiki! Also see [Supraworld](https://github.com/joric/s
 
 * Source code: https://github.com/joric/SupraTools/
 
-Download UE4SS experimental release ([#972](https://github.com/UE4SS-RE/RE-UE4SS/pull/972)) here (I use zDEV version): https://github.com/UE4SS-RE/RE-UE4SS/releases/
+## Installation
 
-Put `ue4ss` folder and `dwmapi.dll` next to `Supraworld-Win64-Shipping.exe`. Copy the Supraworld directory to `ue4ss/Mods` (the main script should be `ue4ss/Mods/Supraworld/main.lua`). UE 5.6+ needs editing `UE4SS-settings.ini`:
+* Download latest UE4SS-RE: https://github.com/UE4SS-RE/RE-UE4SS/releases
+* Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64`, next to `*Win64-Shipping exe`.
+* Copy all the files in the repository/archive to `ue4ss/Mods/Supratools` folder.
+* UE 5.6.1+ releases (Supraworld) may need editing `ue4ss/UE4SS-settings.ini`, e.g.:
 
 ```ini
 [EngineVersionOverride]
 MajorVersion = 5
 MinorVersion = 6
 ```
+
+* Run the game.
+* Check `ue4ss/UE4SS.log` for issues.
+* Read project wiki for details: https://github.com/joric/SupraTools/wiki
 
 ## Scripts
 
