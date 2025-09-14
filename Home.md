@@ -20,7 +20,7 @@ MinorVersion = 6
 
 ## Compatibility
 
-UE4SS for UE5.6+ works for UE4 games as well so you can use the same UE4SS version for all games. Actually, all the scripts work with other Supra games besides [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), namely [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Suprland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/).
+UE4SS for UE5.6+ works for UE4 games as well so you can use the same UE4SS version for all games. Actually, all the scripts work with other Supra games besides [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), namely [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/).
 
 ## Scripts
 
