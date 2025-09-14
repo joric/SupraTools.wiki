@@ -126,7 +126,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 ### Related Projects
 
-* https://joric.github.io/supraword/
+* https://github.com/joric/supraworld/
 * https://github.com/w1zlm/supraworld-mods/
 
 ### Misc
