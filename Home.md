@@ -94,6 +94,10 @@ Unblocks Early Access walls (sets collision to false) automatically on load.
 
 Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click.
 
+### Autocollect
+
+Picks up all coins and tries to collects all secrets on the map automatically on Ctrl+P.
+
 ## Notes
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
