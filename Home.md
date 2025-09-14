@@ -115,7 +115,7 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
-* Use `summon` to spawn assets at player location, e.g. `summon Bush_C`.
+* Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `set` to set object properties.
 
 ## References
