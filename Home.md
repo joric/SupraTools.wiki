@@ -129,10 +129,9 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * https://joric.github.io/supraword/
 * https://github.com/w1zlm/supraworld-mods/
 
-### Cheat Engine
+### Misc
 
-* https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
-* https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
+* https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
 
 ### UE4SS
 
@@ -143,7 +142,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * https://pwmodding.wiki/docs/category/lua-modding Palworld modding wiki
 * https://modding.wiki/en/hogwartslegacy/developers/luaexamples Hogwarts Legacy modding examples
 
-### Misc
+### Cheat Engine
 
-* https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
-
+* https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
+* https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
