@@ -36,7 +36,7 @@ The scripts actually work with other Supra games, namely "Supraland", "Supraland
 
 ### Fast Travel
 
-Open ingame map, point cursor to location, press "T". It is very experimental, but works as a charm.
+Open ingame map, point cursor to location, press "F". It is very experimental, but works as a charm.
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
