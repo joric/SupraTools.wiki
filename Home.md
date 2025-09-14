@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ### Debug Camera
 
-Experimental teleport script (uses debug camera). 
+Experimental fly/teleport script (uses debug camera). 
 
 * Middle click to toggle fly mode
 * Left click to teleport to cursor
