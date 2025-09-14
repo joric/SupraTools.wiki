@@ -17,7 +17,6 @@ MinorVersion = 6
 
 * Run the game.
 * Check `ue4ss/UE4SS.log` for issues.
-* Read project wiki for details: https://github.com/joric/SupraTools/wiki
 
 ## Scripts
 
