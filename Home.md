@@ -6,7 +6,7 @@ Welcome to the SupraTools wiki! Also see [Supraworld](https://github.com/joric/s
 
 * Download latest UE4SS-RE: https://github.com/UE4SS-RE/RE-UE4SS/releases
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64`, next to `*Win64-Shipping exe`.
-* Copy all the files in the repository/archive to `ue4ss/Mods/Supratools` folder.
+* Copy all the files in the repository/archive to `ue4ss/Mods/SupraTools` folder.
 * UE 5.6.1+ releases (Supraworld) may need editing `ue4ss/UE4SS-settings.ini`, e.g.:
 
 ```ini
@@ -20,7 +20,7 @@ MinorVersion = 6
 
 ## Scripts
 
-After installation, the main script should be in the `Binaries/Win64/ue4ss/Mods/Supratools/main.lua`.
+After installation, the main script should be in the `Binaries/Win64/ue4ss/Mods/SupraTools/main.lua`.
 
 UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
