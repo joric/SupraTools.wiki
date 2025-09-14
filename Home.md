@@ -18,9 +18,9 @@ MinorVersion = 6
 * Run the game.
 * Check `ue4ss/UE4SS.log` for issues.
 
-Just to clarify, the main script should be in the `Binaries/Win64/ue4ss/Mods/Supratools/main.lua`.
-
 ## Scripts
+
+After installation, the main script should be in the `Binaries/Win64/ue4ss/Mods/Supratools/main.lua`.
 
 UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
 
