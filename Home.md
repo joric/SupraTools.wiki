@@ -18,6 +18,10 @@ MinorVersion = 6
 * Run the game.
 * Check `ue4ss/UE4SS.log` for issues.
 
+## Compatibility
+
+UE4SS for UE5.6+ works for UE4 games as well so you can use the same UE4SS version for UE4 games. Actually, all the scripts work with other Supra games besides Supraworld, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under".
+
 ## Scripts
 
 UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
@@ -31,8 +35,6 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 * <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit script file to change thing).
 * <kbd>RMB</kbd> - Remote Control (unlocks closed doors, opens boxes, etc.).
 * <kbd>R</kbd> - Suit Refill (first fill must be manual, it remembers the last fill).
-
-The scripts actually work with other Supra games, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under".
 
 ### Fast Travel
 
