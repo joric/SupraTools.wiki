@@ -117,11 +117,12 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 ## References
 
-* https://github.com/w1zlm/supraworld-mods
-* https://joric.github.io/supraword/
-* https://github.com/joric/supraworld/wiki/Modding
+### Related Projects
 
-## Documentation
+* https://joric.github.io/supraword/
+* https://github.com/w1zlm/supraworld-mods/
+
+### Misc
 
 * https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
 * https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
