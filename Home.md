@@ -85,7 +85,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much more convenient, you just call an API function on a hotkey.
 
 * You can dump lua API for all classes into the `Mods/shared/types` using `Dump Lua Bindings` (`Dumpers` tab).
-* You can get sponge suit in UE4SS game console (~) with "summon Inventory_SpongeSuit_C".
+* If you don't have a suit you can spawn it in UE4SS game console (~) with "summon Inventory_SpongeSuit_C".
 
 ### Unblock EA
 
