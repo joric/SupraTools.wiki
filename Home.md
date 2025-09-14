@@ -26,6 +26,12 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 
 The scripts actually work with other Supra games, namely "Supraland", "Supraland Crash" and "Suprland: Six Inches Under".
 
+### Fast Travel
+
+Open ingame map, point cursor to location, press "T". It is very experimental, but works as a charm.
+
+https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
+
 ### Debug Camera
 
 Experimental teleport script (uses debug camera). Middle click to fly, left click to teleport, mouse wheel to alter flying speed. Still occasionally crashes on teleport, despite time throttling and thread context. If you know how to fix the crashes, post the solution to issues.
@@ -33,12 +39,6 @@ Experimental teleport script (uses debug camera). Middle click to fly, left clic
 This script also fixes [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514) so you can use `toggledebugcamera` and `teleport` from console though the built-in teleport command only works for the line of sight.
 
 If it hangs on teleport, try replacing the whole UE4SS folder with a fresh one, it helps.
-
-### Fast Travel
-
-Open ingame map, point cursor to location, press "T". It is very experimental, but works as a charm.
-
-https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ### Spawn Things
 
