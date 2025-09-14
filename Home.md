@@ -106,7 +106,7 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 Picks up all coins and tries to collects all secrets on the map automatically (currently on <kbd>Ctrl</kbd>+<kbd>P</kbd>).
 
-## Notes
+## Development
 
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
