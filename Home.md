@@ -98,13 +98,12 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 
 ## Development
 
+* You can call functions from Debugging tools. E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open".
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
 * Teleport cheat `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
-
-You can call functions from Debugging tools. E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open".
 
 ## Console Commands
 
