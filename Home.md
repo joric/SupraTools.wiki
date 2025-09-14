@@ -50,17 +50,7 @@ If it hangs on teleport, try replacing the whole UE4SS folder with a fresh one, 
 
 ### Spawn Things
 
-Use `StaticFindObject` and deferred spawning:
-
-```lua
-local statics = UEHelpers.GetGameplayStatics
-local actorClass = StaticFindObject('/Supraworld/Levelobjects/Carriables/ButtonBattery.ButtonBattery_C')
-local transform = UEHelpers.GetKismetMathLibrary:MakeTransform(Location, Rotation, Scale)
-local deferredActor = statics.BeginDeferredActorSpawnFromClass(world, actorClass, transform, 0, nil, 0)
-statics.FinishSpawningActor(deferredActor, transform, 0)
-```
-
-It also has to be guarded with timeout and run in a game thread. 
+Use `StaticFindObject` and deferred spawning. It also has to be guarded with timeout and run in a game thread. 
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
