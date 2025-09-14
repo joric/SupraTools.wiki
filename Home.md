@@ -52,9 +52,9 @@ Experimental fly/teleport script (uses debug camera).
 * Left click to teleport to cursor
 * Rotate mouse wheel to alter flying speed (Use it!)
 
-Still occasionally crashes on teleport, despite time throttling and thread context. If you know how to fix the crashes, post the solution to issues. This script also fixes [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514) so you can use `toggledebugcamera` and `teleport` from console though the built-in teleport command only works for the line of sight.
+The script also fixes [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514) so you can use `toggledebugcamera` and `teleport` from console though the built-in teleport command only works for the line of sight.
 
-If it hangs on teleport, try replacing the whole UE4SS folder with a fresh one, it helps.
+Still occasionally crashes on teleport, despite time throttling and thread context. If you know how to fix the crashes, post the solution to issues. If it hangs on teleport, try replacing the whole UE4SS folder with a fresh one, it helps.
 
 ### Spawn Things
 
