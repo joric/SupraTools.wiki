@@ -74,7 +74,7 @@ Use `StaticFindObject` and deferred spawning. It also has to be guarded with tim
 
 </details>
 
-I will probably add UI later. You can also spawn items using `summon` console command, e.g. `summon Bush_C`.
+I will probably add UI later. You can also spawn items using `summon` console command (~), e.g. `summon Bush_C`.
 
 ### Suit Refill
 
