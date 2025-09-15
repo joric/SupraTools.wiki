@@ -146,8 +146,8 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 ### Related Projects
 
-* https://github.com/joric/supraworld/ Supraworld Interactive Map
-* https://github.com/w1zlm/supraworld-mods/ BP Mod for Supraworld with in-game controls
+* https://github.com/joric/supraworld Supraworld Interactive Map
+* https://github.com/w1zlm/supraworld-mods BP Mod for Supraworld with in-game controls
 * https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
 
 ### Misc
