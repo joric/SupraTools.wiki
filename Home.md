@@ -128,10 +128,10 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 ## Scripting
 
 * Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
-* Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
+* Avoid `FindFirstOf("Character")` for getting a player, because it's also a newly-created enemy in the fight scenes.
 
 ## Console Commands
 
