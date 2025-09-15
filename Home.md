@@ -119,7 +119,7 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 
 * Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
-* Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
+* Debug camera `FindFirstOf("DebugCameraController")` needs valid `CheatManager` property to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 
