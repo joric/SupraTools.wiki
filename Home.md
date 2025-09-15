@@ -42,7 +42,12 @@ Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd
 
 Open ingame map, point cursor to location, press "F". It is very experimental, but works as a charm.
 
+<details>
+<summary>Fast Travel (click to expand)</summary>
+
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
+
+</details>
 
 If you didn't pick a map ability yet, use `summon ShopItem_PlayerMap_C` in the game console (~).
 
@@ -62,7 +67,12 @@ Still occasionally crashes on teleport, despite time throttling and thread conte
 
 Use `StaticFindObject` and deferred spawning. It also has to be guarded with timeout and run in a game thread. 
 
+<details>
+<summary>Spawn Things (click to expand)</summary>
+
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
+
+</summary>
 
 I will probably add UI later. You can also spawn items using `summon` console command, e.g. `summon Bush_C`.
 
