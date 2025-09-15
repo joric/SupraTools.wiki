@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 </details>
 
-If you didn't pick a map ability yet, use `summon ShopItem_PlayerMap_C` in the game console (~).
+If you didn't pick the map ability yet, use `summon ShopItem_PlayerMap_C` in the game console (~).
 
 ### Debug Camera
 
