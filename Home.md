@@ -109,12 +109,20 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 
 ## Development
 
+* Enable EU4SS GUI console with `GuiConsoleEnabled = 1` and `bUseUObjectArrayCache = true` so you can access Live View.
+* Export the game resources with FModel (you can generate mapping file from Dampers tab - Generate .usmap file).
+* Dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with Console - Dump Objects and Properties
+* Dump the full API with Dumpers - Generate Lua Types (saves properties and API calls in `ue4ss/Mods/shared/types`)
+* You can call functions from GUI console, by getting the name with F3 (LineTraceMod) and searching the object name.
+
+## Scripting
+
+* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Do not use `FindFirstOf("Character")` to get the player, because it's also a newly-created enemy in the fight scenes.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
-* You can call functions from Debugging tools (`GuiConsoleEnabled = 1`). E.g. you can open the door by looking for its name in Live View (use F3 in LineTraceMod to get the name), opening "Find Functions" and calling "Open".
 
 ## Console Commands
 
