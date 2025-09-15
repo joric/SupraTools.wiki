@@ -72,7 +72,7 @@ Use `StaticFindObject` and deferred spawning. It also has to be guarded with tim
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
-</summary>
+</details>
 
 I will probably add UI later. You can also spawn items using `summon` console command, e.g. `summon Bush_C`.
 
