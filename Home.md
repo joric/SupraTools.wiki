@@ -99,13 +99,13 @@ Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much more convenien
 
 Unblocks Early Access walls (sets collision to false) automatically on load.
 
-### Remote Control
-
-Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click.
-
 ### Autocollect
 
-Picks up all coins and tries to collects all secrets on the map automatically (currently on <kbd>Ctrl</kbd>+<kbd>P</kbd>).
+Picks up all coins and tries to collects all secrets on the map automatically (currently uses <kbd>Ctrl</kbd>+<kbd>P</kbd>).
+
+### Remote Control
+
+Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
 
 ## Development
 
