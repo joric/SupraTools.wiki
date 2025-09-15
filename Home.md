@@ -150,10 +150,6 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * https://github.com/w1zlm/supraworld-mods BP Mod for Supraworld with in-game controls
 * https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
 
-### Misc
-
-* https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
-
 ### UE4SS
 
 * https://discord.gg/TBu8mh2UHA UE4SS Discord (read [Making a BP mod discussion](https://discord.com/channels/1148976194050605066/1148978383867351050/1408684105704542270) there)
@@ -166,3 +162,8 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 * https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
 * https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
+
+### Misc
+
+* https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
+* https://next.nexusmods.com/profile/iamjoric My profile on Nexus Mods
