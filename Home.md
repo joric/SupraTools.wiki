@@ -122,7 +122,6 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` property to untoggle.
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but uses collisions and needs line of sight.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
-* Use "F3" key to see the class name of the object you're looking at in the UE4SS console (default `LineTraceMod`).
 
 ## Console Commands
 
