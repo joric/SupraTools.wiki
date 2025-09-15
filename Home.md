@@ -148,6 +148,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 
 * https://github.com/joric/supraworld/ Supraworld Interactive Map
 * https://github.com/w1zlm/supraworld-mods/ BP Mod for Supraworld with in-game controls
+* https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
 
 ### Misc
 
@@ -158,7 +159,6 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * https://discord.gg/TBu8mh2UHA UE4SS Discord (read [Making a BP mod discussion](https://discord.com/channels/1148976194050605066/1148978383867351050/1408684105704542270) there)
 * https://github.com/UE4SS-RE/RE-UE4SS/pull/972 Added UE4SS support for UE 5.6 (2025-08-22)
 * https://github.com/UE4SS-RE/RE-UE4SS/issues/514 toggledebugcamera not "untoggling"
-* https://github.com/Lpsd/FastTravelAnywhere FastTravelAnywhere Mod for Stalker 2
 * https://pwmodding.wiki/docs/category/lua-modding Palworld modding wiki
 * https://modding.wiki/en/hogwartslegacy/developers/luaexamples Hogwarts Legacy modding examples
 
