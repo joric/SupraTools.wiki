@@ -26,7 +26,7 @@ UE4SS for UE5.6+ works for UE4 games as well. Actually, all the scripts work wit
 
 ## Scripts
 
-UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need scripts.
+UE4SS enables console, but standard cheats don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts).
 
 The main script is `Binaries/Win64/ue4ss/Mods/SupraTools/main.lua`, start the game from anywhere and it runs automatically.
 
