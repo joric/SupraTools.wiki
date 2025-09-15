@@ -162,4 +162,4 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 ### Misc
 
 * https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
-* https://next.nexusmods.com/profile/iamjoric My profile on Nexus Mods
+* https://next.nexusmods.com/profile/iamjoric My profile on NexusMods
