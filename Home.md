@@ -61,7 +61,7 @@ Still occasionally crashes on teleport, despite time throttling and thread conte
 
 ### Spawn Things
 
-Use `StaticFindObject` and deferred spawning. It also has to be guarded with timeout and run in a game thread. 
+Uses `StaticFindObject` and deferred spawning. It also has to be guarded with timeout and run in a game thread. 
 
 <details>
 <summary>Picture (click to expand)</summary>
