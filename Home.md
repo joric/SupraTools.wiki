@@ -165,4 +165,5 @@ I don't know how to grant Abilites in scripting yet. In Supraworld 7925 you can 
 ### Other
 
 * https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
+* https://www.wemod.com/cheats/supraworld-trainers WeMod Supraworld cheats
 * https://next.nexusmods.com/profile/iamjoric My profile on NexusMods
