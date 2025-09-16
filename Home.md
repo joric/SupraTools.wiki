@@ -128,6 +128,10 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Avoid `FindFirstOf("Character")` for getting a player, because it's also a newly-created enemy in the fight scenes.
 
+## Misc
+
+I don't know how to grant Abilites in scripting yet. In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling SetExists but it's just empty. There are few abilities that have shop item interface and can be summoned in the console, namely `ShopItem_PlayerMap`, `ShopItem_SpongeSuit_C` and `ShopItem_SolverGuidePage`.
+
 ## Console Commands
 
 UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
