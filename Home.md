@@ -128,10 +128,6 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Avoid `FindFirstOf("Character")` for getting a player, because it's also a newly-created enemy in the fight scenes.
 
-## Misc
-
-I don't know how to grant Abilites in scripting yet. In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling SetExists but it's just empty. The Spark ability tagged in the Act2 secret area doesn't seem implemented in this build. d There are few abilities that have shop item interface and can be summoned in the console, namely `ShopItem_PlayerMap_C`, `ShopItem_SpongeSuit_C` and `ShopItem_SolverGuidePage`.
-
 ## Console Commands
 
 UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
@@ -140,6 +136,10 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
 * Use `set` to set object properties.
+
+## Misc
+
+I don't know how to grant Abilites in scripting yet. In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling SetExists but it's just empty. The Spark ability tagged in the Act2 secret area doesn't seem implemented in this build. d There are few abilities that have shop item interface and can be summoned in the console, namely `ShopItem_PlayerMap_C`, `ShopItem_SpongeSuit_C` and `ShopItem_SolverGuidePage`.
 
 ## References
 
@@ -162,7 +162,7 @@ UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or 
 * https://www.unknowncheats.me/forum/cheat-engine-tables/713909-supraworld.html Supraworld Cheat Engine table
 * https://fearlessrevolution.com/viewtopic.php?f=4&t=36405 Supraworld Cheat Engine table (flight mode)
 
-### Misc
+### Other
 
 * https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
 * https://next.nexusmods.com/profile/iamjoric My profile on NexusMods
