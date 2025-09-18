@@ -120,7 +120,7 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 * Export Lua bindings with `Dumpers` - `Generate Lua Types` (saves properties and API calls in `ue4ss/Mods/shared/types`)
 * You can call functions from GUI console, by getting the name with F3 (LineTraceMod) and searching the object name.
 
-## Hints
+## Scripting
 
 * Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
