@@ -168,4 +168,4 @@ You can get the force cube in the very beginning, if you teleport outside of the
 
 * https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
 * https://www.wemod.com/cheats/supraworld-trainers WeMod Supraworld cheats
-* https://next.nexusmods.com/profile/iamjoric My profile on NexusMods
+* https://www.nexusmods.com/supraworld/mods/1 SupraTools on NexusMods
