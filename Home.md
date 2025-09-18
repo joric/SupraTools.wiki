@@ -114,12 +114,15 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 ## Development
 
-* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true` (for Live View).
 * Export the game resources with [FModel](https://fmodel.app/) (you can generate mapping file from `Dampers` - `Generate .usmap file`).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
 * Export Lua bindings with `Dumpers` - `Generate Lua Types` (saves properties and API calls in `ue4ss/Mods/shared/types`)
 * You can call functions from GUI console, by getting the name with F3 (LineTraceMod) and searching the object name.
+
+## Hints
+
+* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
