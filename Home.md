@@ -130,7 +130,7 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 ## Console Commands
 
-UE4SS adds some console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
+UE4SS adds some working console commands to the game console enabled by <kbd>~</kbd> or <kbd>F10</kbd> (standard `ConsoleCommandsMod`).
 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
