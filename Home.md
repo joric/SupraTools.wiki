@@ -112,7 +112,7 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 
 Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
 
-## Development
+## Prerequisites
 
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true` (for Live View).
 * Export the game resources with [FModel](https://fmodel.app/) (you can generate mapping file from `Dampers` - `Generate .usmap file`).
