@@ -135,7 +135,7 @@ UE4SS adds some working console commands to the game console enabled by <kbd>~</
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
-* Use `set` to set object properties.
+* Use `set` to set object properties (examples pending).
 
 ## Misc
 
