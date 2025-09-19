@@ -118,7 +118,7 @@ There scripts are under construction, may be unpiblished (repository-only).
 * Skip Cutscenes - Currently on "Ctrl+S". Removes cutscene volumes (skipping may break the game) and stops cinematics.
 * Game Stats - Tries to add in-game UI on Ctlr+Z, fails miserably (hangs on SetText).
 
-### Abilities
+### Misc
 
 I don't know how to grant all Abilites in scripting yet. There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage`. Other abilities don't have shopitem instances.
 
