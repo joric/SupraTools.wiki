@@ -118,6 +118,12 @@ There scripts are under construction, may be unpiblished (repository-only).
 * Skip Cutscenes - Currently on "Ctrl+Z". Removes cutscene volumes (skipping may break the game) and stops cinematics.
 * Game Stats - Tries to add in-game UI on Ctlr+X, fails miserably (hangs on SetText).
 
+### Misc
+
+I don't know how to grant Abilites in scripting yet. In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling `SetExists` but it's just empty. The Spark ability, tagged in the Act2 secret area doesn't seem implemented in this build. There are few abilities that have shop item interface and can be summoned in the console, namely `ShopItem_PlayerMap_C`, `ShopItem_SpongeSuit_C` and `ShopItem_SolverGuidePage` (you can browse items from the FModel export directory, `Exports\Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content`).
+
+You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume.
+
 ## Development
 
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true` (for Live View).
@@ -142,12 +148,6 @@ UE4SS adds some working console commands to the game console enabled by <kbd>~</
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
 * Use `set` to set object properties (example pending).
-
-## Misc
-
-I don't know how to grant Abilites in scripting yet. In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling `SetExists` but it's just empty. The Spark ability, tagged in the Act2 secret area doesn't seem implemented in this build. There are few abilities that have shop item interface and can be summoned in the console, namely `ShopItem_PlayerMap_C`, `ShopItem_SpongeSuit_C` and `ShopItem_SolverGuidePage` (you can browse items from the FModel export directory, `Exports\Supraworld\Plugins\GameFeatures\Supraworld\Supraworld\Content`).
-
-You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume.
 
 ## References
 
