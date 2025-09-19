@@ -104,15 +104,27 @@ Unblocks Early Access walls (sets wall collision to false) automatically on load
 
 ### Autocollect
 
-Picks up all coins and tries to collects all secrets on the map automatically (currently uses <kbd>Ctrl</kbd>+<kbd>P</kbd>).
+Picks up all coins and tries to collects all secrets on the map automatically (currently uses "Ctrl+P").
 
 ### Remote Control
 
 Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
 
-### Grab Object
+### Experimental
 
-Grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key. Currently unpiblished (repository only).
+There scripts are under construction, may be unpiblished (repository-only).
+
+#### Grab Object
+
+Grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key.
+
+#### Game Stats
+
+Tries to add in-game UI, fails miserably.
+
+#### Skip Cutscenes
+
+Tries to remove all the cutscene volumes and skip cinematics. Currently on "Ctrl+Z".
 
 ## Development
 
