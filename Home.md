@@ -4,7 +4,7 @@ Welcome to the SupraTools wiki! Also see [Supraworld](https://github.com/joric/s
 
 ## Installation
 
-* Download latest experimental UE4SS-RE: https://github.com/UE4SS-RE/RE-UE4SS/releases
+* Download latest experimental UE4SS-RE: https://github.com/UE4SS-RE/RE-UE4SS/releases, e.g. [UE4SS_v3.0.1-526-g0967ff5.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/UE4SS_v3.0.1-526-g0967ff5.zip).
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64`, next to Win64 shipping exe.
 * Copy all files from [repository/release](https://github.com/joric/SupraTools/releases) to `ue4ss/Mods/SupraTools` (e.g. `ue4ss/Mods/SupraTools/Scripts/main.lua`).
 * UE 5.6.1+ releases (Supraworld 7708+) need editing `ue4ss/UE4SS-settings.ini`, e.g.:
@@ -17,8 +17,6 @@ MinorVersion = 6
 
 * Run the game.
 * Check `ue4ss/UE4SS.log` for issues.
-
-The last UE4SS version proven to work is [UE4SS_v3.0.1-526-g0967ff5.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/UE4SS_v3.0.1-526-g0967ff5.zip). Put ue4ss folder and dll next to the shipping exe at `Binaries/Win64/` (the main script should be at `Binaries/Win64/ue4ss/Mods/SupraTools/main.lua`).
 
 UE4SS for UE5.6+ works for UE4 games as well. Actually, all the scripts work with all Supra games: [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/). You can use the same ue4ss version, it works.
 
