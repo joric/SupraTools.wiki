@@ -110,6 +110,10 @@ Picks up all coins and tries to collects all secrets on the map automatically (c
 
 Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
 
+### Grab Object
+
+Grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key. Currently only in the repository.
+
 ## Development
 
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true` (for Live View).
