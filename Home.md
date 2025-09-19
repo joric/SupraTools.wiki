@@ -6,7 +6,7 @@ Welcome to the SupraTools wiki! Also see [Supraworld](https://github.com/joric/s
 
 * Download latest experimental UE4SS-RE: https://github.com/UE4SS-RE/RE-UE4SS/releases
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64`, next to `*Win64-Shipping exe`.
-* Copy root (`SupraTools`) directory from the [repository/release](https://github.com/joric/SupraTools/releases) to the `ue4ss/Mods` folder (create if necessary).
+* Copy files from [repository/release](https://github.com/joric/SupraTools/releases) to the `ue4ss/Mods/Supratools` folder.
 * UE 5.6.1+ releases (Supraworld 7708+) need editing `ue4ss/UE4SS-settings.ini`, e.g.:
 
 ```ini
