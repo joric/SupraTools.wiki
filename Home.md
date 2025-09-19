@@ -130,9 +130,6 @@ You can get the force cube in the very beginning, if you teleport outside of the
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
 * Export Lua bindings with `Dumpers` - `Generate Lua Types` (saves properties and API calls in `ue4ss/Mods/shared/types`)
 * You can call functions from GUI console, by getting the name with F3 (LineTraceMod) and searching the object name.
-
-## Scripting
-
 * Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
