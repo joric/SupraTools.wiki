@@ -126,7 +126,7 @@ You can get the force cube in the very beginning, if you teleport outside of the
 ## Development
 
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true` (for Live View).
-* Export the game resources with [FModel](https://fmodel.app/) (you can generate mapping file from `Dampers` - `Generate .usmap file`).
+* Export the game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
 * Export Lua bindings with `Dumpers` - `Generate Lua Types` (saves properties and API calls in `ue4ss/Mods/shared/types`)
 * You can call functions from GUI console, by getting the name with F3 (LineTraceMod) and searching the object name.
