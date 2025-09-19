@@ -114,17 +114,9 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 There scripts are under construction, may be unpiblished (repository-only).
 
-#### Grab Object
-
-Grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key.
-
-#### Game Stats
-
-Tries to add in-game UI, fails miserably.
-
-#### Skip Cutscenes
-
-Tries to remove all the cutscene volumes and skip cinematics. Currently on "Ctrl+Z".
+* Grab Object - grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key.
+* Game Stats - Tries to add in-game UI, fails miserably.
+* Skip Cutscenes - Tries to remove all the cutscene volumes and skip cinematics. Currently on "Ctrl+Z".
 
 ## Development
 
