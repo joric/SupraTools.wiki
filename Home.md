@@ -102,10 +102,6 @@ If you don't have a suit you can spawn it in UE4SS game console (~) with `summon
 
 Unblocks Early Access walls (sets wall collision to false) automatically on load.
 
-### Autocollect
-
-Picks up all coins and tries to collects all secrets on the map automatically (currently uses "Ctrl+P").
-
 ### Remote Control
 
 Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
@@ -115,8 +111,9 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 There scripts are under construction, may be unpiblished (repository-only).
 
 * Grab Object - Uses "G" key. Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
-* Skip Cutscenes - Currently on "Ctrl+S". Removes cutscene volumes (skipping may break the game) and stops cinematics.
-* Game Stats - Tries to add in-game UI on Ctlr+Z, fails miserably (hangs on SetText).
+* Autocollect - Currently on "Ctrl+F". Picks up all coins and tries to collects all secrets on the map automatically. .
+* Skip Cutscenes - Currently on "Ctrl+C". Removes cutscene volumes (skipping may break the game) and stops cinematics.
+* Game Stats - Currently on "Ctlr+Z". Tries to add in-game UI, fails miserably (hangs on SetText).
 
 ### Misc
 
