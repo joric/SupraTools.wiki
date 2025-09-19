@@ -112,7 +112,7 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 ### Grab Object
 
-Grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key. Currently only in the repository.
+Grabs carriable objects (eggs, hats, magnets) from the distance. Uses "G" key. Currently unpiblished (repository only).
 
 ## Development
 
