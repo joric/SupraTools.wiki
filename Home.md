@@ -48,12 +48,16 @@ There are few abilities that have shop item interface and can be summoned in the
 
 <details>
 <summary>Shield ability (click to expand)</summary>
+
 ![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
+
 </details>
 
 <details>
 <summary>Abilities list (click to expand)</summary>
+
 ![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
+
 </details>
 
 ### Fast Travel
