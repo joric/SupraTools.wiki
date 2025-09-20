@@ -22,7 +22,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, all the scripts wor
 
 ## Scripts
 
-UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod). Use repository for new version.
+UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod).
 
 Script | Key | Version | Comment
 :--|:--:|:--:|:--
@@ -36,6 +36,8 @@ Game Stats | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on
 Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
 Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene volumes (skipping may break the game) and stops cinematics.
 Grant Ability | Ctrl+G | 1.0.1 | Grants abilities from list (no Force cube, because it's legacy ability)
+
+Use repository for the new version if it's unpublished.
 
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
