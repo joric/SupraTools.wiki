@@ -27,11 +27,11 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 Script | Key | Comment
 ---|---|---
 Fast Travel | F | Fast Travel (teleport to mouse location, you must have the game map opened)
+Suit Refill | R | Sponge Suit Refill (first fill must be manual)
+Grab Object | G | Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
 Debug Camera | MMB | toggles Debug Camera mode, LMB to teleport player to mouse target
 Spawn Things | Ctrl+RMB | Spawns things at cursor (currently sponge suit)
 Remote Control | RMB | Remote Control (unlocks closed doors, opens boxes, etc.)
-Suit Refill | R | Sponge Suit Refill (first fill must be manual)
-Grab Object | G | Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
 Game Stats | Ctlr+Z | Tries to add in-game UI, fails miserably (hangs on SetText).
 Autocollect | Ctrl+X | Picks up all coins and tries to collects all secrets on the map automatically.
 Skip Cutscenes | Ctrl+C | Removes cutscene volumes (skipping may break the game) and stops cinematics.
