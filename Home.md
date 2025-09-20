@@ -43,7 +43,7 @@ There are few abilities that have shop item interface and can be summoned in the
 
 * The Spark ability ("Use pointy metal ends to zap through them."), tagged in the Act2 secret area doesn't seem implemented in this build (7925), it doesn't look like an upgrade and there are no input actions for it.
 * MindVision ability can be obtained from the egg in the vacuum machine (using cheat engine flying mode), but it doesn't do much, it just of puts the player in a selected pawn that doesn't move (hold E to apply).
-* MindPosession (upgrade to MindVision that adds controls) doesn't seem fully implemented, I commented it out as it may break your save. It's only available via inventory. You can try to apply SetExists to the corresponding egg but it just appears empty.
+* MindPosession (upgrade to MindVision that adds controls) may permanently break your controls, so I commented it out. It's only available via inventory. You can try to apply SetExists to the corresponding egg but it just appears empty.
 * Force Cube is legacy ability, so it cannot be granted with Lyra. You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
 
 <details>
