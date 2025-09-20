@@ -24,13 +24,12 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, all the scripts wor
 
 UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod).
 
-Hotkeys are subject to change and I usually reserve <kbd>Q</kbd> and <kbd>Z</kbd> for quicksave/quickload so, the current hotkeys are:
-
-* <kbd>F</kbd> - Fast Travel (teleport to mouse location, you must have the game map opened in the game inventory).
-* <kbd>MMB</kbd> - toggles Debug Camera mode, <kbd>LMB</kbd> to teleport player to mouse target.
-* <kbd>Ctrl</kbd> + <kbd>RMB</kbd> - Spawn Things (experimental, edit script file to change thing).
-* <kbd>RMB</kbd> - Remote Control (unlocks closed doors, opens boxes, etc.).
-* <kbd>R</kbd> - Suit Refill (first fill must be manual, it remembers the last fill).
+Script | Key | Comment
+Fast Travel | F | Fast Travel (teleport to mouse location, you must have the game map opened)
+Debug Camera | MMB | toggles Debug Camera mode, LMB to teleport player to mouse target
+Spawn Things | Ctrl+RMB | Spawns things at cursor (currently sponge suit)
+Remote Control | RMB | Remote Control (unlocks closed doors, opens boxes, etc.)
+Suit Refill | R | Sponge Suit Refill (first fill must be manual)
 
 ### Fast Travel
 
