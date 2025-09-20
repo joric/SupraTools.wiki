@@ -25,7 +25,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, all the scripts wor
 UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod).
 
 Script | Key | Version | Comment
----|---|---|---
+:--|:--:|:--:|:--
 Fast Travel | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
 Suit Refill | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 Debug Camera | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
