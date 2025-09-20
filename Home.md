@@ -24,18 +24,18 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, all the scripts wor
 
 UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod).
 
-Script | Key | Comment
+Script | Key | Version | Comment
 ---|---|---
-Fast Travel | F | Fast Travel (teleport to mouse location, you must have the game map opened)
-Suit Refill | R | Sponge Suit Refill (first fill must be manual)
-Grab Object | G | Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
-Debug Camera | MMB | toggles Debug Camera mode, LMB to teleport player to mouse target
-Spawn Things | Ctrl+RMB | Spawns things at cursor (currently sponge suit)
-Remote Control | RMB | Remote Control (unlocks closed doors, opens boxes, etc.)
-Game Stats | Ctlr+Z | Tries to add in-game UI, fails miserably (hangs on SetText).
-Autocollect | Ctrl+X | Picks up all coins and tries to collects all secrets on the map automatically.
-Skip Cutscenes | Ctrl+C | Removes cutscene volumes (skipping may break the game) and stops cinematics.
-Grant Ability | Ctrl+G | Grants abilities from list (no Force cube, because it's legacy ability)
+Fast Travel | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
+Suit Refill | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
+Debug Camera | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
+Spawn Things | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
+Remote Control | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
+Grab Object | G | 1.0.1 | Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
+Game Stats | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
+Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
+Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene volumes (skipping may break the game) and stops cinematics.
+Grant Ability | Ctrl+G | 1.0.1 | Grants abilities from list (no Force cube, because it's legacy ability)
 
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
