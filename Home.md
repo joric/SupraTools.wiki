@@ -110,10 +110,13 @@ Unlocks closed doors, opens boxes, flips switches, presses buttons from far away
 
 There scripts are under construction, may be unpiblished (repository-only).
 
-* Grab Object - Uses "G" key. Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
-* Game Stats - Currently on "Ctlr+Z". Tries to add in-game UI, fails miserably (hangs on SetText).
-* Autocollect - Currently on "Ctrl+X". Picks up all coins and tries to collects all secrets on the map automatically.
-* Skip Cutscenes - Currently on "Ctrl+C". Removes cutscene volumes (skipping may break the game) and stops cinematics.
+Script | Key | Comment
+---|---|---
+Grab Object | G | Grabs carriable objects (eggs, hats, magnets) from the distance. Sometimes grabs statics.
+Game Stats | Ctlr+Z | Tries to add in-game UI, fails miserably (hangs on SetText).
+Autocollect | Ctrl+X | Picks up all coins and tries to collects all secrets on the map automatically.
+Skip Cutscenes | Ctrl+C | Removes cutscene volumes (skipping may break the game) and stops cinematics.
+Grant Ability | Ctrl+G | Grants abilities from list (no Force cube, because it's legacy ability)
 
 ### Misc
 
