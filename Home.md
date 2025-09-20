@@ -22,7 +22,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, all the scripts wor
 
 ## Scripts
 
-UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod).
+UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod). Use repository for new version.
 
 Script | Key | Version | Comment
 :--|:--:|:--:|:--
