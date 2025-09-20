@@ -42,6 +42,14 @@ Autocollect | Ctrl+X | Picks up all coins and tries to collects all secrets on t
 Skip Cutscenes | Ctrl+C | Removes cutscene volumes (skipping may break the game) and stops cinematics.
 Grant Ability | Ctrl+G | Grants abilities from list (no Force cube, because it's legacy ability)
 
+### Misc
+
+There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
+
+In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling `SetExists` but it's just empty. The Spark ability, tagged in the Act2 secret area doesn't seem implemented in this build.
+
+You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
+
 ### Fast Travel
 
 Open ingame map, point cursor to location, press "F". It is very experimental, but works as a charm.
@@ -115,14 +123,6 @@ Unblocks Early Access walls (sets wall collision to false) automatically on load
 ### Remote Control
 
 Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
-
-### Misc
-
-I don't know how to grant all Abilites in scripting yet. There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
-
-In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling `SetExists` but it's just empty. The Spark ability, tagged in the Act2 secret area doesn't seem implemented in this build.
-
-You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
 
 ## Development
 
