@@ -44,9 +44,10 @@ Grant Ability | Ctrl+G | Grants abilities from list (no Force cube, because it's
 
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
-In Supraworld 7925 you can get MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move. The MindPossession egg can be spawned by calling `SetExists` but it's just empty. The Spark ability, tagged in the Act2 secret area doesn't seem implemented in this build.
-
-You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
+* The Spark ability (traveling through pointy metal things), tagged in the Act2 secret area doesn't seem implemented in this build (7925).
+* MindVision ability from the egg in the vacuum machine using cheat engine flying mode, but it doesn't do much, it just of puts the player in a selected pawn that doesn't move.
+* MindPosession doesn't seem fully implemented, so it may break your save (Hold E to posess someone)
+* Force Cube is legacy ability, so it cannot be granted the usual way. You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
 
 ### Fast Travel
 
