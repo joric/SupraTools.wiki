@@ -81,28 +81,28 @@ If you don't have a suit you can spawn it in UE4SS game console (~) with `summon
 ## Pictures
 
 <details>
-<summary>Shield ability (click to expand)</summary>
+<summary>Shield ability</summary>
 
 ![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
 
 </details>
 
 <details>
-<summary>Abilities list (click to expand)</summary>
+<summary>Abilities list</summary>
 
 ![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
 
 </details>
 
 <details>
-<summary>Fast Travel (click to expand)</summary>
+<summary>Fast Travel</summary>
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 </details>
 
 <details>
-<summary>Spawn Things (click to expand)</summary>
+<summary>Spawn Things</summary>
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
