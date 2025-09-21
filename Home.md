@@ -40,6 +40,8 @@ Grant Ability | Ctrl+G | 1.0.1 | Grants all abilities (no Force cube, because it
 
 Some scripts may be unpublished, use repository for the latest version.
 
+## Abilities
+
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
 * The Spark ability ("Use pointy metal ends to zap through them."), tagged in one secret area and in the room with corks (someone zaps through the wall after the dialogue) doesn't seem implemented in 7925, there is no IA (input actions) for it.
@@ -75,7 +77,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 </details>
 
-### Suit Refill
+## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
 
