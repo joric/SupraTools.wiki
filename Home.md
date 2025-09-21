@@ -1,6 +1,7 @@
 Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://github.com/joric/supraworld/wiki/) wiki.
 
 * Repository: https://github.com/joric/SupraTools/
+* Nexus Mods: https://www.nexusmods.com/supraworld/mods/1
 
 ## Installation
 
@@ -155,4 +156,3 @@ UE4SS adds some working console commands to the game console enabled by <kbd>~</
 * https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
 * https://www.wemod.com/cheats/supraworld-trainers WeMod Supraworld cheats
 * https://github.com/Nexus-Mods/Vortex/wiki/MODDINGWIKI-Developers-General-Packaging-an-extension
-* https://www.nexusmods.com/supraworld/mods/1 SupraTools on NexusMods
