@@ -34,7 +34,7 @@ Remote Control | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes
 Grab Object | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 Game Stats | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
-Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene volumes (skipping may break the game) and stops cinematics.
+Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
 Grant Ability | Ctrl+G | 1.0.1 | Grants abilities from list (no Force cube, because it's legacy ability)
 
 Some scripts may be unpublished, use repository for the latest version.
