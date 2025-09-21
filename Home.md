@@ -31,13 +31,14 @@ Suit Refill | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 Debug Camera | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
 Spawn Things | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
 Remote Control | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
+Ublock EA | - | 1.0.0 | Unblocks Early Access walls (sets clipping to false)
 Grab Object | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 Game Stats | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
 Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
 Grant Ability | Ctrl+G | 1.0.1 | Grants all abilities (no Force cube, because it's legacy ability)
 
-Some scripts may be unpublished, use repository for the latest version. Some scripts load without shortcuts (Unblock EA).
+Some scripts may be unpublished, use repository for the latest version.
 
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
@@ -60,43 +61,19 @@ There are few abilities that have shop item interface and can be summoned in the
 
 </details>
 
-### Fast Travel
-
-Open ingame map, point cursor to location, press "F". It is very experimental, but works as a charm.
-
 <details>
-<summary>Video (click to expand)</summary>
+<summary>Fast Travel (click to expand)</summary>
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 </details>
 
-If you didn't pick the map ability yet, use `summon ShopItem_PlayerMap_C` in the game console (~).
-
-### Debug Camera
-
-Experimental fly/teleport script (uses debug camera). 
-
-* Middle click to toggle fly mode
-* Left click to teleport to cursor
-* Rotate mouse wheel to alter flying speed (Use it!)
-
-The script also fixes [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514) so you can use `toggledebugcamera` and `teleport` from console (~) though the built-in teleport command only works for the line of sight.
-
-Still occasionally crashes on teleport, despite time throttling and thread context. If you know how to fix the crashes, post the solution to issues. If it constantly hangs on teleport, try replacing the UE4SS folder with a fresh one, it helps.
-
-### Spawn Things
-
-Uses `StaticFindObject` and deferred spawning. It also has to be guarded with timeout and run in a game thread. 
-
 <details>
-<summary>Picture (click to expand)</summary>
+<summary>Spawn Things (click to expand)</summary>
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 
 </details>
-
-I will probably add UI later. You can also spawn items using `summon` console command (~), e.g. `summon Bush_C`.
 
 ### Suit Refill
 
@@ -125,14 +102,6 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much easier, you just call an API function on "R".
 
 If you don't have a suit you can spawn it in UE4SS game console (~) with `summon Shopitem_SpongeSuit_C`.
-
-### Unblock EA
-
-Unblocks Early Access walls (sets wall collision to false) automatically on load.
-
-### Remote Control
-
-Unlocks closed doors, opens boxes, flips switches, presses buttons from far away on right mouse click. Very handy!
 
 ## Development
 
