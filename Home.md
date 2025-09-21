@@ -1,7 +1,7 @@
 Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://github.com/joric/supraworld/wiki/) wiki.
 
-* Repository: https://github.com/joric/SupraTools/
 * Nexus Mods: https://www.nexusmods.com/supraworld/mods/1
+* Repository: https://github.com/joric/SupraTools/
 
 ## Installation
 
