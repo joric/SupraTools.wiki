@@ -37,7 +37,7 @@ Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secr
 Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
 Grant Ability | Ctrl+G | 1.0.1 | Grants all abilities (no Force cube, because it's legacy ability)
 
-Some scripts may be unpublished, use repository for the latest version. Some scripts run on load without shortcuts (Unblock EA).
+Some scripts may be unpublished, use repository for the latest version. Some scripts load without shortcuts (Unblock EA).
 
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
