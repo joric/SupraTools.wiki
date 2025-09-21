@@ -31,7 +31,7 @@ Suit Refill | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 Debug Camera | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
 Spawn Things | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
 Remote Control | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
-Ublock EA | - | 1.0.0 | Unblocks Early Access walls (sets clipping to false)
+Ublock EA | - | 1.0.0 | Unblocks Early Access walls automatically on load (sets clipping to false)
 Grab Object | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 Game Stats | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
