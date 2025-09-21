@@ -1,6 +1,6 @@
 Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://github.com/joric/supraworld/wiki/) wiki.
 
-* Source code: https://github.com/joric/SupraTools/
+* Repository: https://github.com/joric/SupraTools/
 
 ## Installation
 
