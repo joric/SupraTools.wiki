@@ -49,34 +49,6 @@ There are few abilities that have shop item interface and can be summoned in the
 * MindPosession (upgrade to MindVision that adds controls) is unfinished and permanently breaks your controls, so I commented it out. There's a hidden egg with MindPosession but it just appears empty if you call SetExists on it.
 * Force Cube is legacy ability, so it cannot be granted with Lyra. You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
 
-<details>
-<summary>Shield ability (click to expand)</summary>
-
-![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
-
-</details>
-
-<details>
-<summary>Abilities list (click to expand)</summary>
-
-![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
-
-</details>
-
-<details>
-<summary>Fast Travel (click to expand)</summary>
-
-https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
-
-</details>
-
-<details>
-<summary>Spawn Things (click to expand)</summary>
-
-![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
-
-</details>
-
 ## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
@@ -104,6 +76,36 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much easier, you just call an API function on "R".
 
 If you don't have a suit you can spawn it in UE4SS game console (~) with `summon Shopitem_SpongeSuit_C`.
+
+## Pictures
+
+<details>
+<summary>Shield ability (click to expand)</summary>
+
+![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
+
+</details>
+
+<details>
+<summary>Abilities list (click to expand)</summary>
+
+![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
+
+</details>
+
+<details>
+<summary>Fast Travel (click to expand)</summary>
+
+https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
+
+</details>
+
+<details>
+<summary>Spawn Things (click to expand)</summary>
+
+![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
+
+</details>
 
 ## Development
 
