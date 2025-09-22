@@ -50,7 +50,7 @@ Script | Shortcut | Version | Comment
 [GameStats.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameStats.lua
 [AutoCollect.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/AutoCollect.lua
 [SkipCutscenes.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SkipCutscenes.lua
-[GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbility.lua
+[GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
 
 Some scripts may be unpublished, use repository for the latest version.
 
