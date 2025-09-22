@@ -27,17 +27,30 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 
 Script | Shortcut | Version | Comment
 :--|:--:|:--:|:--
-[FastTravel.lua](https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua) | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
-Suit Refill | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
-Debug Camera | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
-Spawn Things | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
-Remote Control | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
-Unblock EA | - | 1.0.0 | Unblocks Early Access walls automatically on load (sets collision to false)
-Grab Object | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
-Game Stats | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
-Autocollect | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
-Skip Cutscenes | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
-Grant Ability | Ctrl+G | 1.0.1 | Grants all abilities (no Force cube, because it's legacy ability)
+[FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
+[SuitRefill.lua] | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
+[DebugCamera.lua] | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
+[SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
+[RemoteControl.lua] | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
+[UnblockEA.lua] | - | 1.0.0 | Unblocks Early Access walls automatically on load (sets collision to false)
+[GrabObject.lua] | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
+[GameStats.lua] | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
+[AutoCollect.lua] | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
+[SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
+[GrantAbility.lua] | Ctrl+G | 1.0.1 | Grants all abilities (no Force cube, because it's legacy ability)
+
+
+[FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
+[SuitRefill.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SuitRefill.lua
+[DebugCamera.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DebugCamera.lua
+[SpawnThings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SpawnThings.lua
+[RemoteControl.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/RemoteControl.lua
+[UnblockEA.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/UnblockEA.lua
+[GrabObject.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrabObject.lua
+[GameStats.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameStats.lua
+[AutoCollect.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/AutoCollect.lua
+[SkipCutscenes.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SkipCutscenes.lua
+[GrantAbility.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbility.lua
 
 Some scripts may be unpublished, use repository for the latest version.
 
