@@ -36,7 +36,7 @@ Script | Shortcut | Version | Comment
 [GrabObject.lua] | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 [GameStats.lua] | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 [AutoCollect.lua] | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
-[SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
+[SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Stops cinematics and removes cutscene trigger volumes (may break game)
 [GrantAbilities.lua] | Ctrl+G | 1.0.1 | Grants all abilities (adds grant/revoke, e.g. `grant inventory_shield_c`)
 
 
