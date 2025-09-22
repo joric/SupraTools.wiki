@@ -37,7 +37,7 @@ Script | Shortcut | Version | Comment
 [GameStats.lua] | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 [AutoCollect.lua] | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
 [SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
-[GrantAbilities.lua] | Ctrl+G | 1.0.1 | Grants all abilities (you can also type `grant inventory_shield_c`)
+[GrantAbilities.lua] | Ctrl+G | 1.0.1 | Grants all abilities (adds grant/revoke, e.g. `grant inventory_shield_c`)
 
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
