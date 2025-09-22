@@ -27,7 +27,7 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 
 Script | Shortcut | Version | Comment
 :--|:--:|:--:|:--
-Fast Travel | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
+[FastTravel.lua](https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua) | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
 Suit Refill | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 Debug Camera | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
 Spawn Things | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
