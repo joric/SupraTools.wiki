@@ -27,7 +27,7 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 
 Script | Shortcut | Version | Comment
 :--|:--:|:--:|:--
-[FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location, you must have the game map opened)
+[FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location on the game map)
 [SuitRefill.lua] | R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 [DebugCamera.lua] | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
 [SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor (currently sponge suit)
@@ -37,7 +37,7 @@ Script | Shortcut | Version | Comment
 [GameStats.lua] | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 [AutoCollect.lua] | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
 [SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Removes cutscene trigger volumes (may break the game) and stops cinematics.
-[GrantAbilities.lua] | Ctrl+G | 1.0.1 | Grants all abilities (no Force cube, because it's legacy ability)
+[GrantAbilities.lua] | Ctrl+G | 1.0.1 | Grants all abilities (you can also type `grant inventory_shield_c`)
 
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
