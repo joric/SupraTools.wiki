@@ -28,7 +28,7 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 Script | Shortcut | Version | Comment
 :--|:--:|:--:|:--
 [FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location on the game map)
-[SuitRefill.lua] | R or Ctrl+F | 1.0.0 | Sponge Suit Refill (first fill must be manual)
+[SuitRefill.lua] | R, Ctrl+F | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 [DebugCamera.lua] | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
 [SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor. Or just use console, e.g. `summon ButtonBattery_C`.
 [RemoteControl.lua] | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
