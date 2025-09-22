@@ -63,6 +63,67 @@ There are few abilities that have shop item interface and can be summoned in the
 * MindPosession (upgrade to MindVision that adds controls) is unfinished and permanently breaks your controls, so I commented it out. There's a hidden egg with MindPosession but it just appears empty if you call SetExists on it.
 * Force Cube is legacy ability, so it cannot be granted with Lyra. You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
 
+<details>
+<summary>Full list of Abilities</summary>
+
+```txt
+Abilities\AbilityScreen\Inventory_AbilityScreen.json
+Abilities\BlowGun\Core\Abilities_BlowGun_Inventory.json
+Abilities\BlowGun\Core\Inventory_BlowGun.json
+Abilities\BlowGun\Upgrades\Cooldown\Inventory_BlowgunCooldown.json
+Abilities\BlowGun\Upgrades\Time\Inventory_BlowgunBlowTime0.json
+Abilities\BlowGun\Upgrades\Time\Inventory_BlowgunBlowTime1.json
+Abilities\BlowGun\Upgrades\Time\Inventory_BlowgunBlowTime2.json
+Abilities\BlowGun\Upgrades\Time\Inventory_BlowgunBlowTimeUnlimited.json
+Abilities\Camera\Inventory_Camera.json
+Abilities\Crouch\Inventory_Crouch.json
+Abilities\Dash\Inventory_Dash.json
+Abilities\Dash\Upgrades\Burst\Inventory_DashBurstDamage.json
+Abilities\Dash\Upgrades\Burst\Inventory_DashBurstRange.json
+Abilities\Dash\Upgrades\Cooldown\Inventory_DashCooldown.json
+Abilities\Dash\Upgrades\CritChance\Inventory_DashCritChance.json
+Abilities\Dash\Upgrades\Damage\Inventory_DashDamage.json
+Abilities\EggOpener\Inventory_BuyEggOpener.json
+Abilities\Ghost\Inventory_ThirdEye.json
+Abilities\Health\Inventory_HealthQuarter.json
+Abilities\Jump\JumpHeight\Inventory_JumpHeightDouble.json
+Abilities\Jump\Jumps\Inventory_Jump.json
+Abilities\LaserWalk\Inventory_LaserWalk.json
+Abilities\LootPickups\Inventory_SolversGuidePage.json
+Abilities\LootPickups\Coins\Inventory_Coin.json
+Abilities\LootPickups\Coins\Inventory_Coin10.json
+Abilities\LootPickups\Coins\Inventory_Coin3.json
+Abilities\LootPickups\Coins\Inventory_Coin5.json
+Abilities\MindControl\Inventory_MindControl.json
+Abilities\MindVision\Inventory_MindVision.json
+Abilities\PlayerMap\Inventory_PlayerMap.json
+Abilities\RUN\Inventory_Run.json
+Abilities\Shield\Inventory_Shield.json
+Abilities\Shield\Inventory_ShieldDown.json
+Abilities\Shield\Inventory_ShieldUp.json
+Abilities\SmellImmunity\Inventory_SmellImmunity.json
+Abilities\SolversGuide\Inventory_SolversGuide.json
+Abilities\Spark\Inventory_Spark.json
+Abilities\SpongeSuit\Upgrades\Inventory_SpongeSuit.json
+Abilities\SpongeSuit\Upgrades\Inventory_SpongeSuitCapacity.json
+Abilities\Stationary\Inventory_Stationary.json
+Abilities\Strength\Inventory_Strength.json
+Abilities\ThoughtReading\Inventory_ThoughtReading.json
+Abilities\Toothpick\Lyra\Abilities_Toothpick_Inventory.json
+Abilities\Toothpick\Lyra\Inventory_Toothpick.json
+Abilities\Toothpick\Upgrades\Cooldown\Inventory_ToothpickCooldown.json
+Abilities\Toothpick\Upgrades\CritChance\Inventory_ToothpickCritChance.json
+Abilities\Toothpick\Upgrades\Damage\Inventory_ToothpickDamage.json
+Abilities\Toothpick\Upgrades\Knockback\Inventory_ToothpickKnockback.json
+Abilities\Toothpick\Upgrades\Range\Inventory_ToothpickRange.json
+Abilities\Toothpick\Upgrades\ToothpickDart\Inventory_Toothpin_Dart.json
+Abilities\Toothpick\Upgrades\ToothpickWedge\Inventory_Toothpin.json
+Abilities\WALK\Inventory_Walk.json
+```
+
+</details>
+
+
 ## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
@@ -101,7 +162,7 @@ If you don't have a suit you can spawn it in UE4SS game console (~) with `summon
 </details>
 
 <details>
-<summary>Abilities list</summary>
+<summary>Abilities</summary>
 
 ![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
 
