@@ -39,7 +39,7 @@ Script | Shortcut | Version | Comment
 [AutoCollect.lua] | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
 [SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Stops cinematics and removes cutscene trigger volumes (may break game)
 [GrantAbilities.lua] | Ctrl+G | 1.0.1 | Grants all abilities (also adds console `grant`/`revoke`, e.g. `grant shield`)
-[GameSettings.lua] | None | 1.0.1 | Adds console commands such as `gravity`, `speed`, etc.)
+[GameSettings.lua] | None | 1.0.1 | Adds console commands such as `gravity`, `speed`, etc.
 
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
