@@ -155,6 +155,8 @@ Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much easier, you ju
 
 If you don't have a suit you can spawn it in UE4SS game console (~) with `summon Shopitem_SpongeSuit_C`.
 
+You can dump all API functions using UE4SS GUI console (`Generate Lua Types` in the `Dumpers` tab).
+
 ## Pictures
 
 <details>
