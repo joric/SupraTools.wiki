@@ -69,7 +69,7 @@ There are few abilities that have shop item interface and can be summoned in the
 
 Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not appear in search but you can just get the egg.
 
-To get a full list of abilities, just type `grant` with no parameters in the game console.
+To get the full list of abilities, just type `grant` with no parameters in the game console.
 
 ## Suit Refill
 
