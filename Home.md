@@ -32,9 +32,9 @@ Script | Shortcut | Version | Comment
 [SuitRefill.lua] | R, Ctrl+F | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 [DebugCamera.lua] | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
 [SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor. Or just use console, e.g. `summon ButtonBattery_C`.
-[RemoteControl.lua] | RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
+[RemoteControl.lua] | RMB, Alt+RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
 [UnblockEA.lua] | None | 1.0.0 | Unblocks Early Access walls on load (sets wall collision to false)
-[GrabObject.lua] | G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
+[GrabObject.lua] | Alt+G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 [GameStats.lua] | Ctlr+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 [AutoCollect.lua] | Ctrl+X | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
 [SkipCutscenes.lua] | Ctrl+C | 1.0.1 | Stops cinematics and removes cutscene trigger volumes (may break game)
