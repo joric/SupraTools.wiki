@@ -56,7 +56,7 @@ Script | Shortcut | Version | Comment
 
 Some scripts may be unpublished, use repository for the latest version.
 
-Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is currently open.
+Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
 ## Abilities
 
