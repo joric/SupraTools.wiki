@@ -69,66 +69,7 @@ There are few abilities that have shop item interface and can be summoned in the
 
 Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not appear in search but you can just get the egg.
 
-<details>
-<summary>Full list of Abilities (Supraworld, build 7925)</summary>
-
-```txt
-Supraworld/Abilities/AbilityScreen/Inventory_AbilityScreen.Inventory_AbilityScreen_C
-Supraworld/Abilities/BlowGun/Core/Abilities_BlowGun_Inventory.Abilities_BlowGun_Inventory_C
-Supraworld/Abilities/BlowGun/Core/Inventory_BlowGun.Inventory_BlowGun_C
-Supraworld/Abilities/BlowGun/Upgrades/Cooldown/Inventory_BlowgunCooldown.Inventory_BlowgunCooldown_C
-Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime0.Inventory_BlowgunBlowTime0_C
-Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime1.Inventory_BlowgunBlowTime1_C
-Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime2.Inventory_BlowgunBlowTime2_C
-Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTimeUnlimited.Inventory_BlowgunBlowTimeUnlimited_C
-Supraworld/Abilities/Camera/Inventory_Camera.Inventory_Camera_C
-Supraworld/Abilities/Crouch/Inventory_Crouch.Inventory_Crouch_C
-Supraworld/Abilities/Dash/Inventory_Dash.Inventory_Dash_C
-Supraworld/Abilities/Dash/Upgrades/Burst/Inventory_DashBurstDamage.Inventory_DashBurstDamage_C
-Supraworld/Abilities/Dash/Upgrades/Burst/Inventory_DashBurstRange.Inventory_DashBurstRange_C
-Supraworld/Abilities/Dash/Upgrades/Cooldown/Inventory_DashCooldown.Inventory_DashCooldown_C
-Supraworld/Abilities/Dash/Upgrades/CritChance/Inventory_DashCritChance.Inventory_DashCritChance_C
-Supraworld/Abilities/Dash/Upgrades/Damage/Inventory_DashDamage.Inventory_DashDamage_C
-Supraworld/Abilities/EggOpener/Inventory_BuyEggOpener.Inventory_BuyEggOpener_C
-Supraworld/Abilities/Ghost/Inventory_ThirdEye.Inventory_ThirdEye_C
-Supraworld/Abilities/Health/Inventory_HealthQuarter.Inventory_HealthQuarter_C
-Supraworld/Abilities/Jump/JumpHeight/Inventory_JumpHeightDouble.Inventory_JumpHeightDouble_C
-Supraworld/Abilities/Jump/Jumps/Inventory_Jump.Inventory_Jump_C
-Supraworld/Abilities/LaserWalk/Inventory_LaserWalk.Inventory_LaserWalk_C
-Supraworld/Abilities/LootPickups/Inventory_SolversGuidePage.Inventory_SolversGuidePage_C
-Supraworld/Abilities/LootPickups/Coins/Inventory_Coin.Inventory_Coin_C
-Supraworld/Abilities/LootPickups/Coins/Inventory_Coin10.Inventory_Coin10_C
-Supraworld/Abilities/LootPickups/Coins/Inventory_Coin3.Inventory_Coin3_C
-Supraworld/Abilities/LootPickups/Coins/Inventory_Coin5.Inventory_Coin5_C
-Supraworld/Abilities/MindControl/Inventory_MindControl.Inventory_MindControl_C
-Supraworld/Abilities/MindVision/Inventory_MindVision.Inventory_MindVision_C
-Supraworld/Abilities/PlayerMap/Inventory_PlayerMap.Inventory_PlayerMap_C
-Supraworld/Abilities/RUN/Inventory_Run.Inventory_Run_C
-Supraworld/Abilities/Shield/Inventory_Shield.Inventory_Shield_C
-Supraworld/Abilities/Shield/Inventory_ShieldDown.Inventory_ShieldDown_C
-Supraworld/Abilities/Shield/Inventory_ShieldUp.Inventory_ShieldUp_C
-Supraworld/Abilities/SmellImmunity/Inventory_SmellImmunity.Inventory_SmellImmunity_C
-Supraworld/Abilities/SolversGuide/Inventory_SolversGuide.Inventory_SolversGuide_C
-Supraworld/Abilities/Spark/Inventory_Spark.Inventory_Spark_C
-Supraworld/Abilities/SpongeSuit/Upgrades/Inventory_SpongeSuit.Inventory_SpongeSuit_C
-Supraworld/Abilities/SpongeSuit/Upgrades/Inventory_SpongeSuitCapacity.Inventory_SpongeSuitCapacity_C
-Supraworld/Abilities/Stationary/Inventory_Stationary.Inventory_Stationary_C
-Supraworld/Abilities/Strength/Inventory_Strength.Inventory_Strength_C
-Supraworld/Abilities/ThoughtReading/Inventory_ThoughtReading.Inventory_ThoughtReading_C
-Supraworld/Abilities/Toothpick/Lyra/Abilities_Toothpick_Inventory.Abilities_Toothpick_Inventory_C
-Supraworld/Abilities/Toothpick/Lyra/Inventory_Toothpick.Inventory_Toothpick_C
-Supraworld/Abilities/Toothpick/Upgrades/Cooldown/Inventory_ToothpickCooldown.Inventory_ToothpickCooldown_C
-Supraworld/Abilities/Toothpick/Upgrades/CritChance/Inventory_ToothpickCritChance.Inventory_ToothpickCritChance_C
-Supraworld/Abilities/Toothpick/Upgrades/Damage/Inventory_ToothpickDamage.Inventory_ToothpickDamage_C
-Supraworld/Abilities/Toothpick/Upgrades/Knockback/Inventory_ToothpickKnockback.Inventory_ToothpickKnockback_C
-Supraworld/Abilities/Toothpick/Upgrades/Range/Inventory_ToothpickRange.Inventory_ToothpickRange_C
-Supraworld/Abilities/Toothpick/Upgrades/ToothpickDart/Inventory_Toothpin_Dart.Inventory_Toothpin_Dart_C
-Supraworld/Abilities/Toothpick/Upgrades/ToothpickWedge/Inventory_Toothpin.Inventory_Toothpin_C
-Supraworld/Abilities/Walk/Inventory_Walk.Inventory_Walk_C
-```
-
-</details>
-
+To get a full list of abilities, just type `grant` with no parameters in the game console.
 
 ## Suit Refill
 
