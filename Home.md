@@ -56,6 +56,8 @@ Script | Shortcut | Version | Comment
 
 Some scripts may be unpublished, use repository for the latest version.
 
+Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. The issue is they interfere with typing in console, have to find a way to detect is game console is currently open.
+
 ## Abilities
 
 There are few abilities that have shop item interface and can be summoned in the console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
