@@ -31,8 +31,8 @@ Script | Shortcut | Version | Comment
 [FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location on the game map)
 [SuitRefill.lua] | R, Alt+F | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 [DebugCamera.lua] | MMB | 1.0.0 | toggles Debug Camera mode, LMB to teleport player to mouse target
-[SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor. Use console, e.g. `summon ButtonBattery_C`.
 [RemoteControl.lua] | Alt+RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
+[SpawnThings.lua] | Alt+S | 1.0.0 | Spawns things at cursor. Use console, e.g. `summon ButtonBattery_C`.
 [UnblockEA.lua] | None | 1.0.0 | Unblocks Early Access walls on load (sets wall collision to false)
 [GameSettings.lua] | None | 1.0.1 | Adds console commands such as `gravity`, `speed`, etc.
 [GrabObject.lua] | Alt+G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
