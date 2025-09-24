@@ -36,12 +36,10 @@ Script | Shortcut | Version | Comment
 [UnblockEA.lua] | None | 1.0.0 | Unblocks Early Access walls on load (sets wall collision to false)
 [GameSettings.lua] | None | 1.0.1 | Adds console commands such as `gravity`, `speed`, etc.
 [GrabObject.lua] | Alt+G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
-[GameStats.lua] | Alt+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
 [AutoCollect.lua] | Alt+C | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
-[SkipCutscenes.lua] | Alt+X | 1.0.1 | Stops cinematics and removes cutscene trigger volumes (may break game)
 [GrantAbilities.lua] | Alt+A | 1.0.1 | Grants all abilities (also adds console `grant`/`revoke`, e.g. `grant shield`)
-
-
+[GameStats.lua] | Alt+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
+[SkipCutscenes.lua] | Alt+X | 1.0.1 | Stops cinematics and removes cutscene trigger volumes (may break game)
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
 [SuitRefill.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SuitRefill.lua
