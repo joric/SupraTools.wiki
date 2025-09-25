@@ -1,7 +1,5 @@
 Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://github.com/joric/supraworld/wiki/) wiki.
 
-UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) included in this mod.
-
 * Nexus Mods: https://www.nexusmods.com/supraworld/mods/1/
 * Releases: https://github.com/joric/SupraTools/releases/
 * Repository: https://github.com/joric/SupraTools/
@@ -154,6 +152,8 @@ UE4SS adds some working console commands to the game console enabled by <kbd>~</
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
 * Use `set` to set object properties (example pending).
+
+UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) included in this mod.
 
 ## References
 
