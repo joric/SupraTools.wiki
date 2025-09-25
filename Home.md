@@ -6,7 +6,7 @@ Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://git
 
 ## Installation
 
-* Download latest experimental UE4SS-RE from [UE4SS-RE releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (latest tested build was UE4SS_v3.0.1-526-g0967ff5.zip).
+* Download latest experimental UE4SS-RE from [UE4SS-RE releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (the latest tested build is UE4SS_v3.0.1-541-gf732ada).
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64` (next to Win64 shipping exe).
 * Copy files from the [releases](https://github.com/joric/SupraTools/releases) or [repository](https://github.com/joric/SupraTools) to `ue4ss/Mods/SupraTools` (e.g. `ue4ss/Mods/SupraTools/Scripts/main.lua`).
 * Optionally, edit engine version in `ue4ss/UE4SS-settings.ini` for UE 5.6.1+ games (Supraworld 7708+), e.g:
