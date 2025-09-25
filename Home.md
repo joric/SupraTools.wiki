@@ -22,7 +22,7 @@ MinorVersion = 6
 
 Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts work with other Supra games: [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/) (just leave the engine version blank for autodetect).
 
-Vortex version is currently pending: https://github.com/Nexus-Mods/Vortex/issues/18426
+* Vortex version (сurrently pending): https://github.com/Nexus-Mods/Vortex/issues/18426
 
 ## Scripts
 
