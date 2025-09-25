@@ -4,6 +4,8 @@ Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://git
 * Releases: https://github.com/joric/SupraTools/releases/
 * Repository: https://github.com/joric/SupraTools/
 
+UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) included in this mod.
+
 ## Installation
 
 * Download latest experimental UE4SS-RE from [UE4SS-RE releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (the latest tested build is UE4SS_v3.0.1-541-gf732ada).
@@ -57,8 +59,6 @@ Script | Shortcut | Version | Comment
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 
 Some scripts may be unpublished, use repository for the latest version (currently 1.0.1).
-
-UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts).
 
 ## Abilities
 
