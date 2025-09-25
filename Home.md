@@ -181,4 +181,5 @@ UE4SS adds some working console commands to the game console enabled by <kbd>~</
 * https://opm.fransbouma.com/uuuv5.htm Universal Unreal Engine 5 Unlocker (has free camera but teleport doesn't work)
 * https://www.wemod.com/cheats/supraworld-trainers WeMod Supraworld cheats
 * https://github.com/Nexus-Mods/Vortex/wiki/MODDINGWIKI-Developers-General-Packaging-an-extension
+* https://forums.nexusmods.com/topic/13480550-changes-to-how-we-review-community-game-extensions/
 * https://github.com/Dmgvol/UE_Modding
