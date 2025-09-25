@@ -3,6 +3,7 @@ Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://git
 * Nexus Mods: https://www.nexusmods.com/supraworld/mods/1/
 * Releases: https://github.com/joric/SupraTools/releases/
 * Repository: https://github.com/joric/SupraTools/
+* Vortex: https://github.com/Nexus-Mods/Vortex/issues/18426
 
 ## Installation
 
