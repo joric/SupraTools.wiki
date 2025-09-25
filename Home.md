@@ -32,7 +32,7 @@ Script | Shortcut | Version | Comment
 [SuitRefill.lua] | Alt+R | 1.0.0 | Sponge Suit Refill (first fill must be manual)
 [DebugCamera.lua] | MMB | 1.0.0 | Toggles Debug Camera mode, LMB to teleport player to mouse target
 [RemoteControl.lua] | Alt+RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
-[SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor. Also supports Ctrl+C / Ctrl+V for copying objects.
+[SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor. Since 1.0.1 supports Ctrl+C / Ctrl+V for copying objects.
 [UnblockEA.lua] | None | 1.0.0 | Unblocks Early Access walls on load (sets wall collision to false)
 [GameSettings.lua] | None | 1.0.1 | Adds console commands such as `gravity`, `speed`, etc.
 [GrabObject.lua] | Alt+G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
