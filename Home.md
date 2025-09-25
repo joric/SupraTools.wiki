@@ -26,8 +26,6 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 
 ## Scripts
 
-UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), so you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) (they are included in this mod).
-
 Script | Shortcut | Version | Comment
 :--|:--:|:--:|:--
 [FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location on the game map)
@@ -57,6 +55,8 @@ Script | Shortcut | Version | Comment
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 
 Some scripts may be unpublished, use repository for the latest version (currently 1.0.1).
+
+UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) included in this mod.
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
