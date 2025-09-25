@@ -54,7 +54,7 @@ Script | Shortcut | Version | Comment
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 
-Some scripts may be unpublished, use repository for the latest version.
+Some scripts may be unpublished, use repository for the latest version (currently 1.0.1).
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
