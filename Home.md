@@ -97,7 +97,7 @@ Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of
 ```
 </details>
 
-Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much easier, you just call an API function on "R".
+Using UE4SS scripting to refill `Equippable_SpongeSuit_C` is much easier, you just call an API function.
 
 If you don't have a suit you can spawn it in UE4SS game console (~) with `summon Shopitem_SpongeSuit_C`.
 
