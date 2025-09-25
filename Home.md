@@ -146,7 +146,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ## Console Commands
 
-UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) included in this mod.
+UE4SS enables in-game console (~), but the standard console cheats, such as `fly` and `ghost` usually don't work and `toggledebugcamera` doesn't untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)), that's why you need [Scripts](https://github.com/joric/SupraTools/tree/main/Scripts) included in this mod. There are some built-in commands.
 
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
