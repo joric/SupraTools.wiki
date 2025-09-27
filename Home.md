@@ -59,8 +59,9 @@ Script | Shortcut | Version | Comment
 
 Some scripts may be unpublished, use repository for the latest version (currently 1.0.1).
 
-Scripts in repository (1.0.2+) use Alt modifier only and change other shortcuts:
+Scripts in repository (1.0.2+) add Alt+R to rotate objects and change shortcuts:
 Stats to Alt+U, GrantAbilites to Alt+I, AutoCollect to Alt+O, SkipCutscenes to Alt+P. SuitRefill to Alt+F.
+Possible migration from Ctrl to Alt in the future.
 
 To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`.
 
