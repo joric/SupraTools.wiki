@@ -60,7 +60,8 @@ Script | Shortcut | Version | Comment
 Some scripts may be unpublished, use repository for the latest version (currently 1.0.1).
 
 Scripts in repository (1.0.2+) move Ctrl modifier to Alt and change other shortcuts:
-Stats to Alt+U, GrantAbilites to Alt+I, AutoCollect to Alt+O, SkipCutscenes to Alt+P.
+
+* Stats to Alt+U, GrantAbilites to Alt+I, AutoCollect to Alt+O, SkipCutscenes to Alt+P.
 
 ## Abilities
 
