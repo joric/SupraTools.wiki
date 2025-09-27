@@ -62,6 +62,8 @@ Some scripts may be unpublished, use repository for the latest version (currentl
 Scripts in repository (1.0.2+) use Alt modifier only and change other shortcuts:
 Stats to Alt+U, GrantAbilites to Alt+I, AutoCollect to Alt+O, SkipCutscenes to Alt+P. SuitRefill to Alt+F.
 
+To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`.
+
 ## Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
