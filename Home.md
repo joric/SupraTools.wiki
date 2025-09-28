@@ -63,7 +63,7 @@ To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.
 
 ## Level Editor
 
-Version 1.0.2+ introduces level editor. Use Alt+ZXCV to undo/cut/copy/paste stuff, Alt+R to rotate. Possibly Alt+WASD to move in the future. All actions are saved to a text file in the script directory, you may delete or edit this file in case of issues.
+Version 1.0.2+ introduces level editor. Use Alt+ZXCV to undo/cut/copy/paste stuff, Alt+R to rotate. Future updates possibly will use Alt+WASD to move stuff. All actions are saved to a text file in the script directory, you may delete or edit this file in case of issues.
 
 Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera mode).
 
