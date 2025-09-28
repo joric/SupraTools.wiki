@@ -63,7 +63,7 @@ Scripts in repository (1.0.2+) add Alt+R to rotate objects and change shortcuts:
 
 * Alt+I (Inventory) - GrantAbilities
 * Alt+P (Pickup) - AutoCollect
-* Alt+U (F.U., cUtscenes) - Skip Cutscenes
+* Alt+U (F.U., Unskippable cUtscenes) - Skip Cutscenes
 * Alt+O (Onscreen Objectives) - Game Stats
 
 SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier). Alt+ZXCVRWASD reserved for level editor.
