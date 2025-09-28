@@ -66,9 +66,15 @@ Scripts in repository (1.0.2+) add Alt+R to rotate objects and change shortcuts:
 * Alt+U (F.U., Unskippable cUtscenes) - Skip Cutscenes
 * Alt+O (Onscreen Objectives) - Game Stats
 
-SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier). Alt+ZXCVRWASD reserved for level editor.
+SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier). 
 
 To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
+
+## Level Editor
+
+Version 1.0.2+ introduces level editor. Use Alt+ZXCV to undo/cut/copy/paste stuff, Alt+R to rotate. Possibly Alt+WASD to move in the future. All actions are saved to a text file in the script directory, you may delete or edit this file in case of issues.
+
+Also you can copy/paste stuff in debug camera mode: Alt+RMB - copy, Alt+LMB - paste.
 
 ## Abilities
 
