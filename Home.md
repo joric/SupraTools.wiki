@@ -30,7 +30,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
 Script | Shortcut | Comment
-:--|:--:|:--:|:--
+:--|:--:|:--
 [FastTravel.lua] | F | Fast Travel (teleport to mouse location on the game map)
 [SuitRefill.lua] | Alt+F | Sponge Suit Refill (first fill must be manual). Alternatively Alt+F.
 [DebugCamera.lua] | MMB | Toggles Debug Camera mode, LMB to teleport player to mouse target
