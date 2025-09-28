@@ -25,7 +25,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 
 * Vortex sumbission (сurrently pending): https://github.com/Nexus-Mods/Vortex/issues/18426
 
-The mod is Vortex-compatible, you can drag and drop them into Vortex, it's the easiest way. Latest files are:
+The mod is [Vortex](https://www.nexusmods.com/about/vortex)-compatible, you can drag and drop files into Vortex, it's the easiest way. Latest files are:
 
 * https://github.com/joric/SupraTools/releases/download/1.0.1/Supraworld-vortex-extension-1.0.0.zip
 * https://github.com/joric/SupraTools/releases/download/1.0.1/Supraworld-UE4SS-1.0.0.zip
