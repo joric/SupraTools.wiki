@@ -64,7 +64,7 @@ Scripts in repository (1.0.2+) add Alt+R to rotate objects and change shortcuts:
 * Alt+I (Inventory) - GrantAbilities
 * Alt+P (Pickup) - AutoCollect
 * Alt+U (F.U., cUtscenes) - Skip Cutscenes
-* Alt+O (shOw me stats ??) - Game Stats
+* Alt+O (shOw me Onscreen stats) - Game Stats
 
 SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier).
 
