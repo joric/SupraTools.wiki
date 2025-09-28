@@ -66,11 +66,9 @@ Scripts in repository (1.0.2+) add Alt+R to rotate objects and change shortcuts:
 * Alt+U (F.U., cUtscenes) - Skip Cutscenes
 * Alt+O (shOw me Onscreen stats) - Game Stats
 
-SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier).
+SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier). Alt+ZXCVRWASD reserved for level editor.
 
-To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`.
-
-To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
+To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
 
 ## Abilities
 
