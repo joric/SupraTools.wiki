@@ -7,11 +7,15 @@ Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://git
 
 ## Installation
 
+### Vortex
+
 Vortex game extension is currently pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)). The mod is vortex-compatible, you can drag and drop these files into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way. Latest files are:
 
 * https://www.nexusmods.com/site/mods/1461 (Supraworld vortex extension)
 * https://www.nexusmods.com/supraworld/mods/2 (Supraworld-UE4SS)
 * https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
+
+### Manual
 
 * Download latest experimental UE4SS-RE from [UE4SS-RE releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (the latest tested build is UE4SS_v3.0.1-541-gf732ada).
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64` (next to Win64 shipping exe).
