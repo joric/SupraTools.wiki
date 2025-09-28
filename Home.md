@@ -7,6 +7,14 @@ Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://git
 
 ## Installation
 
+The mod is vortex-compatible, you can drag and drop these files into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way. Latest files are:
+
+* https://www.nexusmods.com/site/mods/1461 (Supraworld vortex extension)
+* https://www.nexusmods.com/supraworld/mods/2 (Supraworld-UE4SS)
+* https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
+
+Vortex game submission is currently pending: https://github.com/Nexus-Mods/Vortex/issues/18426
+
 * Download latest experimental UE4SS-RE from [UE4SS-RE releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (the latest tested build is UE4SS_v3.0.1-541-gf732ada).
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64` (next to Win64 shipping exe).
 * Copy files from the [releases](https://github.com/joric/SupraTools/releases) or [repository](https://github.com/joric/SupraTools) to `ue4ss/Mods/SupraTools` (e.g. `ue4ss/Mods/SupraTools/Scripts/main.lua`).
@@ -22,14 +30,6 @@ MinorVersion = 6
 * Check `ue4ss/UE4SS.log` for issues.
 
 Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts work with other Supra games: [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/) (just leave the engine version blank for autodetect).
-
-* Vortex sumbission (сurrently pending): https://github.com/Nexus-Mods/Vortex/issues/18426
-
-The mod is vortex-compatible, you can drag and drop these files into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way. Latest files are:
-
-* https://www.nexusmods.com/site/mods/1461 (Supraworld vortex extension)
-* https://www.nexusmods.com/supraworld/mods/2 (Supraworld-UE4SS)
-* https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
 
 ## Shortcuts
 
