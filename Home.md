@@ -32,7 +32,7 @@ Shortcuts are subject to change, I'm leaning towards using a single "C" for nocl
 Script | Shortcut | Comment
 :--|:--:|:--
 [FastTravel.lua] | F | Fast Travel (teleport to mouse location on the game map)
-[SuitRefill.lua] | Alt+F | Sponge Suit Refill (first fill must be manual). Alternatively Alt+F.
+[SuitRefill.lua] | Alt+F | Sponge Suit Refill (first fill must be manual). Formerly Alt+R.
 [DebugCamera.lua] | MMB | Toggles Debug Camera mode, LMB to teleport player to mouse target
 [RemoteControl.lua] | Alt+RMB | Remote Control (unlocks closed doors, opens boxes, etc.)
 [SpawnThings.lua] | Ctrl+RMB | Spawns things at cursor. Supports level editor (Alt+ZXCVR)
