@@ -140,6 +140,14 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 </details>
 
+<details>
+<summary>Level Editor</summary>
+
+![level-editor](https://github.com/user-attachments/assets/e0b1da88-3723-459a-a98f-78a26fd6e21d)
+
+
+</details>
+
 ## Development
 
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true` (for `Live View`).
