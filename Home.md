@@ -8,13 +8,11 @@ Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://git
 
 ### Vortex
 
-The mod is vortex-compatible, you can drag and drop these files into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way. Latest files are:
+The mod is vortex-compatible ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), you can drag and drop these files into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way. Latest files are:
 
 * https://www.nexusmods.com/site/mods/1461 (Supraworld vortex extension)
 * https://www.nexusmods.com/supraworld/mods/2 (Supraworld-UE4SS)
 * https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
-
-Official Vortex support is currently pending: https://github.com/Nexus-Mods/Vortex/issues/18426
 
 ### Manual
 
