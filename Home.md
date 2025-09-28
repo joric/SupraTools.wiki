@@ -1,4 +1,4 @@
-Welcome to the SupraTools wiki! Also see [Supraworld Interactve Map](https://github.com/joric/supraworld/wiki/) wiki.
+Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) interactve map wiki.
 
 * Releases: https://github.com/joric/SupraTools/releases/
 * Repository: https://github.com/joric/SupraTools/
