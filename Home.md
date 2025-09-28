@@ -65,6 +65,8 @@ Possible migration from Ctrl to Alt in the future.
 
 To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`.
 
+To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
+
 ## Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
