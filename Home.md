@@ -57,7 +57,7 @@ Script | Shortcut | Comment
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 
-Some scripts may be unpublished, use repository for the latest version.
+Newest functionality may be unpublished, use repository for the latest version.
 
 To search in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
 
