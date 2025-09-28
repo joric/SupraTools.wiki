@@ -29,20 +29,20 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
-Script | Shortcut | Version | Comment
+Script | Shortcut | Comment
 :--|:--:|:--:|:--
-[FastTravel.lua] | F | 1.0.0 | Fast Travel (teleport to mouse location on the game map)
-[SuitRefill.lua] | Alt+R | 1.0.0 | Sponge Suit Refill (first fill must be manual). Alternatively Alt+F.
-[DebugCamera.lua] | MMB | 1.0.0 | Toggles Debug Camera mode, LMB to teleport player to mouse target
-[RemoteControl.lua] | Alt+RMB | 1.0.0 | Remote Control (unlocks closed doors, opens boxes, etc.)
-[SpawnThings.lua] | Ctrl+RMB | 1.0.0 | Spawns things at cursor. Supports Ctrl/Alt+Z/X/C/V/R since 1.0.1+
-[UnblockEA.lua] | None | 1.0.0 | Unblocks Early Access walls on load (sets wall collision to false)
-[GameSettings.lua] | None | 1.0.1 | Adds console commands such as `gravity`, `speed`, etc.
-[GrabObject.lua] | Alt+G | 1.0.1 | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
-[GameStats.lua] | Alt+Z | 1.0.1 | Tries to add in-game UI, fails miserably (hangs on SetText).
-[SkipCutscenes.lua] | Alt+X | 1.0.1 | Stops cinematics and removes cutscene trigger volumes (may break game)
-[AutoCollect.lua] | Alt+C | 1.0.1 | Picks up all coins and tries to collects all secrets on the map automatically.
-[GrantAbilities.lua] | Alt+V | 1.0.1 | Grants all abilities (also adds console `grant`/`revoke`, e.g. `grant shield`)
+[FastTravel.lua] | F | Fast Travel (teleport to mouse location on the game map)
+[SuitRefill.lua] | Alt+F | Sponge Suit Refill (first fill must be manual). Alternatively Alt+F.
+[DebugCamera.lua] | MMB | Toggles Debug Camera mode, LMB to teleport player to mouse target
+[RemoteControl.lua] | Alt+RMB | Remote Control (unlocks closed doors, opens boxes, etc.)
+[SpawnThings.lua] | Ctrl+RMB | Spawns things at cursor. Supports level editor (Alt+ZXCVR)
+[UnblockEA.lua] | None | Unblocks Early Access walls on load (sets wall collision to false)
+[GameSettings.lua] | None | Adds console commands such as `gravity`, `speed`, etc.
+[GrabObject.lua] | Alt+G | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
+[SkipCutscenes.lua] | Alt+U | (Unskippable Cutscenes) Stops cutscenes, removes cutscene volumes (may break game)
+[GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities (also adds console `grant`/`revoke`, e.g. `grant shield`)
+[GameStats.lua] | Alt+O | (Onscreen Objectives) Tries to add in-game UI, fails miserably (hangs on SetText).
+[AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
 [SuitRefill.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SuitRefill.lua
@@ -58,13 +58,6 @@ Script | Shortcut | Version | Comment
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 
 Some scripts may be unpublished, use repository for the latest version (currently 1.0.1).
-
-Scripts in repository (1.0.2+) add Alt+R to rotate objects and change shortcuts:
-
-* Alt+I (Inventory) - GrantAbilities
-* Alt+P (Pickup) - AutoCollect
-* Alt+U (F.U., Unskippable cUtscenes) - Skip Cutscenes
-* Alt+O (Onscreen Objectives) - Game Stats
 
 SuitRefill rebind to Alt+F. Possible migration from Ctrl to Alt for all shortcuts (Ctrl is system modifier). 
 
