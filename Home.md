@@ -8,7 +8,7 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 
 ### Vortex
 
-The mod is vortex-compatible ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), you can download these files manualy and drop them into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way.
+Game extension ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), is pending, you can download files manualy and drop them into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way.
 
 * https://www.nexusmods.com/site/mods/1461 (Supraworld vortex extension)
 * https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
