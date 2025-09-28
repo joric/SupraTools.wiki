@@ -29,7 +29,7 @@ The mod is vortex-compatible, you can drag and drop these files into [Vortex](ht
 
 * https://github.com/joric/SupraTools/releases/download/1.0.1/Supraworld-vortex-extension-1.0.0.zip
 * https://github.com/joric/SupraTools/releases/download/1.0.1/Supraworld-UE4SS-1.0.0.zip
-* https://github.com/joric/SupraTools/releases/download/1.0.2/SupraTools-1.0.2.zip
+* https://github.com/joric/SupraTools/releases/download/latest
 
 ## Shortcuts
 
