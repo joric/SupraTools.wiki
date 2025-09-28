@@ -1,7 +1,5 @@
 Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) interactve map wiki.
 
-* Repository: https://github.com/joric/SupraTools/
-
 ## Installation
 
 ### Vortex
