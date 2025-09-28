@@ -15,7 +15,7 @@ The mod is vortex-compatible, you can drag and drop these files into [Vortex](ht
 * https://www.nexusmods.com/supraworld/mods/2 (Supraworld-UE4SS)
 * https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
 
-Vortex search is currently pending: https://github.com/Nexus-Mods/Vortex/issues/18426
+Built-in extension support is currently pending: https://github.com/Nexus-Mods/Vortex/issues/18426
 
 ### Manual
 
