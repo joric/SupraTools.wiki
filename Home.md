@@ -121,41 +121,20 @@ I could try debugging it but it doesn't always save a crash dump. The idea is to
 
 ## Pictures
 
-<details>
-<summary>Shield ability</summary>
-
 ![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
-
-</details>
-
-<details>
-<summary>Abilities</summary>
+<br>_Shield ability_
 
 ![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
-
-</details>
-
-<details>
-<summary>Fast Travel</summary>
+<br>_Abilities menu_
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
-
-</details>
-
-<details>
-<summary>Spawn Things</summary>
+<br>_Fast travel (video)_
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
-
-</details>
-
-<details>
-<summary>Level Editor</summary>
+<br>_Spawn Things_
 
 ![level-editor](https://github.com/user-attachments/assets/e0b1da88-3723-459a-a98f-78a26fd6e21d)
-
-
-</details>
+<br>_Level Editor_
 
 ## Development
 
