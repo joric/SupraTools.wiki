@@ -111,6 +111,10 @@ If you don't have a suit you can spawn it in UE4SS game console (~) with `summon
 
 You can dump all API functions using UE4SS GUI console (`Generate Lua Types` in the `Dumpers` tab).
 
+## Debug Camera
+
+Uses built-in UE `toggledebugcamera` cheat via a cheat manager. I've made a little patch for the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). It's still crashes pretty consistently on teleporting. I could try debugging it in Visual Studio but it doesn't always save a crash dump. Could try using binfold to generate a pdb for the game and debug that damn thing. Maybe a concurrency bug, maybe not. [FastTravelAnywhere Mod for Stalker 2](https://github.com/Lpsd/FastTravelAnywhere) uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts.
+
 ## Pictures
 
 <details>
