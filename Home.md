@@ -117,7 +117,7 @@ Toggles debug camera on middle click, teleports on left click. Uses built-in UE 
 
 It's still crashes pretty consistently on teleporting. [FastTravelAnywhere Mod for Stalker 2](https://github.com/Lpsd/FastTravelAnywhere) uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts.
 
-I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out.
+I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out later.
 
 ## Pictures
 
