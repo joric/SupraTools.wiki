@@ -128,6 +128,7 @@ I could try debugging it but it doesn't always save a crash dump. The idea is to
 <br>_Abilities menu_
 
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
+
 <br>_Fast travel (video)_
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
