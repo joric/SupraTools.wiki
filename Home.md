@@ -121,6 +121,9 @@ I could try debugging it but it doesn't always save a crash dump. The idea is to
 
 ## Pictures
 
+<details>
+<summary>Click to expand</summary>
+
 ![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
 <br>_Shield ability_
 
@@ -136,6 +139,8 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ![level-editor](https://github.com/user-attachments/assets/e0b1da88-3723-459a-a98f-78a26fd6e21d)
 <br>_Level Editor_
+
+</details>
 
 ## Development
 
