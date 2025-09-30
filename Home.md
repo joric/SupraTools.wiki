@@ -119,6 +119,15 @@ It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](http
 
 I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The UE4SS Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out later.
 
+## Videos
+
+<details>
+<summary>Fast Travel (click to expand)</summary>
+
+https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
+
+</details>
+
 ## Pictures
 
 <details>
@@ -129,8 +138,6 @@ I could try debugging it but it doesn't always save a crash dump. The idea is to
 
 ![abilities](https://github.com/user-attachments/assets/3fa23e33-56d7-4b79-a18c-a23d5f4267e9)
 <br>_Abilities menu_
-
-https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ![supraworld_spawning](https://github.com/user-attachments/assets/7c1f15ff-3b41-49fb-aa31-4d62e2fcbdf4)
 <br>_Spawn Things_
