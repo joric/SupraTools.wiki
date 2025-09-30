@@ -131,7 +131,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 ## Pictures
 
 <details>
-<summary>Click to expand</summary>
+<summary>Pictures (click to expand)</summary>
 
 ![shield](https://github.com/user-attachments/assets/3b880085-c9d8-4086-a5bb-6c5d8bf84c8f)
 <br>_Shield ability_
