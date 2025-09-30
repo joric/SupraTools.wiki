@@ -6,7 +6,7 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 
 Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), you can download files manualy and drop them into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way.
 
-* https://www.nexusmods.com/site/mods/1461 (Supraworld extension, download and drop into Vortex extensions tab)
+* https://www.nexusmods.com/site/mods/1461 (Supraworld extension, download and drop into Vortex Extensions tab)
 * https://www.nexusmods.com/supraworld/mods/1 (SupraTools)
 * https://www.nexusmods.com/supraworld/mods/2 (UE4SS)
 
