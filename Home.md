@@ -1,4 +1,4 @@
-Welcome to the SupraTools wiki! Also see my [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
+Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
 
 ## Installation
 
