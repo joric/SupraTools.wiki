@@ -78,7 +78,7 @@ spawn|Spruce1|5863.685896,551.726929,320.690541;0.000000,30.937500,0.000000;1.00
 rotate|SpawnedThings_0001|90.000000
 ```
 
-Available actions are `spawn|alias|loc;rot;scale`, `rotate|alias|yaw`, and `hide|alias` more TBD.
+Available actions are `spawn|name|loc;rot;scale`, `rotate|name|yaw`, and `hide|name` more TBD.
 
 ## Abilities
 
