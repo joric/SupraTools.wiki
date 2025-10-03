@@ -71,7 +71,7 @@ Version 1.0.2+ introduces level editor. Use Alt+Z/X/C/V to undo/cut/copy/paste s
 The things save to `%LOCALAPPDATA%/<GameName>/SpawnThings.txt"` and spawn on start. Press "Alt+Z" repeatedly to clear the file.
 
 ```txt
-hide|/Supraworld/Maps/Supraworld.Supraworld:PersistentLevel.DoorPiston_C_UAID_7085C2B20F0ED2D300_1834145250|
+hide|/Supraworld/Maps/Supraworld.Supraworld:PersistentLevel.DoorPiston_C_UAID_7085C2B20F0ED2D300_1834145250
 spawn|HealthDispenser_C|6438.330897,1207.239025,320.682895;0.000000,-89.999999,0.000000;1.000000,1.000000,1.000000
 spawn|PressurePlate_C|7874.755105,729.017278,320.673916;0.000000,-101.250002,0.000000;2.000000,2.000000,2.000000
 spawn|Spruce1|5863.685896,551.726929,320.690541;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
