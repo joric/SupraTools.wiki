@@ -77,6 +77,8 @@ rotate|SpawnedThings_0001|90.000000
 spawn|/SupraAssets/Meshes/Objects/PlasticToys/Spruce1.Spruce1|5542.227182,676.526273,320.694105;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
 ```
 
+Available commands are currently `spawn|class/asset/tag|loc;rot;scale` and `rotate|class/asset/tag|yaw`, but it can be extended.
+
 ## Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
