@@ -91,7 +91,7 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 
 Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
 
-## Abilities
+## Grant Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
 
