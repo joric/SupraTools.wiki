@@ -66,7 +66,7 @@ To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in 
 
 ## Spawn Things
 
-Version 1.0.2+ introduces level editor. Use Alt+Z/X/C/V to undo/cut/copy/paste stuff, Alt+R to rotate. Future updates possibly will use Alt+W/A/S/D to move stuff. All actions are saved to a text file in the documents directory, you may delete or edit this file in case of issues. Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
+Version 1.0.2+ introduces level editor. Use Alt+Z/X/C/V to undo/cut/copy/paste stuff, Alt+R to rotate. Future updates possibly will use Alt+W/A/S/D to move stuff. All actions are saved to a text file in the documents directory, you may delete or edit this file in case of issues. 
 
 The things save to `%LOCALAPPDATA%/<GameName>/SpawnThings.txt"` and spawn on start. Press "Alt+Z" repeatedly to clear the file.
 
@@ -79,6 +79,8 @@ rotate|SpawnedThings_0001|90.000000
 ```
 
 Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt+R), and `hide|name` (Alt+X) more TBD.
+
+Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
 
 ## Abilities
 
