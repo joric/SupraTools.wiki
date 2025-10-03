@@ -71,8 +71,9 @@ Version 1.0.2+ introduces level editor. Use Alt+Z/X/C/V to undo/cut/copy/paste s
 The things save to `%USERPROFILE%/Documents/SpawnThings.txt"` and spawn on start. Press "Alt+Z" repeatedly to clear the file.
 
 ```txt
-spawn|/SupraAssets/Meshes/Objects/PlasticToys/Spruce1.Spruce1|5965.548706,657.999718,320.690275;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
-spawn|/SupraAssets/Meshes/Objects/PlasticToys/Spruce1.Spruce1|5415.887581,819.949075,320.696064;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
+spawn|/Supraworld/Levelobjects/HealthDispenser.HealthDispenser_C|6254.931808,933.038608,320.689359;0.000000,-89.999999,0.000000;1.000000,1.000000,1.000000
+spawn|/Supraworld/Levelobjects/Buttons/PressurePlate.PressurePlate_C|7592.981844,634.896938,320.675835;0.000000,-101.250002,0.000000;2.000000,2.000000,2.000000
+rotate|SpawnedThings_0001|90.000000
 ```
 
 ## Abilities
