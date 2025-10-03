@@ -71,13 +71,14 @@ Version 1.0.2+ introduces level editor. Use Alt+Z/X/C/V to undo/cut/copy/paste s
 The things save to `%LOCALAPPDATA%/<GameName>/SpawnThings.txt"` and spawn on start. Press "Alt+Z" repeatedly to clear the file.
 
 ```txt
-spawn|/Supraworld/Levelobjects/HealthDispenser.HealthDispenser_C|6254.931808,933.038608,320.689359;0.000000,-89.999999,0.000000;1.000000,1.000000,1.000000
-spawn|/Supraworld/Levelobjects/Buttons/PressurePlate.PressurePlate_C|7592.981844,634.896938,320.675835;0.000000,-101.250002,0.000000;2.000000,2.000000,2.000000
+hide|/Supraworld/Maps/Supraworld.Supraworld:PersistentLevel.DoorPiston_C_UAID_7085C2B20F0ED2D300_1834145250|
+spawn|HealthDispenser_C|6438.330897,1207.239025,320.682895;0.000000,-89.999999,0.000000;1.000000,1.000000,1.000000
+spawn|PressurePlate_C|7874.755105,729.017278,320.673916;0.000000,-101.250002,0.000000;2.000000,2.000000,2.000000
+spawn|Spruce1|5863.685896,551.726929,320.690541;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
 rotate|SpawnedThings_0001|90.000000
-spawn|/SupraAssets/Meshes/Objects/PlasticToys/Spruce1.Spruce1|5542.227182,676.526273,320.694105;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
 ```
 
-Available actions are `spawn|class/asset/label|loc;rot;scale` and `rotate|class/asset/label|yaw`, more TBD.
+Available actions are `spawn|alias|loc;rot;scale`, `rotate|alias|yaw`, and `hide|alias` more TBD.
 
 ## Abilities
 
