@@ -77,7 +77,7 @@ rotate|SpawnedThings_0001|90.000000
 spawn|/SupraAssets/Meshes/Objects/PlasticToys/Spruce1.Spruce1|5542.227182,676.526273,320.694105;0.000000,30.937500,0.000000;1.000000,1.000000,1.000000
 ```
 
-Available commands are `spawn|class/asset/tag|loc;rot;scale` and `rotate|class/asset/tag|yaw`, more commands TBA.
+Available commands are `spawn|class/asset/tag|loc;rot;scale` and `rotate|class/asset/tag|yaw`, more commands TBD.
 
 ## Abilities
 
