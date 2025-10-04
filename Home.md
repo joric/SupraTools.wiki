@@ -177,7 +177,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
 * Avoid `FindFirstOf("Character")` for getting a player, because it's also a newly-created enemy in the fight scenes.
-* Use actor:GetFName():ToString() to get a short name.
+* Use `actor:GetFName():ToString()` to get a short name ([#1030](https://github.com/UE4SS-RE/RE-UE4SS/issues/1030)).
 
 ## Console Commands
 
