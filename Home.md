@@ -169,7 +169,7 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 * Set `bUseUObjectArrayCache = true` to enable the `Live View` tab, so you could search for objects and call API functions.
 * Export the game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
-* Export Lua bindings with `Dumpers` - `Generate Lua Types` (saves properties and API calls in `ue4ss/Mods/shared/types`).
+* Export game API functions with `Dumpers` - `Generate Lua Types` (saves properties and API calls in `ue4ss/Mods/shared/types`).
 
 ### Scripting
 
