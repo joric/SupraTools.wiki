@@ -104,7 +104,7 @@ Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not a
 
 To get the full list of abilities, just type `grant` with no parameters in the game console.
 
-Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` doubles the height each time when granted (revoke to reset).
+Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` doubles the height each grant (revoke to reset).
 
 ## Suit Refill
 
