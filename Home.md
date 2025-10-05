@@ -104,6 +104,8 @@ Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not a
 
 To get the full list of abilities, just type `grant` with no parameters in the game console.
 
+Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` certainly doubles the height each time when granted (revoke to reset).
+
 ## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
