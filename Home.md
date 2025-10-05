@@ -169,10 +169,10 @@ https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 * Set `bUseUObjectArrayCache = true` to enable the `Live View` tab, so you could search for objects and call API functions.
 * Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
-* Export game API functions with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
 
 ### Scripting
 
+* Export game API functions with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
