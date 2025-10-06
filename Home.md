@@ -89,9 +89,8 @@ rotate|SpawnedThings_0001|90.000000
 
 Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt+R), and `hide|name` (Alt+X) more TBD.
 
-Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
-
-Also there's a reload shortcut on Ctrl+Alt+R (currently in repository only).
+* Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
+* Also there's a reload shortcut on Ctrl+Alt+R (currently in repository only, new version pending).
 
 ## Grant Abilities
 
