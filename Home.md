@@ -15,7 +15,7 @@ Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/
 * Download latest UE4SS-RE from [UE4SS-RE experimental releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (latest tested is [UE4SS_v3.0.1-562-g0a7434d.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/UE4SS_v3.0.1-562-g0a7434d.zip)).
 * Copy `ue4ss` folder and `dwmapi.dll` to `Binaries/Win64` (next to Win64 shipping exe).
 * Copy files from the [repository](https://github.com/joric/SupraTools) to `ue4ss/Mods/SupraTools` (e.g. `ue4ss/Mods/SupraTools/Scripts/main.lua`).
-* Optionally, edit engine version in `ue4ss/UE4SS-settings.ini` for UE 5.6.1+ games (Supraworld 7708+), e.g:
+* Edit engine version in `ue4ss/UE4SS-settings.ini` for UE 5.6.1+ games (Supraworld 7708+), e.g:
 
 ```ini
 [EngineVersionOverride]
