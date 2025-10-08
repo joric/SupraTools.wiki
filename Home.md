@@ -44,7 +44,7 @@ Script | Shortcut | Comment
 [GrabObject.lua] | Alt+G | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 [SkipCutscenes.lua] | Alt+U | (Unskippable) Stops cutscenes, removes triggers (may break the game sequence)
 [GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities, adds `grant`/`revoke`, e.g. `grant shield`. Needs reload.
-[GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, fails miserably (hangs on SetText).
+[GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, fails miserably (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
