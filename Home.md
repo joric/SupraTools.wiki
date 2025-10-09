@@ -115,7 +115,9 @@ ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
 
-Type `grant` or `revoke` and press Enter in game console to show available short names to grant.
+The mods adds `grant <ability>` and `revove <ability>` commands.
+
+Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
 
 ## Suit Refill
 
