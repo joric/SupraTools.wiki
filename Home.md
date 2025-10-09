@@ -125,11 +125,11 @@ Note `grant` also supports full paths to inventory and paths to equipment.
 
 E.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C` gives you the shield, but unlisted.
 
-This also works: `grant /Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTimeUnlimited.Inventory_BlowgunBlowTimeUnlimited_C`.
+This also works: `grant Inventory_BlowgunBlowTimeUnlimited_C`.
 
 ```
 There are inventory manager and equipment manager.
-Inventory applies on restart but in runtime you need to equip item
+Inventory applies on restart but in runtime you need to equip item.
 Probably there's a higher level thing that applies both but i have no idea how to call it.
 If someone finds out how to construct shopitems that'd be swell.
 ```
