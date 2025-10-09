@@ -125,6 +125,8 @@ E.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C` gi
 
 This also works: `grant /Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTimeUnlimited.Inventory_BlowgunBlowTimeUnlimited_C`.
 
+## Equpment 
+
 <details>
 <summary>Full list of equipment (click to expand)</summary>
 
@@ -172,7 +174,14 @@ You can find it in game console with `find equipment_ _c`.
 /Supraworld/Abilities/Toothpick/Upgrades/Knockback/Equipment_ToothpickKnockback.Equipment_ToothpickKnockback_C
 ```
 
-Inventory:
+</details>
+
+## Inventory
+
+<details>
+<summary>Full list of inventory (click to expand)</summary>
+
+You can find it in game console with `find inventory_ _c`.
 
 ```
 /Supraworld/Abilities/Jump/Jumps/Inventory_Jump.Inventory_Jump_C
