@@ -93,7 +93,7 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 * Also there's a reload shortcut on Ctrl+Alt+R and a "reload" command in the game console (currently in repository only).
 
 
-Items available for summon in game console:
+Shop items available for summon in game console (other abilities are probably constructed):
 
 ```
 ShopItem_SpogeSuit_C
