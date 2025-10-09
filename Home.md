@@ -94,7 +94,7 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 
 ## Grant Abilities
 
-There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
+There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
 
 * Spark ability ("Use pointy metal ends to zap through them."), tagged in one secret area and in the room with corks (someone zaps through the wall after the dialogue) doesn't seem implemented in 7925, there is no IA (input actions) for it.
 * Mind Vision ability can be obtained from the egg in the vacuum machine (using cheat engine flying mode), but it doesn't do much, it just of puts the player in a selected pawn that doesn't move (hold E to apply).
