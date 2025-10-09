@@ -101,11 +101,8 @@ There are few abilities that have shop item interface and can be spawned in game
 * Mind Posession (upgrade to MindVision that adds controls) is unfinished and permanently breaks your controls, so I commented it out. There's a hidden egg with MindPosession but it just appears empty if you call SetExists on it.
 * Force Cube is legacy ability, so it cannot be granted with Lyra. You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
 
-Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not appear in search but you can just get the egg.
-
-To get the full list of abilities, just type `grant` with no parameters in the game console.
-
-Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` doubles the height each grant (revoke to reset).
+* Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not appear in search but you can just get the egg.
+* Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` doubles the height each grant (revoke to reset).
 
 Shop items available for summon in game console (other abilities are probably constructed):
 
@@ -119,6 +116,8 @@ ShopItem_SpongeSuitCapacity_C
 ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
+
+Type `grant` and press Enter in game console to show available short names to grant.
 
 ## Suit Refill
 
