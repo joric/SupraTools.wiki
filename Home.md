@@ -105,12 +105,13 @@ There are few abilities that have shop item interface and can be spawned in game
 Shop items available for `summon` in game console (other abilities are probably constructed):
 
 ```
-ShopItem_SpogeSuit_C
-ShopItem_PlayerMap_C
-ShopItem_SolverGuidePage_C
 ShopItem_BuyEggOpener_C
 ShopItem_HealthQuarter_C
+ShopItem_SolverGuidePage_C
+ShopItem_PlayerMap_C
+ShopItem_SpongeSuit_C
 ShopItem_SpongeSuitCapacity_C
+ShopItem_C
 ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
