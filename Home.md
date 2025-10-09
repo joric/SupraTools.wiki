@@ -115,6 +115,8 @@ ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
 
+You can search for anything with `find <words>`.
+
 The mods adds `grant <ability>` and `revove <ability>` commands.
 
 Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
