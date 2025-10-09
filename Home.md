@@ -191,6 +191,26 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
 * Use `set` to set object properties (example pending).
 
+
+## Items
+
+
+<details>
+<summary>Items available for summon (click to expand)</summary>
+
+```
+ShopItem_SpogeSuit_C
+ShopItem_PlayerMap_C
+ShopItem_SolverGuidePage_C
+ShopItem_BuyEggOpener_C
+ShopItem_HealthQuarter_C
+ShopItem_SpongeSuitCapacity_C
+ShopItem_FlyingToTarget_C
+ShopItem_ShopBigHeart_C
+```
+
+</details>
+
 ## References
 
 ### Related Projects
