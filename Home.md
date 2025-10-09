@@ -92,20 +92,6 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 * Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
 * Also there's a reload shortcut on Ctrl+Alt+R and a "reload" command in the game console (currently in repository only).
 
-
-Shop items available for summon in game console (other abilities are probably constructed):
-
-```
-ShopItem_SpogeSuit_C
-ShopItem_PlayerMap_C
-ShopItem_SolverGuidePage_C
-ShopItem_BuyEggOpener_C
-ShopItem_HealthQuarter_C
-ShopItem_SpongeSuitCapacity_C
-ShopItem_FlyingToTarget_C
-ShopItem_ShopBigHeart_C
-```
-
 ## Grant Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
@@ -120,6 +106,19 @@ Abilities may need save reload to apply. `Inventory_ThoughtReading_C` does not a
 To get the full list of abilities, just type `grant` with no parameters in the game console.
 
 Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` doubles the height each grant (revoke to reset).
+
+Shop items available for summon in game console (other abilities are probably constructed):
+
+```
+ShopItem_SpogeSuit_C
+ShopItem_PlayerMap_C
+ShopItem_SolverGuidePage_C
+ShopItem_BuyEggOpener_C
+ShopItem_HealthQuarter_C
+ShopItem_SpongeSuitCapacity_C
+ShopItem_FlyingToTarget_C
+ShopItem_ShopBigHeart_C
+```
 
 ## Suit Refill
 
