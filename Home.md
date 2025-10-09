@@ -92,6 +92,20 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 * Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
 * Also there's a reload shortcut on Ctrl+Alt+R and a "reload" command in the game console (currently in repository only).
 
+
+Items available for summon:
+
+```
+ShopItem_SpogeSuit_C
+ShopItem_PlayerMap_C
+ShopItem_SolverGuidePage_C
+ShopItem_BuyEggOpener_C
+ShopItem_HealthQuarter_C
+ShopItem_SpongeSuitCapacity_C
+ShopItem_FlyingToTarget_C
+ShopItem_ShopBigHeart_C
+```
+
 ## Grant Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`, `summon ShopItem_SpongeSuit_C` and `summon ShopItem_SolverGuidePage_C`. Other abilities don't have shopitem instances.
@@ -190,22 +204,6 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
 * Use `set` to set object properties (example pending).
-
-
-## Items
-
-Items available for summon:
-
-```
-ShopItem_SpogeSuit_C
-ShopItem_PlayerMap_C
-ShopItem_SolverGuidePage_C
-ShopItem_BuyEggOpener_C
-ShopItem_HealthQuarter_C
-ShopItem_SpongeSuitCapacity_C
-ShopItem_FlyingToTarget_C
-ShopItem_ShopBigHeart_C
-```
 
 ## References
 
