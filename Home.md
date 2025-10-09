@@ -115,7 +115,7 @@ ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
 
-Type `grant` and press Enter in game console to show available short names to grant.
+Type `grant` or `revoke` and press Enter in game console to show available short names to grant.
 
 ## Suit Refill
 
