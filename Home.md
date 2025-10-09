@@ -119,6 +119,10 @@ The mods adds `grant <ability>` and `revove <ability>` commands.
 
 Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
 
+Note `grant` also supports full paths to inventory and paths to equipment.
+
+E.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C` gives you the shield, but unlisted.
+
 ## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
