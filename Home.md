@@ -194,9 +194,7 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 
 ## Items
 
-
-<details>
-<summary>Items available for summon (click to expand)</summary>
+Items available for summon:
 
 ```
 ShopItem_SpogeSuit_C
@@ -208,8 +206,6 @@ ShopItem_SpongeSuitCapacity_C
 ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
-
-</details>
 
 ## References
 
