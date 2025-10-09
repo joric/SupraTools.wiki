@@ -111,7 +111,6 @@ ShopItem_SolverGuidePage_C
 ShopItem_PlayerMap_C
 ShopItem_SpongeSuit_C
 ShopItem_SpongeSuitCapacity_C
-ShopItem_C
 ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
