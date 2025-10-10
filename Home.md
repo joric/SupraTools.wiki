@@ -282,6 +282,8 @@ end
 
 Without that `FText()` constructor just crashes, it cannot be guarded or anything so I check for this file and UE version.
 
+* Read this on how to add custom AOB https://docs.ue4ss.com/guides/fixing-compatibility-problems.html
+
 ## Videos
 
 <details>
