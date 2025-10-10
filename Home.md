@@ -266,6 +266,22 @@ If you don't have a suit you can spawn it in UE4SS game console (~) with `summon
 
 You can dump all API functions using UE4SS GUI console (`Generate Lua Types` in the `Dumpers` tab).
 
+## Game Stats
+
+Adds widgets to screen. Currently there is no UE5.4+ FText signature built in UE4SS so you have to add `ue4ss/UE4SS_Signatures/FText_Constructor.lua`:
+
+```lua
+function Register()
+    return "40 53 57 48 83 EC 38 48 89 6C 24 ?? 48 8B FA 48 89 74 24 ?? 48 8B D9 33 F6 4C 89 74 24 30 ?? ?? ?? ?? ?? ?? ?? ?? 7F ?? E8 ?? ?? 00 00 48 8B F0"
+end
+
+function OnMatchFound(MatchAddress)
+    return MatchAddress
+end
+```
+
+Without that `FText()` constructor just crashes, it cannot be guarded or anything so I check for this file and UE version.
+
 ## Videos
 
 <details>
