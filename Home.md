@@ -129,7 +129,7 @@ This also works: `grant Inventory_BlowgunBlowTimeUnlimited_C`.
 
 ```
 Supraworld uses Lyra ability system. There are inventory manager and equipment manager.
-Inventory applies on restart but in runtime you need to equip item. I do it in a sequence.
+Inventory item displays in your menu, it applies on restart, in runtime you also need an equipment item.
 If someone tells me out how to construct shopitems or use an unified API call that'd be swell.
 You can use grant console command to grant inventory/equipment by full path.
 ```
