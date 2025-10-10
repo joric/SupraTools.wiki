@@ -284,7 +284,7 @@ Without that `FText()` constructor just crashes, it cannot be guarded or anythin
 
 * Read this on how to add custom AOB https://docs.ue4ss.com/guides/fixing-compatibility-problems.html
 
-Adding game completion stats to screen is one of the most wanted features, so this may help immensely.
+Adding game completion stats to screen is one of the most wanted features, so this helps immensely.
 
 ## Videos
 
