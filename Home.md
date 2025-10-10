@@ -284,6 +284,8 @@ Without that `FText()` constructor just crashes, it cannot be guarded or anythin
 
 * Read this on how to add custom AOB https://docs.ue4ss.com/guides/fixing-compatibility-problems.html
 
+Adding game stats to menu is one of the most wanted features, so yeah, probably will do.
+
 ## Videos
 
 <details>
