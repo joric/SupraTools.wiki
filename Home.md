@@ -270,6 +270,12 @@ Adding game completion stats to screen is one of the most wanted features. Press
 
 ![Untitled](https://github.com/user-attachments/assets/b34a51db-69ad-4789-bba2-3b70233e52e8)
 
+## Minimap
+
+Toggles on Alt+M. Works in all games.
+
+![minimap](https://github.com/user-attachments/assets/dbaeb084-38f8-4058-9c49-61128f06d8e9)
+
 ## Videos
 
 <details>
