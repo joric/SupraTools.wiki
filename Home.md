@@ -272,7 +272,7 @@ Adding game completion stats to screen is one of the most wanted features. Press
 
 ## Minimap
 
-Toggles on Alt+M. Works in all games. Shows undiscovered secret areas yellow, discovered grey.
+Added in 1.0.3. Toggles on Alt+M. Works in all games. Shows undiscovered secret areas yellow, discovered grey.
 
 ![minimap](https://github.com/user-attachments/assets/dbaeb084-38f8-4058-9c49-61128f06d8e9)
 
