@@ -47,19 +47,6 @@ Script | Shortcut | Comment
 [GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, needs FText AOB (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
 
-[FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
-[SuitRefill.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SuitRefill.lua
-[DebugCamera.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DebugCamera.lua
-[SpawnThings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SpawnThings.lua
-[RemoteControl.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/RemoteControl.lua
-[UnblockEA.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/UnblockEA.lua
-[GrabObject.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrabObject.lua
-[GameStats.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameStats.lua
-[AutoCollect.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/AutoCollect.lua
-[SkipCutscenes.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SkipCutscenes.lua
-[GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
-[GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
-
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
 To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
@@ -96,11 +83,11 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
 
-* Spark ability ("Use pointy metal ends to zap through them."), tagged in one secret area and in the room with corks (someone zaps through the wall after the dialogue) doesn't seem implemented in 7925, there is no IA (input actions) for it.
-* Mind Vision ability can be obtained from the egg in the vacuum machine (using cheat engine flying mode), but it doesn't do much, it just of puts the player in a selected pawn that doesn't move (hold E to apply).
-* Mind Posession (upgrade to MindVision that adds controls) is unfinished and permanently breaks your controls, so I commented it out. There's a hidden egg with MindPosession but it just appears empty if you call SetExists on it.
-* Force Cube is legacy ability, so it cannot be granted with Lyra. You can get the force cube in the very beginning, if you teleport outside of the cutscene triggering volume. You can also summon it with `summon ForceCube_C`.
-* Some abilities can be granted twice, e.g. `Inventory_JumpHeightDouble_C` doubles the height each grant (revoke to reset).
+* Spark ability ("Use pointy metal ends to zap through them."), doesn't seem implemented in 7925.
+* Mind Vision ability can be obtained from the egg in the vacuum machine, you can look through eyes of the possessed pawn.
+* Mind Posession (upgrade to MindVision that adds controls) doesn't untoggle, so I commented it out. There's MindPosession egg with but it's empty.
+* Force Cube is legacy ability, so it cannot be granted with Lyra. You can summon it with `summon ForceCube_C`.
+* Some abilities stack, e.g. `Inventory_JumpHeightDouble_C`, or `Inventory_Dash_C` (you can have infinite dashes).
 
 Shop items available for `summon` in game console (other abilities are probably constructed):
 
@@ -115,15 +102,9 @@ ShopItem_FlyingToTarget_C
 ShopItem_ShopBigHeart_C
 ```
 
-You can search for anything with `find <words>`.
-
-The mods adds `grant <ability>` and `revoke <ability>` commands.
-
-Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
-
-Note `grant` also supports full paths to inventory and paths to equipment.
-
-E.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C` gives you the shield, but unlisted.
+* The mods adds `grant <ability>` and `revoke <ability>` commands. You can search for anything with `find <words>`.
+* Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
+* Note `grant` also supports full paths to inventory and paths to equipment. E.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C` gives you the shield, but unlisted.
 
 This also works: `grant Inventory_BlowgunBlowTimeUnlimited_C`.
 
@@ -370,3 +351,16 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 * https://github.com/Nexus-Mods/Vortex/wiki/MODDINGWIKI-Developers-General-Packaging-an-extension
 * https://forums.nexusmods.com/topic/13480550-changes-to-how-we-review-community-game-extensions/
 * https://github.com/Dmgvol/UE_Modding
+
+[FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
+[SuitRefill.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SuitRefill.lua
+[DebugCamera.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DebugCamera.lua
+[SpawnThings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SpawnThings.lua
+[RemoteControl.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/RemoteControl.lua
+[UnblockEA.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/UnblockEA.lua
+[GrabObject.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrabObject.lua
+[GameStats.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameStats.lua
+[AutoCollect.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/AutoCollect.lua
+[SkipCutscenes.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SkipCutscenes.lua
+[GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
+[GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
