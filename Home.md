@@ -46,7 +46,7 @@ Script | Shortcut | Comment
 [GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities, adds `grant`/`revoke`, e.g. `grant shield`.
 [GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, needs FText AOB (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
-[Minimap.lua] | Alt+M | Shows secret locations in the bottom left corner. Updates in realtime.
+[Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations in the bottom left corner. Updates in realtime.
 
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
