@@ -105,7 +105,6 @@ ShopItem_ShopBigHeart_C
 
 * The mods adds `grant <ability>` and `revoke <ability>` commands. You can search for anything with `find <words>`.
 * Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
-* You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C`.
 
 ```
 Supraworld uses Lyra ability system. There are inventory manager and equipment manager.
@@ -115,6 +114,8 @@ You can use grant console command to grant inventory/equipment by full path.
 ```
 
 Notable abilites are `Inventory_Dash_C` (you may have infinite dashes) and `Inventory_BlowgunBlowTimeUnlimited_C`.
+
+You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C`.
 
 ## Inventory
 
