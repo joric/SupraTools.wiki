@@ -273,7 +273,7 @@ Adding game completion stats to screen is one of the most wanted features. Press
 
 ## Minimap
 
-Added in 1.0.3. Toggles on Alt+M. Works in all games. Crashes on too many `Coin_C` (Supraland) so those may be commented out.
+Added in 1.0.3. Toggles on Alt+M. Crashes on too many `Coin_C` (Supraland) so those may be commented out.
 
 ![Screenshot 2025-10-12 160600](https://github.com/user-attachments/assets/9d00cf42-4fd0-4771-8137-b1db8c5e96ae)
 
