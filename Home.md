@@ -275,7 +275,7 @@ Adding game completion stats to screen is one of the most wanted features. Press
 
 Added in 1.0.3. Toggles on Alt+M. Works in all games.
 
-![Screenshot 2025-10-12 160600](https://github.com/user-attachments/assets/9d00cf42-4fd0-4771-8137-b1db8c5e96ae)
+![photo_2025-10-13_12-49-44](https://github.com/user-attachments/assets/a7ec406a-82b3-49b1-8112-67c4736ea775)
 
 ## Videos
 
