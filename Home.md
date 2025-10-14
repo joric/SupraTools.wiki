@@ -85,7 +85,6 @@ You can't copy objects that don't have line trace collision, but you may edit th
 ```txt
 spawn|SecretVolume_C|0,0,0;0,0,0;15,15,15
 spawn|LiquidVolume_C|0,0,0;0,0,0;1,1,1
-spawn|PuzzleCloud_C|0,0,1000;0,0,0;1,1,1
 ```
 
 ## Grant Abilities
