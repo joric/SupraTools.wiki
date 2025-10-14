@@ -48,7 +48,7 @@ Script | Shortcut | Comment
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
 [Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations. Updates in realtime. Works for all games.
 [PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
-[DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases to console, e.g. `deploy shell`.
+[DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases, e.g. `deploy shell`.
 
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
