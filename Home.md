@@ -87,7 +87,7 @@ spawn|SecretVolume_C|0,0,0;0,0,0;15,15,15
 spawn|LiquidVolume_C|0,0,0;0,0,0;1,1,1
 ```
 
-Puzzle clouds (`PuzzleCloud_C`) are invisible, apparently need extra, maybe `PuzzleCloud_C:SetCloudState(bNewVisibility)`.
+Puzzle clouds (`PuzzleCloud_C`) wobble after `actor:CloudAppear()`, don't know how to fix just yet.
 
 ## Grant Abilities
 
