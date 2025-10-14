@@ -293,12 +293,12 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games. It's slows the game thread
 
 ![photo_2025-10-13_12-49-44](https://github.com/user-attachments/assets/a7ec406a-82b3-49b1-8112-67c4736ea775)
 
-## DeployItems
+## Deploy Items
 
 ![image (1)](https://github.com/user-attachments/assets/ae1a5115-781b-4b4c-8f2f-5402dd6c318a)
 
 
-## PlayerProperties
+## Player Properties
 
 ![image (2)](https://github.com/user-attachments/assets/8f0443fb-db04-41e0-8daa-79d3b4952a67)
 
