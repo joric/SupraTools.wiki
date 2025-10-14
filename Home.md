@@ -47,6 +47,8 @@ Script | Shortcut | Comment
 [GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, needs FText AOB (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
 [Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations. Updates in realtime. Works for all games.
+[PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
+[DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases to console, e.g. `deploy shell`.
 
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
@@ -287,6 +289,15 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games. It's slows the game thread
 
 ![photo_2025-10-13_12-49-44](https://github.com/user-attachments/assets/a7ec406a-82b3-49b1-8112-67c4736ea775)
 
+## DeployItems
+
+![image (1)](https://github.com/user-attachments/assets/ae1a5115-781b-4b4c-8f2f-5402dd6c318a)
+
+
+## PlayerProperties
+
+![image (2)](https://github.com/user-attachments/assets/8f0443fb-db04-41e0-8daa-79d3b4952a67)
+
 ## Videos
 
 <details>
@@ -383,3 +394,6 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 [Minimap.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/Minimap.lua
+[DeployItems.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DeployItems.lua
+[PlayerProperties.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/PlayerProperties.lua
+
