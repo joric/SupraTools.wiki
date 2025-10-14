@@ -293,15 +293,6 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games. It's slows the game thread
 
 ![photo_2025-10-13_12-49-44](https://github.com/user-attachments/assets/a7ec406a-82b3-49b1-8112-67c4736ea775)
 
-## Deploy Items
-
-![image (1)](https://github.com/user-attachments/assets/ae1a5115-781b-4b4c-8f2f-5402dd6c318a)
-
-
-## Player Properties
-
-![image (2)](https://github.com/user-attachments/assets/8f0443fb-db04-41e0-8daa-79d3b4952a67)
-
 ## Pictures
 
 <details>
@@ -318,6 +309,12 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games. It's slows the game thread
 
 ![level-editor](https://github.com/user-attachments/assets/e0b1da88-3723-459a-a98f-78a26fd6e21d)
 <br>_Level Editor_
+
+![player properties](https://github.com/user-attachments/assets/8f0443fb-db04-41e0-8daa-79d3b4952a67)
+<br>_Player Properties_
+
+![deploy items](https://github.com/user-attachments/assets/ae1a5115-781b-4b4c-8f2f-5402dd6c318a)
+<br>_Deploy Items_
 
 </details>
 
@@ -389,6 +386,5 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 [Minimap.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/Minimap.lua
-[DeployItems.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DeployItems.lua
 [PlayerProperties.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/PlayerProperties.lua
-
+[DeployItems.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DeployItems.lua
