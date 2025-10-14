@@ -98,8 +98,8 @@ ShopItem_HealthQuarter_C
 ShopItem_SolverGuidePage_C
 ShopItem_PlayerMap_C
 ShopItem_SpongeSuit_C
-ShopItem_SpongeSuitCapacity_C
-ShopItem_FlyingToTarget_C
+ShopItem_SpongeSuitCapacity_C # does not spawn
+ShopItem_FlyingToTarget_C # does not spawn
 ShopItem_ShopBigHeart_C
 ```
 
