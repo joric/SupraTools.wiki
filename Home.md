@@ -80,6 +80,14 @@ Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt
 * Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
 * Also there's a reload shortcut on Ctrl+Alt+R and a `reload` command in the game console (currently in repository only).
 
+Note that you cannot copy objects that don't have line trace collision, but you may edit the file (careful with size):
+
+```txt
+spawn|SecretVolume_C|0,0,0;0,0,0;15,15,15
+spawn|LiquidVolume_C|0,0,0;0,0,0;1,1,1
+spawn|PuzzleCloud_C|0,0,1000;0,0,0;1,1,1
+```
+
 ## Grant Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
