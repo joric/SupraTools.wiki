@@ -54,6 +54,10 @@ Ctrl+R is usually reserved for scripts reloading. Newest functionality may be un
 
 To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
 
+## Fast Travel
+
+https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
+
 ## Debug Camera
 
 Toggles debug camera on middle click, teleports on left click. Uses built-in UE `toggledebugcamera` (rather, `enabledebugcamera` / `disablebugcamera`) cheat via UE4SS cheat manager. I've made a little patch that allows the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). 
@@ -297,15 +301,6 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games. It's slows the game thread
 ## PlayerProperties
 
 ![image (2)](https://github.com/user-attachments/assets/8f0443fb-db04-41e0-8daa-79d3b4952a67)
-
-## Videos
-
-<details>
-<summary>Fast Travel (click to expand)</summary>
-
-https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
-
-</details>
 
 ## Pictures
 
