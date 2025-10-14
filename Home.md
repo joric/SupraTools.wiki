@@ -78,7 +78,6 @@ rotate|SpawnedThings_0001|90.000000
 Available actions are `spawn|name|loc;rot;scale` (Alt+V), `rotate|name|yaw` (Alt+R), and `hide|name` (Alt+X) more TBD.
 
 * Also you can copy/paste stuff using mouse keys: Alt+RMB - copy, Alt+LMB - paste (useful in Debug Camera).
-* Also there's a reload shortcut on Ctrl+Alt+R and a `reload` command in the game console (currently in repository only).
 
 You can't copy objects that don't have line trace collision, but you may edit the file (careful with size):
 
@@ -88,6 +87,8 @@ spawn|LiquidVolume_C|0,0,0;0,0,0;1,1,1
 ```
 
 Puzzle clouds (`PuzzleCloud_C`) wobble after `actor:CloudAppear()`, don't know how to fix just yet.
+
+Use `reload` command in the game console to reload things (currently in repository only).
 
 ## Grant Abilities
 
