@@ -273,7 +273,7 @@ Adding game completion stats to screen is one of the most wanted features. Press
 
 ## Minimap
 
-Added in 1.0.3. Toggles on Alt+M. Works in all games. It's really slow though, and hangs scripts reloading if visible.
+Added in 1.0.3. Toggles on Alt+M. Works in all games. It's really slows the game thread though, and hangs scripts reloading if visible.
 
 ![photo_2025-10-13_12-49-44](https://github.com/user-attachments/assets/a7ec406a-82b3-49b1-8112-67c4736ea775)
 
