@@ -87,6 +87,8 @@ spawn|SecretVolume_C|0,0,0;0,0,0;15,15,15
 spawn|LiquidVolume_C|0,0,0;0,0,0;1,1,1
 ```
 
+Puzzle clouds (`PuzzleCloud_C`) are invisible, apparently need some extra work, maybe this `PuzzleCloud_C:SetCloudState(bNewVisibility)`.
+
 ## Grant Abilities
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
