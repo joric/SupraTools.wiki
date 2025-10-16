@@ -342,7 +342,7 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 * You can dump object properties in game console as `dump_object PlayerMapActor_C`.
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
-* Use `set` to set object properties (example pending).
+* Use `set` to set object properties, e.g. `set FirstPersonCharacter_C_2147479994 Happy? true`.
 
 ## References
 
