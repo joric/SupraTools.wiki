@@ -293,7 +293,7 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games. It's slows the game thread
 
 ![photo_2025-10-13_12-49-44](https://github.com/user-attachments/assets/a7ec406a-82b3-49b1-8112-67c4736ea775)
 
-Another minimap in progress (Minimap_dev.lua) that uses a rotating canvas (still has issues with Supraworld HDR images).
+Later minimap version uses a rotating canvas (still has issues with Supraworld HDR images). Use Ctrl+Alt+M to cycle positions.
 
 ![Screenshot 2025-10-17 153610](https://github.com/user-attachments/assets/b9e6981a-3227-4485-9a43-94351a20a184)
 
