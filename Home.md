@@ -394,3 +394,4 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 [Minimap.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/Minimap.lua
 [PlayerProperties.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/PlayerProperties.lua
 [DeployItems.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DeployItems.lua
+[Inventory.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/Inventory.lua
