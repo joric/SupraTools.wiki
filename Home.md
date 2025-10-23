@@ -298,6 +298,13 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 ![Screenshot 2025-10-17 153610](https://github.com/user-attachments/assets/b9e6981a-3227-4485-9a43-94351a20a184)
 
+## Inventory
+
+Replaces grant/revoke grammar with add/remove. Latest [inventory.lua] can spawn chips and eggs (`spawn_chip`, `spawn_egg`).
+
+![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
+
+
 ## Pictures
 
 <details>
