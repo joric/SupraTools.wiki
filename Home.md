@@ -49,7 +49,7 @@ Script | Shortcut | Comment
 [Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations/items. Updates in realtime. Works for all games.
 [PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
 [DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases, e.g. `deploy shell`.
-[Inventory.lua] | ~ | Grant/Deploy substitute. Uses `add/remove` commands, type `add` to list items.
+[Inventory.lua] | ~ | Grant/Deploy substitute. Uses `add/drop` commands, type `add` to list items.
 
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
@@ -300,7 +300,7 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 ## Inventory
 
-Replaces grant/revoke grammar with add/remove. Latest [inventory.lua] can spawn chips and eggs (spawn_chip/spawn_egg).
+Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn chips and eggs (spawn_chip/spawn_egg).
 
 ![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
 
