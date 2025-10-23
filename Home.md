@@ -268,7 +268,7 @@ You can dump all API functions using UE4SS GUI console (`Generate Lua Types` in 
 
 ## Game Stats
 
-Adds widgets to screen. Currently there is no UE5.4+ FText signature built in UE4SS so you have to create a file `ue4ss/UE4SS_Signatures/FText_Constructor.lua` with this content (taken from [Deadly Days Roadtrip](https://github.com/UE4SS-RE/RE-UE4SS/blob/main/assets/CustomGameConfigs/Deadly%20Days%20Roadtrip/UE4SS_Signatures/FText_Constructor.lua)):
+Adds widgets to screen. Currently there is no UE5.4+ FText signature built in UE4SS so you have to create a file `ue4ss/UE4SS_Signatures/FText_Constructor.lua` with this content (e.g. see [Deadly Days Roadtrip](https://github.com/UE4SS-RE/RE-UE4SS/blob/main/assets/CustomGameConfigs/Deadly%20Days%20Roadtrip/UE4SS_Signatures/FText_Constructor.lua)):
 
 ```lua
 function Register()
