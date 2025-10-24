@@ -43,13 +43,20 @@ Script | Shortcut | Comment
 [GameSettings.lua] | ~ | Adds console commands such as `gravity`, `speed`, etc.
 [GrabObject.lua] | Alt+G | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 [SkipCutscenes.lua] | Alt+U | (Unskippable) Stops cutscenes, removes triggers (may break the game sequence)
-[GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities, adds `grant`/`revoke`, e.g. `grant shield`.
 [GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, needs FText AOB (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
 [Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations/items. Updates in realtime. Works for all games.
 [PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
-[DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases, e.g. `deploy shell`.
 [Inventory.lua] | ~ | Grant/Deploy substitute. Uses `add/drop` commands, type `add` or `list` to list items.
+
+Obsolete scripts (removed in 1.0.3)
+
+Script | Shortcut | Comment
+:--|:--:|:--
+[GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities, adds `grant`/`revoke`, e.g. `grant shield`.
+[DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases, e.g. `deploy shell`.
+
+All inventory-related stuff moved to [Inventory.lua] (add/drop commands).
 
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
