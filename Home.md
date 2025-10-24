@@ -67,6 +67,7 @@ It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](http
 
 I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The UE4SS Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out later.
 
+Beware of breaking changes in UE4SS, such as [#1047](https://github.com/UE4SS-RE/RE-UE4SS/pull/1047) and [#1050](https://github.com/UE4SS-RE/RE-UE4SS/pull/1050).
 
 ## Spawn Things
 
