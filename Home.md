@@ -49,14 +49,12 @@ Script | Shortcut | Comment
 [PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
 [Inventory.lua] | ~ | Grant/Deploy substitute. Uses `add/drop` commands, type `add` or `list` to list items.
 
-Obsolete scripts (removed in 1.0.3)
+Obsolete scripts (removed in 1.0.3). All inventory-related stuff moved to [Inventory.lua] (add/drop commands).
 
 Script | Shortcut | Comment
 :--|:--:|:--
 [GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities, adds `grant`/`revoke`, e.g. `grant shield`.
 [DeployItems.lua] | ~ | (Supraland only) Adds `deploy` command and item aliases, e.g. `deploy shell`.
-
-All inventory-related stuff moved to [Inventory.lua] (add/drop commands).
 
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
