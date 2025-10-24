@@ -401,9 +401,10 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 [GameStats.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameStats.lua
 [AutoCollect.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/AutoCollect.lua
 [SkipCutscenes.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SkipCutscenes.lua
-[GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GrantAbilities.lua
 [GameSettings.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/GameSettings.lua
 [Minimap.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/Minimap.lua
 [PlayerProperties.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/PlayerProperties.lua
-[DeployItems.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/DeployItems.lua
 [Inventory.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/Inventory.lua
+
+[GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/GrantAbilities.lua
+[DeployItems.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/DeployItems.lua
