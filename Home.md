@@ -72,6 +72,9 @@ Beware of breaking changes in UE4SS, such as [#1047](https://github.com/UE4SS-RE
 
 ## Fast Travel
 
+Open map, select location, press F. Type `summon ShopItem_PlayerMap_C` in the console if you don't have a map.
+
+
 https://github.com/user-attachments/assets/048e6266-74bb-40d1-a8b3-d3fbe9c04d60
 
 ## Spawn Things
