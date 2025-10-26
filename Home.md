@@ -2,14 +2,6 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 
 ## Installation
 
-### Vortex
-
-Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), you can download files manualy and drop them into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way.
-
-* https://www.nexusmods.com/site/mods/1461 (Supraworld extension, download and drop into Vortex Extensions tab)
-* https://www.nexusmods.com/supraworld/mods/1 (SupraTools, download and drop into Vortex Mods tab)
-* https://www.nexusmods.com/supraworld/mods/2 (UE4SS, download and drop into Vortex Mods tab)
-
 ### Manual
 
 * Download latest UE4SS-RE from [UE4SS-RE experimental releases](https://github.com/UE4SS-RE/RE-UE4SS/releases) (latest tested is [UE4SS_v3.0.1-563-gb0d0b78.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental-latest/UE4SS_v3.0.1-563-gb0d0b78.zip)).
@@ -27,6 +19,16 @@ MinorVersion = 6
 * Check `ue4ss/UE4SS.log` for issues.
 
 Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts work with other Supra games: [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/) (just leave the engine version blank for autodetect).
+
+### Vortex
+
+This may be VERY outdated at the moment, as I'm waiting for the game update.
+
+Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), you can download files manualy and drop them into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way.
+
+* https://www.nexusmods.com/site/mods/1461 (Supraworld extension, download and drop into Vortex Extensions tab)
+* https://www.nexusmods.com/supraworld/mods/1 (SupraTools, download and drop into Vortex Mods tab)
+* https://www.nexusmods.com/supraworld/mods/2 (UE4SS, download and drop into Vortex Mods tab)
 
 ## Development
 
