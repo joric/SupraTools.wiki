@@ -51,9 +51,6 @@ Script | Shortcut | Comment
 
 Obsolete scripts (removed in 1.0.3). All inventory-related stuff moved to [Inventory.lua] (add/drop commands).
 
-* Set eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
-* Set Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
-
 Script | Shortcut | Comment
 :--|:--:|:--
 [GrantAbilities.lua] | Alt+I | (Inventory) Grants all abilities, adds `grant`/`revoke`, e.g. `grant shield`.
@@ -62,6 +59,15 @@ Script | Shortcut | Comment
 Ctrl+R is usually reserved for scripts reloading. Newest functionality may be unpublished, use repository for the latest version.
 
 To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
+
+## Inventory
+
+Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn chips and eggs (chip/egg commands).
+
+* Set eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
+* Set Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
+
+![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
 
 ## Debug Camera
 
@@ -146,108 +152,6 @@ Notable abilites are `Inventory_Dash_C` (you may have infinite dashes) and `Inve
 
 You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C`.
 
-## Inventory
-
-<details>
-<summary>Full list of inventory (click to expand)</summary>
-
-You can find it in game console with `find inventory_ _c`.
-
-```
-/Supraworld/Abilities/AbilityScreen/Inventory_AbilityScreen.Inventory_AbilityScreen_C
-/Supraworld/Abilities/BlowGun/Core/Inventory_BlowGun.Inventory_BlowGun_C
-/Supraworld/Abilities/BlowGun/Upgrades/Cooldown/Inventory_BlowgunCooldown.Inventory_BlowgunCooldown_C
-/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime0.Inventory_BlowgunBlowTime0_C
-/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime1.Inventory_BlowgunBlowTime1_C
-/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime2.Inventory_BlowgunBlowTime2_C
-/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTimeUnlimited.Inventory_BlowgunBlowTimeUnlimited_C
-/Supraworld/Abilities/Camera/Inventory_Camera.Inventory_Camera_C
-/Supraworld/Abilities/Crouch/Inventory_Crouch.Inventory_Crouch_C
-/Supraworld/Abilities/Dash/Inventory_Dash.Inventory_Dash_C
-/Supraworld/Abilities/Dash/Upgrades/Burst/Inventory_DashBurstDamage.Inventory_DashBurstDamage_C
-/Supraworld/Abilities/Dash/Upgrades/Burst/Inventory_DashBurstRange.Inventory_DashBurstRange_C
-/Supraworld/Abilities/Dash/Upgrades/Cooldown/Inventory_DashCooldown.Inventory_DashCooldown_C
-/Supraworld/Abilities/Dash/Upgrades/CritChance/Inventory_DashCritChance.Inventory_DashCritChance_C
-/Supraworld/Abilities/Dash/Upgrades/Damage/Inventory_DashDamage.Inventory_DashDamage_C
-/Supraworld/Abilities/EggOpener/Inventory_BuyEggOpener.Inventory_BuyEggOpener_C
-/Supraworld/Abilities/Ghost/Inventory_ThirdEye.Inventory_ThirdEye_C
-/Supraworld/Abilities/Health/Inventory_HealthQuarter.Inventory_HealthQuarter_C
-/Supraworld/Abilities/Jump/JumpHeight/Inventory_JumpHeightDouble.Inventory_JumpHeightDouble_C
-/Supraworld/Abilities/Jump/Jumps/Inventory_Jump.Inventory_Jump_C
-/Supraworld/Abilities/LaserWalk/Inventory_LaserWalk.Inventory_LaserWalk_C
-/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin.Inventory_Coin_C
-/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin10.Inventory_Coin10_C
-/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin3.Inventory_Coin3_C
-/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin5.Inventory_Coin5_C
-/Supraworld/Abilities/LootPickups/Inventory_SolversGuidePage.Inventory_SolversGuidePage_C
-/Supraworld/Abilities/MindControl/Inventory_MindControl.Inventory_MindControl_C
-/Supraworld/Abilities/MindVision/Inventory_MindVision.Inventory_MindVision_C
-/Supraworld/Abilities/PlayerMap/Inventory_PlayerMap.Inventory_PlayerMap_C
-/Supraworld/Abilities/Run/Inventory_Run.Inventory_Run_C
-/Supraworld/Abilities/Shield/Inventory_Shield.Inventory_Shield_C
-/Supraworld/Abilities/Shield/Inventory_ShieldDown.Inventory_ShieldDown_C
-/Supraworld/Abilities/Shield/Inventory_ShieldUp.Inventory_ShieldUp_C
-/Supraworld/Abilities/SmellImmunity/Inventory_SmellImmunity.Inventory_SmellImmunity_C
-/Supraworld/Abilities/SolversGuide/Inventory_SolversGuide.Inventory_SolversGuide_C
-/Supraworld/Abilities/Spark/Inventory_Spark.Inventory_Spark_C
-/Supraworld/Abilities/SpongeSuit/Upgrades/Inventory_SpongeSuit.Inventory_SpongeSuit_C
-/Supraworld/Abilities/SpongeSuit/Upgrades/Inventory_SpongeSuitCapacity.Inventory_SpongeSuitCapacity_C
-/Supraworld/Abilities/Stationary/Inventory_Stationary.Inventory_Stationary_C
-/Supraworld/Abilities/Strength/Inventory_Strength.Inventory_Strength_C
-/Supraworld/Abilities/ThoughtReading/Inventory_ThoughtReading.Inventory_ThoughtReading_C
-/Supraworld/Abilities/Toothpick/Lyra/Inventory_Toothpick.Inventory_Toothpick_C
-/Supraworld/Abilities/Toothpick/Upgrades/Cooldown/Inventory_ToothpickCooldown.Inventory_ToothpickCooldown_C
-/Supraworld/Abilities/Toothpick/Upgrades/CritChance/Inventory_ToothpickCritChance.Inventory_ToothpickCritChance_C
-/Supraworld/Abilities/Toothpick/Upgrades/Damage/Inventory_ToothpickDamage.Inventory_ToothpickDamage_C
-```
-
-</details>
-
-
-## Equpment 
-
-<details>
-<summary>Full list of equipment (click to expand)</summary>
-
-You can find it in game console with `find equipment_ _c`.
-
-```
-/Supraworld/Abilities/AbilityScreen/Equipment_AbilityScreen.Equipment_AbilityScreen_C
-/Supraworld/Abilities/BlowGun/Core/Equipment_BlowGun.Equipment_BlowGun_C
-/Supraworld/Abilities/Camera/Equipment_Camera.Equipment_Camera_C
-/Supraworld/Abilities/Crouch/Equipment_Crouch.Equipment_Crouch_C
-/Supraworld/Abilities/Dash/Equipment_Dash.Equipment_Dash_C
-/Supraworld/Abilities/Dash/Upgrades/Burst/Equipment_DashBurstDamage.Equipment_DashBurstDamage_C
-/Supraworld/Abilities/Dash/Upgrades/Burst/Equipment_DashBurstRangeMultiplier.Equipment_DashBurstRangeMultiplier_C
-/Supraworld/Abilities/Dash/Upgrades/Cooldown/Equipment_DashCooldown.Equipment_DashCooldown_C
-/Supraworld/Abilities/Dash/Upgrades/CritChance/Equipment_DashCritChance.Equipment_DashCritChance_C
-/Supraworld/Abilities/Dash/Upgrades/Damage/Equipment_DashDamage.Equipment_DashDamage_C
-/Supraworld/Abilities/Ghost/Equipment_ThirdEye.Equipment_ThirdEye_C
-/Supraworld/Abilities/Jump/JumpHeight/Equipment_JumpHeightDouble.Equipment_JumpHeightDouble_C
-/Supraworld/Abilities/Jump/Jumps/Equipment_JumpsAddOne.Equipment_JumpsAddOne_C
-/Supraworld/Abilities/LaserWalk/Equipment_LaserWalk.Equipment_LaserWalk_C
-/Supraworld/Abilities/MindControl/Equipment_MindControl.Equipment_MindControl_C
-/Supraworld/Abilities/MindVision/Equipment_MindVision.Equipment_MindVision_C
-/Supraworld/Abilities/PlayerMap/Equipment_Map.Equipment_Map_C
-/Supraworld/Abilities/Run/Equipment_Run.Equipment_Run_C
-/Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C
-/Supraworld/Abilities/Shield/Equipment_ShieldDown.Equipment_ShieldDown_C
-/Supraworld/Abilities/Shield/Equipment_ShieldUp.Equipment_ShieldUp_C
-/Supraworld/Abilities/SmellImmunity/Equipment_SmellImmunity.Equipment_SmellImmunity_C
-/Supraworld/Abilities/SolversGuide/Equipment_SolversGuide.Equipment_SolversGuide_C
-/Supraworld/Abilities/Spark/Equipment_Spark.Equipment_Spark_C
-/Supraworld/Abilities/SpongeSuit/Upgrades/Equipment_SpongeSuit.Equipment_SpongeSuit_C
-/Supraworld/Abilities/SpongeSuit/Upgrades/Equipment_SpongeSuitCapacityAddOne.Equipment_SpongeSuitCapacityAddOne_C
-/Supraworld/Abilities/Stationary/Equipment_Stationary.Equipment_Stationary_C
-/Supraworld/Abilities/Strength/Equipment_Strength.Equipment_Strength_C
-/Supraworld/Abilities/ThoughtReading/Equipment_ThoughtReading.Equipment_ThoughtReading_C
-/Supraworld/Abilities/Toothpick/Lyra/Equipment_Toothpick.Equipment_Toothpick_C
-/Supraworld/Abilities/Toothpick/Upgrades/Cooldown/Equipment_ToothpickCooldown.Equipment_ToothpickCooldown_C
-/Supraworld/Abilities/Toothpick/Upgrades/CritChance/Equipment_ToothpickCritChance.Equipment_ToothpickCritChance_C
-```
-
-</details>
-
 ## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
@@ -310,13 +214,6 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 ![Screenshot 2025-10-17 153610](https://github.com/user-attachments/assets/b9e6981a-3227-4485-9a43-94351a20a184)
 
-## Inventory
-
-Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn chips and eggs (chip/egg commands).
-
-![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
-
-
 ## Pictures
 
 <details>
@@ -367,6 +264,105 @@ UE4SS enables in-game console (~), but the standard console cheats, such as `fly
 * Use `summon` to spawn assets at player location, e.g. `summon ShopItem_SpogeSuit_C`.
 * Use `teleport` to teleport to cursor in debug camera mode (uses navigation mesh).
 * Use `set` to set object properties, e.g. `set FirstPersonCharacter_C_2147479994 Happy? true`.
+
+## Lists
+
+<details>
+<summary>Full list of inventory (click to expand)</summary>
+
+You can find it in game console with `find inventory_ _c`.
+
+```
+/Supraworld/Abilities/AbilityScreen/Inventory_AbilityScreen.Inventory_AbilityScreen_C
+/Supraworld/Abilities/BlowGun/Core/Inventory_BlowGun.Inventory_BlowGun_C
+/Supraworld/Abilities/BlowGun/Upgrades/Cooldown/Inventory_BlowgunCooldown.Inventory_BlowgunCooldown_C
+/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime0.Inventory_BlowgunBlowTime0_C
+/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime1.Inventory_BlowgunBlowTime1_C
+/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTime2.Inventory_BlowgunBlowTime2_C
+/Supraworld/Abilities/BlowGun/Upgrades/Time/Inventory_BlowgunBlowTimeUnlimited.Inventory_BlowgunBlowTimeUnlimited_C
+/Supraworld/Abilities/Camera/Inventory_Camera.Inventory_Camera_C
+/Supraworld/Abilities/Crouch/Inventory_Crouch.Inventory_Crouch_C
+/Supraworld/Abilities/Dash/Inventory_Dash.Inventory_Dash_C
+/Supraworld/Abilities/Dash/Upgrades/Burst/Inventory_DashBurstDamage.Inventory_DashBurstDamage_C
+/Supraworld/Abilities/Dash/Upgrades/Burst/Inventory_DashBurstRange.Inventory_DashBurstRange_C
+/Supraworld/Abilities/Dash/Upgrades/Cooldown/Inventory_DashCooldown.Inventory_DashCooldown_C
+/Supraworld/Abilities/Dash/Upgrades/CritChance/Inventory_DashCritChance.Inventory_DashCritChance_C
+/Supraworld/Abilities/Dash/Upgrades/Damage/Inventory_DashDamage.Inventory_DashDamage_C
+/Supraworld/Abilities/EggOpener/Inventory_BuyEggOpener.Inventory_BuyEggOpener_C
+/Supraworld/Abilities/Ghost/Inventory_ThirdEye.Inventory_ThirdEye_C
+/Supraworld/Abilities/Health/Inventory_HealthQuarter.Inventory_HealthQuarter_C
+/Supraworld/Abilities/Jump/JumpHeight/Inventory_JumpHeightDouble.Inventory_JumpHeightDouble_C
+/Supraworld/Abilities/Jump/Jumps/Inventory_Jump.Inventory_Jump_C
+/Supraworld/Abilities/LaserWalk/Inventory_LaserWalk.Inventory_LaserWalk_C
+/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin.Inventory_Coin_C
+/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin10.Inventory_Coin10_C
+/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin3.Inventory_Coin3_C
+/Supraworld/Abilities/LootPickups/Coins/Inventory_Coin5.Inventory_Coin5_C
+/Supraworld/Abilities/LootPickups/Inventory_SolversGuidePage.Inventory_SolversGuidePage_C
+/Supraworld/Abilities/MindControl/Inventory_MindControl.Inventory_MindControl_C
+/Supraworld/Abilities/MindVision/Inventory_MindVision.Inventory_MindVision_C
+/Supraworld/Abilities/PlayerMap/Inventory_PlayerMap.Inventory_PlayerMap_C
+/Supraworld/Abilities/Run/Inventory_Run.Inventory_Run_C
+/Supraworld/Abilities/Shield/Inventory_Shield.Inventory_Shield_C
+/Supraworld/Abilities/Shield/Inventory_ShieldDown.Inventory_ShieldDown_C
+/Supraworld/Abilities/Shield/Inventory_ShieldUp.Inventory_ShieldUp_C
+/Supraworld/Abilities/SmellImmunity/Inventory_SmellImmunity.Inventory_SmellImmunity_C
+/Supraworld/Abilities/SolversGuide/Inventory_SolversGuide.Inventory_SolversGuide_C
+/Supraworld/Abilities/Spark/Inventory_Spark.Inventory_Spark_C
+/Supraworld/Abilities/SpongeSuit/Upgrades/Inventory_SpongeSuit.Inventory_SpongeSuit_C
+/Supraworld/Abilities/SpongeSuit/Upgrades/Inventory_SpongeSuitCapacity.Inventory_SpongeSuitCapacity_C
+/Supraworld/Abilities/Stationary/Inventory_Stationary.Inventory_Stationary_C
+/Supraworld/Abilities/Strength/Inventory_Strength.Inventory_Strength_C
+/Supraworld/Abilities/ThoughtReading/Inventory_ThoughtReading.Inventory_ThoughtReading_C
+/Supraworld/Abilities/Toothpick/Lyra/Inventory_Toothpick.Inventory_Toothpick_C
+/Supraworld/Abilities/Toothpick/Upgrades/Cooldown/Inventory_ToothpickCooldown.Inventory_ToothpickCooldown_C
+/Supraworld/Abilities/Toothpick/Upgrades/CritChance/Inventory_ToothpickCritChance.Inventory_ToothpickCritChance_C
+/Supraworld/Abilities/Toothpick/Upgrades/Damage/Inventory_ToothpickDamage.Inventory_ToothpickDamage_C
+```
+
+</details>
+
+<details>
+<summary>Full list of equipment (click to expand)</summary>
+
+You can find it in game console with `find equipment_ _c`.
+
+```
+/Supraworld/Abilities/AbilityScreen/Equipment_AbilityScreen.Equipment_AbilityScreen_C
+/Supraworld/Abilities/BlowGun/Core/Equipment_BlowGun.Equipment_BlowGun_C
+/Supraworld/Abilities/Camera/Equipment_Camera.Equipment_Camera_C
+/Supraworld/Abilities/Crouch/Equipment_Crouch.Equipment_Crouch_C
+/Supraworld/Abilities/Dash/Equipment_Dash.Equipment_Dash_C
+/Supraworld/Abilities/Dash/Upgrades/Burst/Equipment_DashBurstDamage.Equipment_DashBurstDamage_C
+/Supraworld/Abilities/Dash/Upgrades/Burst/Equipment_DashBurstRangeMultiplier.Equipment_DashBurstRangeMultiplier_C
+/Supraworld/Abilities/Dash/Upgrades/Cooldown/Equipment_DashCooldown.Equipment_DashCooldown_C
+/Supraworld/Abilities/Dash/Upgrades/CritChance/Equipment_DashCritChance.Equipment_DashCritChance_C
+/Supraworld/Abilities/Dash/Upgrades/Damage/Equipment_DashDamage.Equipment_DashDamage_C
+/Supraworld/Abilities/Ghost/Equipment_ThirdEye.Equipment_ThirdEye_C
+/Supraworld/Abilities/Jump/JumpHeight/Equipment_JumpHeightDouble.Equipment_JumpHeightDouble_C
+/Supraworld/Abilities/Jump/Jumps/Equipment_JumpsAddOne.Equipment_JumpsAddOne_C
+/Supraworld/Abilities/LaserWalk/Equipment_LaserWalk.Equipment_LaserWalk_C
+/Supraworld/Abilities/MindControl/Equipment_MindControl.Equipment_MindControl_C
+/Supraworld/Abilities/MindVision/Equipment_MindVision.Equipment_MindVision_C
+/Supraworld/Abilities/PlayerMap/Equipment_Map.Equipment_Map_C
+/Supraworld/Abilities/Run/Equipment_Run.Equipment_Run_C
+/Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C
+/Supraworld/Abilities/Shield/Equipment_ShieldDown.Equipment_ShieldDown_C
+/Supraworld/Abilities/Shield/Equipment_ShieldUp.Equipment_ShieldUp_C
+/Supraworld/Abilities/SmellImmunity/Equipment_SmellImmunity.Equipment_SmellImmunity_C
+/Supraworld/Abilities/SolversGuide/Equipment_SolversGuide.Equipment_SolversGuide_C
+/Supraworld/Abilities/Spark/Equipment_Spark.Equipment_Spark_C
+/Supraworld/Abilities/SpongeSuit/Upgrades/Equipment_SpongeSuit.Equipment_SpongeSuit_C
+/Supraworld/Abilities/SpongeSuit/Upgrades/Equipment_SpongeSuitCapacityAddOne.Equipment_SpongeSuitCapacityAddOne_C
+/Supraworld/Abilities/Stationary/Equipment_Stationary.Equipment_Stationary_C
+/Supraworld/Abilities/Strength/Equipment_Strength.Equipment_Strength_C
+/Supraworld/Abilities/ThoughtReading/Equipment_ThoughtReading.Equipment_ThoughtReading_C
+/Supraworld/Abilities/Toothpick/Lyra/Equipment_Toothpick.Equipment_Toothpick_C
+/Supraworld/Abilities/Toothpick/Upgrades/Cooldown/Equipment_ToothpickCooldown.Equipment_ToothpickCooldown_C
+/Supraworld/Abilities/Toothpick/Upgrades/CritChance/Equipment_ToothpickCritChance.Equipment_ToothpickCritChance_C
+```
+
+</details>
 
 ## References
 
