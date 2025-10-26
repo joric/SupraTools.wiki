@@ -28,6 +28,15 @@ MinorVersion = 6
 
 Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts work with other Supra games: [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/) (just leave the engine version blank for autodetect).
 
+## Development
+
+* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
+* Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`. You can use Ctrl+O to toggle console.
+* Set `bUseUObjectArrayCache = true` to enable the `Live View` tab, so you could search for objects and call API functions.
+* Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
+* Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
+* Export game API functions with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
+
 ## Shortcuts
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
@@ -239,16 +248,7 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 </details>
 
-## Development
-
-* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
-* Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`. You can use Ctrl+O to toggle console.
-* Set `bUseUObjectArrayCache = true` to enable the `Live View` tab, so you could search for objects and call API functions.
-* Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
-* Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
-* Export game API functions with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
-
-### Scripting
+## Scripting
 
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
