@@ -33,9 +33,9 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 * Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`. You can use Ctrl+O to toggle console.
 * Set `bUseUObjectArrayCache = true` to enable the `Live View` tab, so you could search for objects and call API functions.
-* Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
+* **Export game API functions** with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
-* Export game API functions with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
+* Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
 
 ## Shortcuts
 
