@@ -74,7 +74,7 @@ To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in 
 Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn chips and eggs (chip/egg commands).
 
 * Set eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
-* Set Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
+* Spawn Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
 
 ![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
 
