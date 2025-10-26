@@ -51,7 +51,7 @@ Script | Shortcut | Comment
 
 Obsolete scripts (removed in 1.0.3). All inventory-related stuff moved to [Inventory.lua] (add/drop commands).
 
-* You can spawn eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
+* Use eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
 * You can spawn Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
 
 Script | Shortcut | Comment
