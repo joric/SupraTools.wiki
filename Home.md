@@ -71,6 +71,16 @@ Ctrl+R is usually reserved for scripts reloading. Newest functionality may be un
 
 To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in `UE4SS-settings.ini`. To show GUI console use "Ctrl+O" or `GuiConsoleEnabled = 1` and `GuiConsoleVisible = 1`.
 
+## Debug Camera
+
+Toggles debug camera on middle click, teleports on left click, fly speed on scroll wheel. Uses built-in UE `toggledebugcamera` (rather, `enabledebugcamera` / `disablebugcamera`) cheat via UE4SS cheat manager. I've made a little patch that allows the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). 
+
+It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](https://github.com/Lpsd/FastTravelAnywhere) Stalker 2 mod uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts.
+
+I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The UE4SS Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out later.
+
+Beware of breaking changes in UE4SS, such as [#1047](https://github.com/UE4SS-RE/RE-UE4SS/pull/1047) and [#1050](https://github.com/UE4SS-RE/RE-UE4SS/pull/1050).
+
 ## Inventory
 
 Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn chips and eggs (chip/egg commands).
@@ -79,16 +89,6 @@ Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn ch
 * Spawn Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
 
 ![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
-
-## Debug Camera
-
-Toggles debug camera on middle click, teleports on left click. Uses built-in UE `toggledebugcamera` (rather, `enabledebugcamera` / `disablebugcamera`) cheat via UE4SS cheat manager. I've made a little patch that allows the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). 
-
-It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](https://github.com/Lpsd/FastTravelAnywhere) Stalker 2 mod uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts.
-
-I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The UE4SS Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out later.
-
-Beware of breaking changes in UE4SS, such as [#1047](https://github.com/UE4SS-RE/RE-UE4SS/pull/1047) and [#1050](https://github.com/UE4SS-RE/RE-UE4SS/pull/1050).
 
 ## Fast Travel
 
