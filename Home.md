@@ -37,7 +37,7 @@ Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/
 * **Export game API functions** with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
 * Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
-* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
+* Study UE4SS experimental release documentation, https://docs.ue4ss.com/dev/index.html, it really helps.
 
 ## Shortcuts
 
