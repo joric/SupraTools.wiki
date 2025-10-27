@@ -22,7 +22,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 
 ### Vortex
 
-This may be VERY outdated at the moment, as I'm waiting for the game update.
+This may be VERY outdated at the moment, as I'm waiting for the game update and working on a game extension.
 
 Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/18426)), you can download files manualy and drop them into [Vortex](https://www.nexusmods.com/about/vortex), it's the easiest way.
 
