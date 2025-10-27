@@ -32,7 +32,6 @@ Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/
 
 ## Development
 
-* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`. You can use Ctrl+O to toggle console.
 * Set `bUseUObjectArrayCache = true` to enable the `Live View` tab, so you could search for objects and call API functions.
 * **Export game API functions** with `Dumpers` - `Generate Lua Types` (dumps in `ue4ss/Mods/shared/types` to study).
@@ -252,6 +251,7 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 ## Scripting
 
+* Study UE4SS documentation in https://docs.ue4ss.com/index.html, it really helps.
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
