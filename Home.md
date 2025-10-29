@@ -368,7 +368,7 @@ You can find it in game console with `find equipment_ _c`.
 
 ## BP Mods
 
-Not used here. See https://github.com/joric/SupraMods/wiki
+Used in the experimental minimap for the circular clipping material. See https://github.com/joric/SupraMods/wiki
 
 ## References
 
