@@ -376,6 +376,8 @@ See https://youtu.be/fB3yT85XhVA
 * To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
 * If material doesn't work (e.g. retainer box mask) untick "share material shader code" in project settings.
 
+See https://github.com/joric/SupraMods for details.
+
 ## References
 
 ### Related Projects
