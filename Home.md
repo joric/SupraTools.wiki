@@ -368,15 +368,7 @@ You can find it in game console with `find equipment_ _c`.
 
 ## BP Mods
 
-I also worked on BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
-
-See https://youtu.be/fB3yT85XhVA
-
-* To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
-* To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
-* If material doesn't work (e.g. retainer box mask) untick "share material shader code" in project settings.
-
-See https://github.com/joric/SupraMods for details.
+Not used here. See https://github.com/joric/SupraMods/wiki
 
 ## References
 
