@@ -372,7 +372,9 @@ I also tried to make BP mods, but Lua is just cleaner. You also would have to pa
 
 See https://youtu.be/fB3yT85XhVA
 
-To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
+* To mark chunks, tick `Generate Chunks` in project settings and `Allow ChunkID Assignments` in Editor settings.
+* To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
+* If material doesn't work (e.g. retainer box max) untick share material shader code in project settings.
 
 ## References
 
