@@ -366,6 +366,14 @@ You can find it in game console with `find equipment_ _c`.
 
 </details>
 
+## BP Mods
+
+I also tried to make BP mods, but Lua is just cleaner.
+
+See https://youtu.be/fB3yT85XhVA
+
+To package unreference chunks, tick "Cook everything in the project content directory (ignore list of maps below)".
+
 ## References
 
 ### Related Projects
