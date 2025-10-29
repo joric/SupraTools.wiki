@@ -368,7 +368,7 @@ You can find it in game console with `find equipment_ _c`.
 
 ## BP Mods
 
-I also tried to make BP mods, but Lua is just cleaner.
+I also tried to make BP mods, but Lua is just cleaner. You also would have to package for exact engine version.
 
 See https://youtu.be/fB3yT85XhVA
 
