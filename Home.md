@@ -32,8 +32,8 @@ Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/
 
 There are other mods in development, namely:
 
-* https://github.com/w1zlm/supraworld-mods/
-* https://github.com/DrNjitram/SuprAP/
+* https://github.com/w1zlm/supraworld-mods/ (BP Mod for Supraworld with in-game controls)
+* https://github.com/DrNjitram/SuprAP/ (Archipelago mod for Supraland)
 
 ## Development
 
