@@ -90,10 +90,9 @@ Beware of breaking changes in UE4SS, such as [#1047](https://github.com/UE4SS-RE
 
 Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn chips and eggs (chip/egg commands).
 
-* Set eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
-* Spawn Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
 * To get a full list of inventory just use commands 'list` or `add` without parameters.
 * You can also use `find inventory_ _c` and  `find equipment_ _c`.
+* Spawn eggs/chips with `egg <inventory>` and `chip <inventory>` commands.
 
 ![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
 
