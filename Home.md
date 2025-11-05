@@ -92,11 +92,10 @@ Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn ch
 
 * Set eggs/chips as `egg.InventoryItem = getSoftClassPtr(Inventory_Path)`, `chip.GrantInventoryItems = {Inventory_Obj}`.
 * Spawn Supraland chests with coins using `chest.Spawnthing = FindFirstOf("Coin_C")`.
-
-![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
-
 * To get a full list of inventory just use commands 'list` or `add` without parameters.
 * You can also use `find inventory_ _c` and  `find equipment_ _c`.
+
+![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
 
 ## Fast Travel
 
@@ -133,42 +132,7 @@ Puzzle clouds (`PuzzleCloud_C`) wobble after `actor:CloudAppear()`, don't know h
 
 Use `reload` command in the game console to reload things (currently in repository only).
 
-## Grant Abilities
-
-There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
-
-* Spark ability ("Use pointy metal ends to zap through them."), doesn't seem implemented in 7925.
-* Mind Vision ability can be obtained from the egg in the vacuum machine, you can look through eyes of the possessed pawn.
-* Mind Posession (upgrade to MindVision that adds controls) doesn't untoggle, so I commented it out. There's MindPosession egg with but it's empty.
-* Force Cube is legacy ability, so it cannot be granted with Lyra. You can summon it with `summon ForceCube_C`.
-* Some abilities stack, e.g. `Inventory_JumpHeightDouble_C`, or `Inventory_Dash_C` (you can have infinite dashes).
-
-Shop items available for `summon` in game console (other abilities are probably constructed):
-
-```
-ShopItem_BuyEggOpener_C
-ShopItem_HealthQuarter_C
-ShopItem_SolverGuidePage_C
-ShopItem_PlayerMap_C
-ShopItem_SpongeSuit_C
-ShopItem_SpongeSuitCapacity_C # does not spawn
-ShopItem_FlyingToTarget_C # does not spawn
-ShopItem_ShopBigHeart_C
-```
-
-* The mods adds `grant <ability>` and `revoke <ability>` commands. You can search for anything with `find <words>`.
-* Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
-
-```
-Supraworld uses Lyra ability system. There are inventory manager and equipment manager.
-Inventory item displays in your menu, it applies on restart, but in runtime you also need an equipment item.
-If someone tells me out how to construct shopitems or use an unified API call that'd be swell.
-You can use grant console command to grant inventory/equipment by full path.
-```
-
-Notable abilites are `Inventory_Dash_C` (you may have infinite dashes) and `Inventory_BlowgunBlowTimeUnlimited_C`.
-
-You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C`.
+<details>
 
 ## Suit Refill
 
@@ -231,6 +195,49 @@ Added in 1.0.3. Toggles on Alt+M. Works in all games.
 Later minimap version uses a rotating canvas (Supraworld HDR images are not transparent). Use Ctrl+Alt+M to cycle positions.
 
 ![Screenshot 2025-10-17 153610](https://github.com/user-attachments/assets/b9e6981a-3227-4485-9a43-94351a20a184)
+
+## Grant Abilities
+
+<details>
+
+<summary>Grant Abilities is deprecated (click to expand)</summary>
+
+There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
+
+* Spark ability ("Use pointy metal ends to zap through them."), doesn't seem implemented in 7925.
+* Mind Vision ability can be obtained from the egg in the vacuum machine, you can look through eyes of the possessed pawn.
+* Mind Posession (upgrade to MindVision that adds controls) doesn't untoggle, so I commented it out. There's MindPosession egg with but it's empty.
+* Force Cube is legacy ability, so it cannot be granted with Lyra. You can summon it with `summon ForceCube_C`.
+* Some abilities stack, e.g. `Inventory_JumpHeightDouble_C`, or `Inventory_Dash_C` (you can have infinite dashes).
+
+Shop items available for `summon` in game console (other abilities are probably constructed):
+
+```
+ShopItem_BuyEggOpener_C
+ShopItem_HealthQuarter_C
+ShopItem_SolverGuidePage_C
+ShopItem_PlayerMap_C
+ShopItem_SpongeSuit_C
+ShopItem_SpongeSuitCapacity_C # does not spawn
+ShopItem_FlyingToTarget_C # does not spawn
+ShopItem_ShopBigHeart_C
+```
+
+* The mods adds `grant <ability>` and `revoke <ability>` commands. You can search for anything with `find <words>`.
+* Type `grant` or `revoke` and press Enter in game console to show available short names to grant/revoke.
+
+```
+Supraworld uses Lyra ability system. There are inventory manager and equipment manager.
+Inventory item displays in your menu, it applies on restart, but in runtime you also need an equipment item.
+If someone tells me out how to construct shopitems or use an unified API call that'd be swell.
+You can use grant console command to grant inventory/equipment by full path.
+```
+
+Notable abilites are `Inventory_Dash_C` (you may have infinite dashes) and `Inventory_BlowgunBlowTimeUnlimited_C`.
+
+You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shield.Equipment_Shield_C`.
+
+</details>
 
 ## Pictures
 
