@@ -257,9 +257,6 @@ You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shiel
 ![player properties](https://github.com/user-attachments/assets/8f0443fb-db04-41e0-8daa-79d3b4952a67)
 <br>_Player Properties_
 
-![deploy items](https://github.com/user-attachments/assets/ae1a5115-781b-4b4c-8f2f-5402dd6c318a)
-<br>_Deploy Items_
-
 </details>
 
 ## Scripting
