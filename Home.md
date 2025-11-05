@@ -132,8 +132,6 @@ Puzzle clouds (`PuzzleCloud_C`) wobble after `actor:CloudAppear()`, don't know h
 
 Use `reload` command in the game console to reload things (currently in repository only).
 
-<details>
-
 ## Suit Refill
 
 Apparently, the amount of liquid is stored in double, as 3FF0 is high 16 bits of double 1.0. Addresses may vary.
