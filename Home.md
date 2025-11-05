@@ -30,7 +30,7 @@ Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/
 * https://www.nexusmods.com/supraworld/mods/1 (SupraTools, download and drop into Vortex Mods tab)
 * https://www.nexusmods.com/supraworld/mods/2 (UE4SS, download and drop into Vortex Mods tab)
 
-There are other mods in development, namely:
+There are other mods in development, that may need Vortex support, namely:
 
 * https://github.com/w1zlm/supraworld-mods/ (BP Mod for Supraworld with in-game controls)
 * https://github.com/DrNjitram/SuprAP/ (Archipelago mod for Supraland)
