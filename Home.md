@@ -336,5 +336,5 @@ There is 0,0,0 teleporting bug. At first, I thought there's a code that's trigge
 
 OK it's confirmed. It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Will investigate.
 
-* It happened again. Teleported to 0,0,0 after a few minutes. No SupraTools enabled. Completely clean UE4SS `UE4SS_v3.0.1-675-gb56a297`. No FText AOB. Supraworld 9016 run with `-dx11`. `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true`.
+* It happened again. Teleported to 0,0,0 after a few minutes. No SupraTools enabled. Completely clean UE4SS `UE4SS_v3.0.1-675-gb56a297`. No FText AOB. Supraworld 9016 run with `-dx11`. `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`, `bUseUObjectArrayCache = true`. Doesn't happen without UE4SS.
 
