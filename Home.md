@@ -332,4 +332,4 @@ There is 0,0,0 teleporting bug. At first, I thought there's a code that's trigge
 
 * Replaced `obj:SetActorEnableCollision(false)` with `obj:K2_DestroyActor()`. This disables the `Timer_StopScriptsTurningOffCollision` protection but doesn't prevent random teleporting to 0,0,0. It happens much more often though, instantly, if player is inside EA volume.
 * Disabled `NotifyOnNewObject` in DebugCamera (it was broken in `UE4SS_v3.0.1-596-g96c34c5` but fixed later), still teleports.
-* Disabled All the mods. Testing if teleport still happens due to UE4SS alone (also it may be a packaged mod).
+* Disabled All the mods. Testing if teleport still happens due to UE4SS alone (also it may be a pre-packaged mod).
