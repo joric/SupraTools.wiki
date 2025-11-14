@@ -334,3 +334,5 @@ There is 0,0,0 teleporting bug. At first, I thought there's a code that's trigge
 * Disabled `NotifyOnNewObject` in DebugCamera (it was broken in `UE4SS_v3.0.1-596-g96c34c5` but fixed later), still teleports.
 * Disabled All the mods. Testing if teleport still happens due to UE4SS alone (also it may be a pre-packaged mod).
 
+OK it's confirmed. It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Will investigate.
+
