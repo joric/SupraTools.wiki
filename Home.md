@@ -55,7 +55,7 @@ Script | Shortcut | Comment
 [DebugCamera.lua] | MMB | Toggles Debug Camera mode, LMB to teleport player to mouse target
 [RemoteControl.lua] | Alt+RMB | **Migrating to Alt+E.** Remote Control (unlocks doors, opens boxes, etc. from distance)
 [SpawnThings.lua] | Ctrl+LMB | Spawns things at cursor. Supports Alt+Z/X/C/V. Alt+Shift+R to rotate. **Alt+Z to Undo.**
-[UnblockEA.lua] | Alt+C | Unblocks Early Access walls on load (sets wall collision to false)
+[UnblockEA.lua] | None | Unblocks Early Access walls on load (sets wall collision to false)
 [GameSettings.lua] | ~ | Adds console commands such as `gravity`, `speed`, etc.
 [GrabObject.lua] | Alt+G | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 [SkipCutscenes.lua] | Alt+U | (Unskippable) Stops cutscenes, removes triggers (may break the game sequence)
