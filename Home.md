@@ -52,7 +52,7 @@ Script | Shortcut | Comment
 :--|:--:|:--
 [FastTravel.lua] | F | Fast Travel (teleport to mouse location on the game map)
 [SuitRefill.lua] | Alt+F | Sponge Suit Refill (first fill is manual). Also Ctrl+F. Formerly Alt+R.
-[DebugCamera.lua] | MMB | Toggles Debug Camera mode, LMB to teleport player to mouse target
+[DebugCamera.lua] | Alt+C | Toggles Debug Camera mode, LMB to teleport player to mouse target (was MMB)
 [RemoteControl.lua] | Alt+RMB | **Migrating to Alt+E.** Remote Control (unlocks doors, opens boxes, etc. from distance)
 [SpawnThings.lua] | Ctrl+LMB | Spawns things at cursor. Supports Alt+Z/X/C/V. Alt+Shift+R to rotate. **Alt+Z to Undo.**
 [UnblockEA.lua] | None | Unblocks Early Access walls on load (sets wall collision to false)
