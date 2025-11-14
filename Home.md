@@ -52,7 +52,7 @@ Script | Shortcut | Comment
 :--|:--:|:--
 [FastTravel.lua] | F | Fast Travel (teleport to mouse location on the game map)
 [SuitRefill.lua] | Alt+F | Sponge Suit Refill (first fill is manual). Also Ctrl+F. Formerly Alt+R.
-[DebugCamera.lua] | C | Toggles Debug Camera mode, LMB to teleport player to mouse target (was MMB)
+[DebugCamera.lua] | MMB | Toggles Debug Camera mode, LMB to teleport player to mouse target (also Alt+C)
 [RemoteControl.lua] | Alt+RMB | **Migrating to Alt+E.** Remote Control (unlocks doors, opens boxes, etc. from distance)
 [SpawnThings.lua] | Ctrl+LMB | Spawns things at cursor. Supports Alt+Z/X/C/V. Alt+Shift+R to rotate. **Alt+Z to Undo.**
 [UnblockEA.lua] | None | Unblocks Early Access walls on load (sets wall collision to false)
@@ -78,7 +78,7 @@ To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in 
 
 ## Debug Camera
 
-Toggles debug camera on middle click ("C" key since 9016, because it inteferes with "Binoculars"), teleports on left click, fly speed on scroll wheel. Uses built-in UE `toggledebugcamera` (rather, `enabledebugcamera` / `disablebugcamera`) cheat via UE4SS cheat manager. I've made a little patch that allows the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). 
+Toggles debug camera on middle click (Alt+C since 9016, because it inteferes with "Binoculars"), teleports on left click, fly speed on scroll wheel. Uses built-in UE `toggledebugcamera` (rather, `enabledebugcamera` / `disablebugcamera`) cheat via UE4SS cheat manager. I've made a little patch that allows the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). 
 
 It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](https://github.com/Lpsd/FastTravelAnywhere) Stalker 2 mod uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts.
 
