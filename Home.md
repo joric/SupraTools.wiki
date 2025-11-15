@@ -197,7 +197,7 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 <details>
 
-<summary>Grant Abilities is deprecated (click to expand)</summary>
+<summary>Grant Abilities is deprecated, replaced with `Inventory.lua` (click to expand)</summary>
 
 There are few abilities that have shop item interface and can be spawned in game console, e.g `summon ShopItem_PlayerMap_C`.
 
