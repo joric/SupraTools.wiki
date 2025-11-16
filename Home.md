@@ -326,7 +326,7 @@ Used in the experimental minimap for the circular clipping material. See https:/
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/GrantAbilities.lua
 [DeployItems.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/DeployItems.lua
 
-### Bugs
+### Issues
 
 Since build 9016 there is 0,0,0 teleporting bug. At first, I thought there's a code that's triggered by UnblockEA, but disabling UnblockEA doesn't fix the issue. It happens rather random, in a few minutes. Looks like a broken sentinel code in the game. UE4SS version is `UE4SS_v3.0.1-675-gb56a297`. What I tested:
 
