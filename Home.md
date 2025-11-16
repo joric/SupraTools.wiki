@@ -333,4 +333,4 @@ Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a cod
 * It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS `UE4SS_v3.0.1-675-gb56a297`.
 * It happens much more often though, instantly, if EA volumes are disabled and player is inside EA volume.
 * Replaced `obj:SetActorEnableCollision(false)` with `obj:K2_DestroyActor()` in `UnblockEA.lua`. This disables the `Timer_StopScriptsTurningOffCollision` protection but doesn't prevent random teleporting to 0,0,0. 
-* Added a hook preventing teleport to 0,0,0. Seems to work fine.
+* Destroyed volumes with `K2_DestroyActor` and added a hook preventing teleport to 0,0,0. Seems to work fine.
