@@ -263,7 +263,7 @@ You can use full paths, e.g. `grant /Supraworld/Abilities/Shield/Equipment_Shiel
 * Debug camera `FindFirstOf("DebugCameraController")` needs valid (reapplied) `CheatManager` to untoggle ([#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)).
 * Console teleport `DebugCameraController.CheatManager:Teleport()` works, but cannot teleport through the walls.
 * The `K2_TeleportTo` function is unsafe, has to be guarded with `ExecuteInGameThread` and `ExecuteWithDelay`.
-* The `Pawn.RootComponent:K2_SetWorldLocation` function is muchs safer, but still occasionally crashes, maybe streaming.
+* The `Pawn.RootComponent:K2_SetWorldLocation` function is muchs safer, but still occasionally crashes.
 * Avoid `FindFirstOf("Character")` for getting a player, because it's also a newly-created enemy in the fight scenes.
 * Use `actor:GetFName():ToString()` to get a short name ([#1030](https://github.com/UE4SS-RE/RE-UE4SS/issues/1030)).
 
