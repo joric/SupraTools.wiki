@@ -80,7 +80,7 @@ To search objects by name in GUI console, set `bUseUObjectArrayCache = true` in 
 
 Toggles debug camera on middle click (since 9016 it inteferes with "Binoculars"), teleports on left click, fly speed on scroll wheel. Uses built-in UE `toggledebugcamera` (rather, `enabledebugcamera` / `disablebugcamera`) cheat via UE4SS cheat manager. I've made a little patch that allows the camera to untoggle (see [#514](https://github.com/UE4SS-RE/RE-UE4SS/issues/514)). 
 
-It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](https://github.com/Lpsd/FastTravelAnywhere) Stalker 2 mod uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts. **Upd.** `pc.Pawn.RootComponent:K2_SetWorldLocation(loc, false, {}, true)` is much safer, doesn't need delay.
+It's still crashes pretty consistently on teleporting. [FastTravelAnywhere](https://github.com/Lpsd/FastTravelAnywhere) Stalker 2 mod uses the same guarding schema, a delay and a game thread wrapper, somehow it helps, but it's not a 100% reliable. Later UE4SS versions seem to be more stable, at least on reloading the scripts. **Upd.** `pc.Pawn.RootComponent:K2_SetWorldLocation(loc, false, {}, true)` is safe, doesn't need delay.
 
 I could try debugging it but it doesn't always save a crash dump. The idea is to look at the local/auto variables in VS at different functions in the call stack and see if it makes sense. The UE4SS Unreal submodule is open source, but the game is not. Probably it's possible to generate a game PDB with [binfold](https://github.com/trumank/binfold), I'll check it out later.
 
