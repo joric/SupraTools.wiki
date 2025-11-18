@@ -333,6 +333,6 @@ Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a cod
 
 * It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.
 * It happens much more often though, instantly, if EA volumes are disabled and player is inside EA volume.
-* Destroyed EA volumes with `K2_DestroyActor` with all their timers. It's mostly enough for the game to work.
+* Destroyed EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes but mostly fine.
 * Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still teleports sometimes.
 * Added player position tracking code and teleporting back from 0,0,0.
