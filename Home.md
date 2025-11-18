@@ -336,4 +336,4 @@ Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a cod
 * Destroyed EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes but mostly fine.
 * Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
 * Added player position tracking code and teleporting back from 0,0,0, fixes the remaining issue.
-* There is still an anti-UE4SS sentinel, that tries to block game modding in general and needs to be dealth with.
+* There is still an anti-UE4SS code, that tries to block game modding in general and needs to be dealth with.
