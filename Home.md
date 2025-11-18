@@ -333,7 +333,6 @@ Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a cod
 
 * It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.
 * It happens much more often though, instantly, if EA volumes are disabled and player is inside EA volume.
-* Replaced `obj:SetActorEnableCollision(false)` with `obj:K2_DestroyActor()` in `UnblockEA.lua`. This disables the `Timer_StopScriptsTurningOffCollision` protection but doesn't prevent random teleporting to 0,0,0. 
 * Destroyed volumes with `K2_DestroyActor` and added a hook preventing teleport to 0,0,0. Seems to work fine.
-* Looks like returning false in hook doesn't cancel the hook. It logs `BLOCKED TELEPORT TO 0.00000 2.38000 0.63000 (Player_ToyCharacter_C_2147467253)`) and sends to pit right away despite `return false`. Should either cancel the timer with `UEHelpers.GetKismetSystemLibrary():K2_ClearTimerHandle(obj, {Handle = obj.Timer_StopScriptsTurningOffCollision.Handle})` or log player coordinates and teleport player back.
-* Disabled timer doesn't really affect occasional teleporting to 0,0,0. Must be another anti-ue4ss sentinel somewhere. It's unrelated to my scripts, just ue4ss in general.
+* Disabled `Timer_StopScriptsTurningOffCollision` timer doesn't really affect occasional teleporting to 0,0,0. Must be another anti-ue4ss timer somewhere.
+* Added player position tracking code and teleporting back from 0,0,0.
