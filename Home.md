@@ -336,4 +336,4 @@ Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a cod
 * Destroyed EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes but mostly fine.
 * Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
 * Added player position tracking code and teleporting back from 0,0,0, fixes the remaining issue.
-* There must be another anti-ue4ss sentinel somewhere, unrelated to EA volumes, just to UE4SS in general.
+* There is another anti-ue4ss sentinel somewhere, unrelated to EA volumes, just to UE4SS in general.
