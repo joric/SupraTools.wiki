@@ -35,6 +35,17 @@ There are other mods in development, that may need Vortex support, namely:
 * https://github.com/w1zlm/supraworld-mods/ (BP Mod for Supraworld with in-game controls)
 * https://github.com/DrNjitram/SuprAP/ (Archipelago mod for Supraland)
 
+## Issues
+
+Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a code that's triggered by UnblockEA, but disabling UnblockEA doesn't fix the issue. It happens rather random, in a few minutes. Looks like a broken sentinel code in the game. UE4SS version is `UE4SS_v3.0.1-675-gb56a297`.
+
+* It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.
+* Player randomly teleports to 0,0,0 during the game. It happens almost instantly, if player is inside EA volume.
+* Destroyed EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes but mostly fine.
+* Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
+* Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
+* There is still an anti-UE4SS code, that tries to block game modding in general, needs to be dealt with.
+
 ## Development
 
 * Enable EU4SS GUI with `GuiConsoleEnabled = 1`, `GuiConsoleVisible = 1`. You can use Ctrl+O to toggle console.
@@ -327,13 +338,3 @@ Used in the experimental minimap for the circular clipping material. See https:/
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/GrantAbilities.lua
 [DeployItems.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/DeployItems.lua
 
-### Issues
-
-Build 9016 introduced a 0,0,0 teleporting bug. At first, I thought there's a code that's triggered by UnblockEA, but disabling UnblockEA doesn't fix the issue. It happens rather random, in a few minutes. Looks like a broken sentinel code in the game. UE4SS version is `UE4SS_v3.0.1-675-gb56a297`.
-
-* It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.
-* Player randomly teleports to 0,0,0 during the game. It happens almost instantly, if player is inside EA volume.
-* Destroyed EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes but mostly fine.
-* Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
-* Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
-* There is still an anti-UE4SS code, that tries to block game modding in general, needs to be dealt with.
