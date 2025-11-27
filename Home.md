@@ -37,14 +37,18 @@ There are other mods in development, that may need Vortex support, namely:
 
 ## Issues
 
-Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, in a few minutes. Looks like a broken sentinel code in the game. It's currently patched using a few workarounds.
+Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, in a few minutes. Looks like a broken sentinel code in the game. 
 
 * It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.
 * Player randomly teleports to 0,0,0 during the game. It happens almost instantly, if player is inside EA volume.
-* Destroyed EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes but mostly fine.
+
+It's currently patched. Tested workarounds:
+
+* You can destroy EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes, mostly fine.
 * Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
 * Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
-* There is still an anti-UE4SS code, that tries to block game modding in general, needs to be dealt with.
+
+There is still an anti-UE4SS code, that tries to block game modding in general, needs to be dealt with.
 
 ## Development
 
