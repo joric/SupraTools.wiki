@@ -45,7 +45,7 @@ Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn'
 It's currently patched. Tested workarounds:
 
 * Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
-* You can destroy EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes.
+* Optionally, you can destroy EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes.
 * Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
 
 ## Development
