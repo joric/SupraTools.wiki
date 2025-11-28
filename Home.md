@@ -37,7 +37,7 @@ There are other mods in development, that may need Vortex support, namely:
 
 ## Issues
 
-Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, every few minutes. Looks like a broken anti-UE4SS sentinel code in the game, needs to be dealt with.
+Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, every few minutes. Looks like a broken anti-UE4SS sentinel code in the game, that needs to be dealt with.
 
 * It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.
 * Player randomly teleports to 0,0,0 during the game. It happens almost instantly, if player is inside EA volume.
