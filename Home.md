@@ -323,6 +323,7 @@ Used in the experimental minimap for the circular clipping material. See https:/
 * https://github.com/Nexus-Mods/Vortex/wiki/MODDINGWIKI-Developers-General-Packaging-an-extension
 * https://forums.nexusmods.com/topic/13480550-changes-to-how-we-review-community-game-extensions/
 * https://github.com/Dmgvol/UE_Modding
+* https://github.com/DrNjitram/ArchipelagoSupra/tree/main/worlds/supraland
 
 [FastTravel.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/FastTravel.lua
 [SuitRefill.lua]: https://github.com/joric/SupraTools/blob/main/Scripts/SuitRefill.lua
