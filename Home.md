@@ -50,7 +50,7 @@ It's currently patched. Tested workarounds:
 * Optionally, you can destroy EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes.
 * Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
 
-**Upd.** 10596 adds another sentinel, now you can randomly die or teleport to random location, also protects from removing volumes and restores the timers, so collisions have to be disabled periodically.
+**Upd.** 10596 adds another hidden sentinel, now you can randomly die or teleport to random location, also protects from removing volumes and restores the timers, so collisions have to be disabled periodically.
 
 ## Development
 
