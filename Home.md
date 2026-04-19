@@ -78,7 +78,7 @@ Script | Shortcut | Comment
 [SkipCutscenes.lua] | Alt+U | (Unskippable) Stops cutscenes, removes triggers (may break the game sequence)
 [GameStats.lua] | Alt+O | (Objectives) Tries to add in-game UI, needs FText AOB (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | (Pickup) Picks up all coins and tries to collects all secrets on the map automatically.
-[Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations/items. Updates in realtime. Works for all games.
+[Minimap.lua] | Alt+M | (Since 1.0.3) Shows secret locations/items. Updates in realtime. Works for all games. Use Alt+Ctrl+M for position, Shift+M for background, Ctrl+M to spherify, Alt+Shift+M to scale, Ctrl+Shift+M for size.
 [PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
 [Inventory.lua] | ~ | Grant/Deploy substitute. Uses `add/drop` commands, type `add` or `list` to list items.
 
