@@ -39,6 +39,8 @@ There are other mods in development, that may need Vortex support, namely:
 
 ## Issues
 
+Try -dx11 if the game crashes with the new ue4ss (I personally only use dx11).
+
 Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, every few minutes. Looks like a broken anti-UE4SS sentinel code in the game, that needs to be dealt with.
 
 * **It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.**
