@@ -66,7 +66,7 @@ It's currently patched. Tested workarounds:
 
 ## Shortcuts
 
-**Free camera**: mouse wheel to toggle free camera mode, left click to teleport.
+**Debug Camera: mouse wheel to toggle free camera mode, left click to teleport.**
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
