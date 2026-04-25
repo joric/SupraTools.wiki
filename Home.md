@@ -3,6 +3,8 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
 
+**Debug Camera: mouse wheel to toggle free camera mode, left click to teleport.**
+
 ## Installation
 
 ### Manual
@@ -65,8 +67,6 @@ It's currently patched. Tested workarounds:
 * Study UE4SS experimental release documentation, https://docs.ue4ss.com/dev/index.html, it really helps.
 
 ## Shortcuts
-
-**Debug Camera: mouse wheel to toggle free camera mode, left click to teleport.**
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
 
