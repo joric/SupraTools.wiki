@@ -7,7 +7,7 @@ Basic shortcuts:
 
 * Fast travel: open in-game map (Tab), press F to teleport to cursor.
 * Debug Camera: middle click (mouse wheel) to toggle debug camera mode, left click to teleport.
-* Minimap: Alt+M to toggle, Alt+Ctrl+M to switch position, Alt+Shift+M to scale, Ctrl+M to spherify.
+* Minimap: Alt+M to toggle, Alt+Ctrl+M to cycle position, Alt+Shift+M to scale, Ctrl+M to spherify.
 
 ## Installation
 
