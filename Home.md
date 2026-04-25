@@ -3,11 +3,10 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
 
-Base shortcuts:
+Basic shortcuts:
 
 * Debug Camera: mouse wheel to toggle free camera mode, left click to teleport
 * Fast travel: open in-game map (M), press F to teleport to cursor.
-* Minimap: Alt+M
 
 ## Installation
 
