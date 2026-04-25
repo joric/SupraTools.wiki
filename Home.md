@@ -5,9 +5,9 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 
 Basic shortcuts:
 
-* Debug Camera: middle click (mouse wheel) to toggle debug camera mode, left click to teleport.
 * Fast travel: open in-game map (Tab), press F to teleport to cursor.
-* Minimap: Alt+M to toggle, Alt+Ctrl+M to switch position, Alt+Shift+M to scale.
+* Debug Camera: middle click (mouse wheel) to toggle debug camera mode, left click to teleport.
+* Minimap: Alt+M to toggle, Alt+Ctrl+M to switch position, Alt+Shift+M to scale, Ctrl+M to spherify.
 
 ## Installation
 
