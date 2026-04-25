@@ -3,6 +3,12 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
 
+Base shortcuts:
+
+* Debug Camera: mouse wheel to toggle free camera mode, left click to teleport
+* Fast travel: open in-game map (M), press F to teleport to cursor.
+* Minimap: Alt+M
+
 ## Installation
 
 ### Manual
@@ -67,8 +73,6 @@ It's currently patched. Tested workarounds:
 ## Shortcuts
 
 Shortcuts are subject to change, I'm leaning towards using a single "C" for noclip mode and maybe combining "G" (grabbing objects) with remote control. Keys without modifiers affect typing in console, need a way to detect is game console is open.
-
-**Debug Camera: mouse wheel to toggle free camera mode, left click to teleport.**
 
 Script | Shortcut | Comment
 :--|:--:|:--
