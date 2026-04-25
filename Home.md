@@ -6,7 +6,7 @@ Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/jori
 Basic shortcuts:
 
 * Debug Camera: mouse wheel to toggle free camera mode, left click to teleport.
-* Fast travel: open in-game map (M), press F to teleport to cursor.
+* Fast travel: open in-game map (Tab), press F to teleport to cursor.
 
 ## Installation
 
