@@ -1,4 +1,4 @@
-Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraMods](https://github.com/joric/SupraMods/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
+Welcome to the SupraTools wiki! Also see my [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraMods](https://github.com/joric/SupraMods/wiki/), [Subnautica](https://github.com/joric/subnautica/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
 
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
