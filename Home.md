@@ -219,6 +219,10 @@ Later minimap version uses a rotating canvas (Supraworld HDR images are not tran
 
 ![Screenshot 2025-10-17 153610](https://github.com/user-attachments/assets/b9e6981a-3227-4485-9a43-94351a20a184)
 
+For the clipped minimap you will need shader material, see [SupraMods](https://github.com/joric/SupraMods/wiki)
+
+![](https://github.com/user-attachments/assets/a9f6eb86-d495-49d8-a04d-6650e7812142)
+
 ## Grant Abilities
 
 <details>
