@@ -66,12 +66,12 @@ Script | Shortcut | Comment
 [RemoteControl.lua] | Alt+E | Remote Control (unlocks doors, opens boxes, etc. from distance). Was Alt+RMB.
 [SpawnThings.lua] | Ctrl+LMB | Spawns things at cursor. Supports Alt+Z/X/C/V. Alt+Shift+R to rotate. **Alt+Z to Undo.**
 [UnblockEA.lua] | Alt+U | Unblocks Early Access walls (sets wall collision to false)
-[GameSettings.lua] | ~ | Adds console commands such as `gravity`, `speed`, etc.
 [GrabObject.lua] | Alt+G | Grabs objects (eggs, hats, magnets) from distance. Sometimes grabs statics.
 [SkipCutscenes.lua] | Alt+I | Interrupts cutscenes, removes triggers (may break the game sequence)
 [GameStats.lua] | Alt+O | Objectives UI, needs FText AOB (FText is not supported for 5.6).
 [AutoCollect.lua] | Alt+P | Picks up all coins and tries to collects all secrets on the map automatically.
 [Minimap.lua] | Alt+M | Shows secret locations/items. Updates in realtime. Works for all games. Use Alt+Ctrl+M for position, Shift+M for background, Ctrl+M to spherify, Alt+Shift+M to scale, Ctrl+Shift+M for size. (Since 1.0.3)
+[GameSettings.lua] | ~ | Adds console commands such as `gravity`, `speed`, etc.
 [PlayerProperties.lua] | ~ | (Supraland only) Adds `poke` command to console, e.g. `poke Happy? true`.
 [Inventory.lua] | ~ | Grant/Deploy substitute. Uses `add/drop` commands, type `add` or `list` to list items.
 
