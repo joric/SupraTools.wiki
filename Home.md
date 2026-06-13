@@ -52,6 +52,7 @@ There are other mods in development, that may need Vortex support, namely:
 * Export game resources with [FModel](https://fmodel.app/) (you can generate mapping file from UE4SS `Dampers` - `Generate .usmap file`).
 * Optionally, dump the full list of objects to `ue4ss/UE4SS_ObjectDump.txt` with `Console` - `Dump Objects and Properties`.
 * Study UE4SS experimental release documentation, https://docs.ue4ss.com/dev/index.html, it really helps.
+* Some scripts have `_dev` suffix (see `main.lua`). Use `setx dev 1` and `setx dev ""` to toggle development versions.
 
 ## Shortcuts
 
