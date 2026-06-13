@@ -45,7 +45,7 @@ function OnMatchFound(MatchAddress)
 end
 ```
 
-Also there's something added to EA volumes again, comment out `require("UnblockEA")` in `main.lua` if the game crashes.
+Also there's something in EA volumes again, comment out `require("UnblockEA")` in `main.lua` if the game crashes.
 
 ### Vortex
 
