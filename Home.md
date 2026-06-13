@@ -374,7 +374,5 @@ function OnMatchFound(MatchAddress)
 end
 ```
 
-* If there's something in EA volumes again, and the game misbehaves, comment out `require("UnblockEA")`.
-
 Write me to the [issues](https://github.com/joric/SupraTools/issues) section if managed to fix any issues.
 
