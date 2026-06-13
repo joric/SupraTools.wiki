@@ -374,5 +374,5 @@ function OnMatchFound(MatchAddress)
 end
 ```
 
-Write me to the [issues](https://github.com/joric/SupraTools/issues) section if managed to fix any issues.
+Write me to the [issues](https://github.com/joric/SupraTools/issues) section if you managed to find and/or fix any issues.
 
