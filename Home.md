@@ -1,6 +1,6 @@
 Welcome to the SupraTools wiki! Also see [SupraMods](https://github.com/joric/SupraMods/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [Subnautica](https://github.com/joric/subnautica/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
 
-**Supraworld 10958b doesn't seem to pass UE4SS scan at the moment, use older game versions for now**
+**Supraworld 10958b doesn't seem to pass UE4SS scan at the moment, looking for solution, use older game versions for now.**
 
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
