@@ -1,7 +1,5 @@
 Welcome to the SupraTools wiki! Also see [SupraMods](https://github.com/joric/SupraMods/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [Subnautica](https://github.com/joric/subnautica/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
 
-**Supraworld 10958b doesn't pass UE4SS scan, needs AOB from here https://github.com/UE4SS-RE/RE-UE4SS/issues/1210**
-
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
 
@@ -30,6 +28,22 @@ MinorVersion = 6
 * Check `ue4ss/UE4SS.log` for issues.
 
 Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts work with other Supra games: [Supraworld](https://store.steampowered.com/app/1869290/Supraworld/), [Supraland](https://store.steampowered.com/app/813630/Supraland/), [Supraland Crash](https://store.steampowered.com/app/1093730/Supraland_Crash/) and [Supraland: Six Inches Under](https://store.steampowered.com/app/1522870/Supraland_Six_Inches_Under/) (just leave the engine version blank for autodetect).
+
+#### Issues
+
+* **Supraworld 10958b doesn't pass UE4SS scan, needs AOB from here https://github.com/UE4SS-RE/RE-UE4SS/issues/1210**
+
+Put this to `Binaries\Win64\ue4ss\UE4SS_Signatures\StaticConstructObject.lua`:
+
+```lua
+function Register()
+    return "4C 8B DC 55 53 41 56 49 8D AB 28 FE FF FF 48 81 EC C0 02 00 00 48 8B"
+end
+
+function OnMatchFound(MatchAddress)
+    return MatchAddress
+end
+```
 
 ### Vortex
 
