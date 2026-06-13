@@ -373,5 +373,7 @@ function OnMatchFound(MatchAddress)
 end
 ```
 
-* Also there's something in EA volumes again, comment out `require("UnblockEA")` in `main.lua` if the game crashes.
+* There's something in EA volumes again, comment out `require("UnblockEA")` if the game crashes.
+
+Write me to the [issues](https://github.com/joric/SupraTools/issues) section if managed to fix any issues.
 
