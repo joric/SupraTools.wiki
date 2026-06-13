@@ -31,7 +31,7 @@ Experimental UE4SS-RE works for UE4 games as well. Actually, most of the scripts
 
 #### Issues
 
-* **Supraworld 10958b doesn't pass UE4SS scan, needs AOB from here https://github.com/UE4SS-RE/RE-UE4SS/issues/1210**
+* **Supraworld 10958b doesn't pass UE4SS scan, needs AOB https://github.com/UE4SS-RE/RE-UE4SS/issues/1210**
 
 Put this to `Binaries\Win64\ue4ss\UE4SS_Signatures\StaticConstructObject.lua`:
 
