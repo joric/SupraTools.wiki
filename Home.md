@@ -43,6 +43,37 @@ There are other mods in development, that may need Vortex support, namely:
 
 * https://github.com/w1zlm/supraworld-mods/ (BP Mod for Supraworld with in-game controls)
 * https://github.com/DrNjitram/SuprAP/ (Archipelago mod for Supraland)
+## Issues
+
+Try -dx11 if the game crashes with the new ue4ss (I personally only use dx11).
+
+Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, every few minutes. Looks like a broken anti-UE4SS sentinel code in the game, that needs to be dealt with.
+
+* **It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.**
+* Player randomly teleports to 0,0,0 during the game. It happens almost instantly, if player is inside EA volume.
+
+It's currently patched. Tested workarounds:
+
+* Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
+* Optionally, you can destroy EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes.
+* Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
+
+**Upd.** 10596 adds another hidden sentinel, now you can randomly die or teleport to random location, also protects from removing volumes. Timer changed to `Timer_CollisionFallbackHandler `. Scaling to 0 helps.
+
+
+* **Supraworld 10958b doesn't pass UE4SS scan, needs AOB https://github.com/UE4SS-RE/RE-UE4SS/issues/1210**
+
+Put this to `Binaries\Win64\ue4ss\UE4SS_Signatures\StaticConstructObject.lua`:
+
+```lua
+function Register()
+    return "4C 8B DC 55 53 41 56 49 8D AB 28 FE FF FF 48 81 EC C0 02 00 00 48 8B"
+end
+
+function OnMatchFound(MatchAddress)
+    return MatchAddress
+end
+```
 
 ## Development
 
@@ -342,37 +373,4 @@ Used in the experimental minimap for the circular clipping material. See https:/
 [GrantAbilities.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/GrantAbilities.lua
 [DeployItems.lua]: https://github.com/joric/SupraTools/blob/88c0b1f7e577433b97e29a6f917bdf3cdd95acd7/Scripts/DeployItems.lua
 
-## Issues
-
-Try -dx11 if the game crashes with the new ue4ss (I personally only use dx11).
-
-Build 9016 introduced a 0,0,0 teleporting bug. Disabling UnblockEA script doesn't fix the issue. It happens rather random, every few minutes. Looks like a broken anti-UE4SS sentinel code in the game, that needs to be dealt with.
-
-* **It happens with a completely disabled Supratools Mod, just due to UE4SS alone. Completely clean UE4SS, no mods.**
-* Player randomly teleports to 0,0,0 during the game. It happens almost instantly, if player is inside EA volume.
-
-It's currently patched. Tested workarounds:
-
-* Disabled `Timer_StopScriptsTurningOffCollision` with `K2_ClearTimerHandle`. Still occasionally teleports.
-* Optionally, you can destroy EA volumes with `K2_DestroyActor` with all their timers. Still teleports sometimes.
-* Added player position tracking code and teleporting back from 0,0,0. This fixes all the remaining issues.
-
-**Upd.** 10596 adds another hidden sentinel, now you can randomly die or teleport to random location, also protects from removing volumes. Timer changed to `Timer_CollisionFallbackHandler `. Scaling to 0 helps.
-
-
-* **Supraworld 10958b doesn't pass UE4SS scan, needs AOB https://github.com/UE4SS-RE/RE-UE4SS/issues/1210**
-
-Put this to `Binaries\Win64\ue4ss\UE4SS_Signatures\StaticConstructObject.lua`:
-
-```lua
-function Register()
-    return "4C 8B DC 55 53 41 56 49 8D AB 28 FE FF FF 48 81 EC C0 02 00 00 48 8B"
-end
-
-function OnMatchFound(MatchAddress)
-    return MatchAddress
-end
-```
-
-Write me to the [issues](https://github.com/joric/SupraTools/issues) section if you've managed to fix any issues.
 
