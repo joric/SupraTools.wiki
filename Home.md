@@ -2,6 +2,7 @@ Welcome to the SupraTools wiki! Also see [SupraMods](https://github.com/joric/Su
 
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
+* Archipelago mod for Supraland: https://github.com/DrNjitram/SuprAP/
 
 Basic shortcuts:
 
@@ -42,7 +43,6 @@ Game extension is pending ([#18426](https://github.com/Nexus-Mods/Vortex/issues/
 There are other mods in development, that may need Vortex support, namely:
 
 * https://github.com/w1zlm/supraworld-mods/ (BP Mod for Supraworld with in-game controls)
-* https://github.com/DrNjitram/SuprAP/ (Archipelago mod for Supraland)
 ## Issues
 
 * Try -dx11 if the game crashes with the new ue4ss.
