@@ -139,7 +139,7 @@ Replaces grant/revoke grammar with add/drop. Latest [inventory.lua] can spawn ch
 
 ![spawn_chip](https://github.com/user-attachments/assets/33125ed5-9d71-48af-86b7-71c32bfce9a4)
 
-Appears broken in 10958b, see https://github.com/joric/SupraTools/issues/1 ('crashes in `FindFirstItemStackByDefinition`'). There is a new API it seems (`JustEquip_C`) maybe try that.
+Appears broken in 10958b, see https://github.com/joric/SupraTools/issues/1 ('crashes in `FindFirstItemStackByDefinition`'). There is a new API it seems (`JustEquip_C`) maybe try that. `summon ShopItem_ShopBigHeart_C` still works.
 
 ## Fast Travel
 
