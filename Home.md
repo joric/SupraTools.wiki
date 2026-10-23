@@ -1,5 +1,7 @@
 Welcome to the SupraTools wiki! Also see [SupraMods](https://github.com/joric/SupraMods/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [Subnautica](https://github.com/joric/subnautica/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
 
+**New!** New builds may hang on `add` just try packing inventory into chip and picking the chip, e.g. `chip dashdamage`.
+
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
 * Archipelago mod for Supraland: https://github.com/DrNjitram/SuprAP/
