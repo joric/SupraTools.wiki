@@ -1,6 +1,6 @@
 Welcome to the SupraTools wiki! Also see [SupraMods](https://github.com/joric/SupraMods/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [Subnautica](https://github.com/joric/subnautica/wiki/) and [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) wikis.
 
-**New!** New builds may hang on `add`, try `chip dashdamage`. I am closing issues, only working PR's accepted, do research.
+**New!** New builds may hang on `add`, try `chip dashdamage`. I am closing issues, only working PR's accepted, do your research.
 
 * SupraTools on Nexusmods: https://www.nexusmods.com/supraworld/mods/1
 * Pre-configured UE4SS: https://www.nexusmods.com/supraworld/mods/2
